@@ -71,7 +71,9 @@
           "level": 1,
           "method": "亚连混伤+大招不可选中能直接跳过光信正面火力网贴脸收割。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/507/507.jpg",
+      "difficulty": "难"
     },
     {
       "id": "dun",
@@ -110,7 +112,9 @@
           "level": 1,
           "method": "4级后光信手长清线快、暗信转线偷野，避开夏侯惇前期强势期即可掌控兵线。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/126/126.jpg",
+      "difficulty": "易"
     },
     {
       "id": "sunce",
@@ -149,7 +153,9 @@
           "level": 1,
           "method": "铠开大后高额格挡大幅削减孙策2技能与普攻伤害，反手两刀压低血线。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/510/510.jpg",
+      "difficulty": "普"
     },
     {
       "id": "ata",
@@ -188,7 +194,9 @@
           "level": 1,
           "method": "大司命斩杀线与持续拉扯回复在中期小规模团战中比猪八戒更具收割力。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/511/511.jpg",
+      "difficulty": "易"
     },
     {
       "id": "allain",
@@ -227,7 +235,9 @@
           "level": 1,
           "method": "光信远距离清线守塔不给亚连近身叠被动机会，团战远程AOE压低其血量。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/514/514.jpg",
+      "difficulty": "普"
     },
     {
       "id": "biron",
@@ -266,7 +276,9 @@
           "level": 1,
           "method": "4级后光信塔下安全清线，不与狂铁贴身换血，后期手长优势明显。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/503/503.jpg",
+      "difficulty": "易"
     },
     {
       "id": "kaizer",
@@ -305,7 +317,9 @@
           "level": 1,
           "method": "孙策清线后开大支援边中，利用高机动性打人数差，避开与开大铠正面硬刚。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/193/193.jpg",
+      "difficulty": "易"
     },
     {
       "id": "augran",
@@ -344,7 +358,9 @@
           "level": 1,
           "method": "夏侯惇多段硬控配合团队爆发，防止大司命在残血时通过灵链反复吸满。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/517/517.jpg",
+      "difficulty": "普"
     },
     {
       "id": "miyue",
@@ -383,7 +399,9 @@
           "level": 1,
           "method": "猪八戒团战正面5打4能力极强，芈月单带速度跟不上正面团战崩盘速度。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/121/121.jpg",
+      "difficulty": "普"
     },
     {
       "id": "fuzi",
@@ -422,7 +440,9 @@
           "level": 1,
           "method": "夏侯惇护盾+控制能限制老夫子追击，大招可越墙脱困或反手开团。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/139/139.jpg",
+      "difficulty": "普"
     },
     {
       "id": "charlotte",
@@ -461,7 +481,9 @@
           "level": 1,
           "method": "狂铁4级前抢线压制夏洛特发育，高护盾硬扛夏洛特强化普攻。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/536/536.jpg",
+      "difficulty": "难"
     },
     {
       "id": "heino_clash",
@@ -500,7 +522,9 @@
           "level": 1,
           "method": "暗信贴脸追砍与光信超远对轰都能有效限制海诺在线上的消耗空间。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/563/563.jpg",
+      "difficulty": "普"
     },
     {
       "id": "lubu",
@@ -539,7 +563,9 @@
           "level": 1,
           "method": "猪八戒前中期清线转线进野区打节奏，不与后期吕布拖到大后期。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/123/123.jpg",
+      "difficulty": "普"
     },
     {
       "id": "fatih",
@@ -578,7 +604,9 @@
           "level": 1,
           "method": "亚连混伤+大招规避关键爆发，持续站撸能力更强。"
         }
-      ]
+      ],
+      "avatar": "https://world.honorofkings.com/zlkdatasys/images/image/20250513/17471254286955.jpg",
+      "difficulty": "普"
     },
     {
       "id": "xiangyu",
@@ -617,7 +645,9 @@
           "level": 1,
           "method": "猪八戒团战搅局与回复能力更强，前期线权稳压项羽。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/135/135.jpg",
+      "difficulty": "易"
     },
     {
       "id": "lianpo",
@@ -656,7 +686,9 @@
           "level": 1,
           "method": "夏侯惇真伤与护盾让廉颇前期一套打不痛，稳控河道资源。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/105/105.jpg",
+      "difficulty": "易"
     },
     {
       "id": "mayene",
@@ -695,7 +727,9 @@
           "level": 1,
           "method": "亚连大招躲姬小满收尾爆发，落地持续平A反杀。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/564/564.jpg",
+      "difficulty": "难"
     },
     {
       "id": "mulan",
@@ -734,7 +768,9 @@
           "level": 1,
           "method": "亚连4级后混伤与大招不可选中让花木兰很难打出完整沉默。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/154/154.jpg",
+      "difficulty": "难"
     },
     {
       "id": "guanyu",
@@ -773,7 +809,9 @@
           "level": 1,
           "method": "芈月2技能持续减速+冰杖/红buff粘人，关羽极难跑出冲锋状态。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/140/140.jpg",
+      "difficulty": "难"
     },
     {
       "id": "nezha",
@@ -812,7 +850,9 @@
           "level": 1,
           "method": "老夫子大招留住落地的哪吒，配合队友快速集火秒杀。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/180/180.jpg",
+      "difficulty": "普"
     },
     {
       "id": "liubang",
@@ -851,7 +891,9 @@
           "level": 1,
           "method": "亚连高爆发拆盾快，不给刘邦轻松拖入后期四一分带。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/149/149.jpg",
+      "difficulty": "普"
     },
     {
       "id": "dharma",
@@ -890,7 +932,9 @@
           "level": 1,
           "method": "芈月大招无敌完美规避达摩大招控制，边路拉扯占尽优势。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/134/134.jpg",
+      "difficulty": "普"
     },
     {
       "id": "yangjian",
@@ -929,7 +973,9 @@
           "level": 1,
           "method": "吕布中期开始真伤与护盾让杨戬正面完全打不动。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/178/178.jpg",
+      "difficulty": "普"
     },
     {
       "id": "wuyan",
@@ -968,7 +1014,9 @@
           "level": 1,
           "method": "亚连多段位移轻松躲开钟无艳2技能中心区域，持续粘打取胜。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/117/117.jpg",
+      "difficulty": "易"
     },
     {
       "id": "baiqi",
@@ -1007,7 +1055,9 @@
           "level": 1,
           "method": "老夫子被动真伤+2技能免伤，边路单挑轻松压制白起。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/120/120.jpg",
+      "difficulty": "易"
     },
     {
       "id": "butterfly",
@@ -1046,7 +1096,9 @@
           "level": 1,
           "method": "铠开大格挡刀锋多段技能伤害，反手两刀直接劝退刀锋进场。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/646/646.jpg",
+      "difficulty": "普"
     },
     {
       "id": "augran_jg",
@@ -1085,7 +1137,9 @@
           "level": 1,
           "method": "澜在野区河道高机动转线抢资源，配合队友爆发秒杀大司命。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/517/517.jpg",
+      "difficulty": "普"
     },
     {
       "id": "sima_yi",
@@ -1124,7 +1178,9 @@
           "level": 1,
           "method": "阿轲反手隐身绕后收割能量见底的司马懿，中后期容错更高。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/137/137.jpg",
+      "difficulty": "难"
     },
     {
       "id": "arke",
@@ -1163,7 +1219,9 @@
           "level": 1,
           "method": "李白1技能探草与2技能不可选中能有效化解阿轲的先手背刺。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/116/116.jpg",
+      "difficulty": "难"
     },
     {
       "id": "libai",
@@ -1202,7 +1260,9 @@
           "level": 1,
           "method": "宫本武藏大招在李白1技能返回前锁定，强行逼出不可选中并粘死。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/131/131.jpg",
+      "difficulty": "难"
     },
     {
       "id": "gaochanggong",
@@ -1241,7 +1301,9 @@
           "level": 1,
           "method": "李白2技能与大招不可选中能轻松躲掉兰陵王2技能飞镖标记。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/153/153.jpg",
+      "difficulty": "普"
     },
     {
       "id": "hanxin",
@@ -1280,7 +1342,9 @@
           "level": 1,
           "method": "铠开大后配合反甲硬吃韩信输出，韩信挑飞后也打不动半肉铠。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/150/150.jpg",
+      "difficulty": "难"
     },
     {
       "id": "musashi",
@@ -1319,7 +1383,9 @@
           "level": 1,
           "method": "刀锋宝贝当前版本整体胜率与团战收割效率略高于宫本。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/130/130.jpg",
+      "difficulty": "普"
     },
     {
       "id": "lam",
@@ -1358,7 +1424,9 @@
           "level": 1,
           "method": "铠开大高格挡直接让澜的强化普攻伤害大幅缩水，反打站撸完胜。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/528/528.jpg",
+      "difficulty": "普"
     },
     {
       "id": "wukong",
@@ -1397,7 +1465,9 @@
           "level": 1,
           "method": "宫本武藏1技能可挡技能、大招锁头先手，逼出猴子1技能后轻松收割。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/167/167.jpg",
+      "difficulty": "普"
     },
     {
       "id": "kaizer_jg",
@@ -1436,7 +1506,9 @@
           "level": 1,
           "method": "刀锋宝贝当前版本清野与团战收割效率显著高于打野铠。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/193/193.jpg",
+      "difficulty": "易"
     },
     {
       "id": "drbian",
@@ -1475,7 +1547,9 @@
           "level": 1,
           "method": "米莱狄机械仆从快速清线推塔，逼迫扁鹊疲于守塔无法参与抱团拉扯。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/119/119.jpg",
+      "difficulty": "普"
     },
     {
       "id": "angela",
@@ -1514,7 +1588,9 @@
           "level": 1,
           "method": "扁鹊当前版本坦度半肉出装不易被安琪拉一套秒，反手叠毒持续耗血。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/142/142.jpg",
+      "difficulty": "易"
     },
     {
       "id": "daji",
@@ -1553,7 +1629,9 @@
           "level": 1,
           "method": "甄姬远距离冰冻清线安全，1/2技能先手探草极克制喜欢蹲草的妲己。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/109/109.jpg",
+      "difficulty": "易"
     },
     {
       "id": "nuwa",
@@ -1592,7 +1670,9 @@
           "level": 1,
           "method": "海诺远距离清线与转线能力不弱，4级后也不易被女娲消耗致死。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/179/179.jpg",
+      "difficulty": "普"
     },
     {
       "id": "liang_mid",
@@ -1631,7 +1711,9 @@
           "level": 1,
           "method": "扁鹊半肉出装被张良大招按住也不易阵亡，队友集火时扁鹊反手大招还能抬满血。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/156/156.jpg",
+      "difficulty": "普"
     },
     {
       "id": "milady",
@@ -1670,7 +1752,9 @@
           "level": 1,
           "method": "扁鹊1技能毒瓶+2技能瞬间清掉机器人，米莱狄毫无推进机会。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/504/504.jpg",
+      "difficulty": "普"
     },
     {
       "id": "ladyzhen",
@@ -1709,7 +1793,9 @@
           "level": 1,
           "method": "安琪拉草丛先手2技能晕住无位移的甄姬直接秒杀。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/127/127.jpg",
+      "difficulty": "易"
     },
     {
       "id": "diaochan",
@@ -1748,7 +1834,9 @@
           "level": 1,
           "method": "墨子大招强控配合2技能远程消耗，限制貂蝉在大招法阵内自由起舞。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/141/141.jpg",
+      "difficulty": "难"
     },
     {
       "id": "wangzhaojun",
@@ -1787,7 +1875,9 @@
           "level": 1,
           "method": "米莱狄转线偷塔，逼迫腿短的王昭君来回奔波。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/152/152.jpg",
+      "difficulty": "易"
     },
     {
       "id": "heino_mid",
@@ -1826,7 +1916,9 @@
           "level": 1,
           "method": "米莱狄快速推塔抢节奏，不给海诺拉长战线打消耗的机会。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/563/563.jpg",
+      "difficulty": "普"
     },
     {
       "id": "mozi_mid",
@@ -1865,7 +1957,9 @@
           "level": 1,
           "method": "甄姬团战控制范围更大，利用兵线弹射消耗躲在后面的墨子。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/108/108.jpg",
+      "difficulty": "易"
     },
     {
       "id": "houyi",
@@ -1904,7 +1998,9 @@
           "level": 1,
           "method": "公孙离2技能直接击落后羿大鸟与1技能强化箭矢，高机动压制力极强。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/169/169.jpg",
+      "difficulty": "易"
     },
     {
       "id": "aoyin",
@@ -1943,7 +2039,9 @@
           "level": 1,
           "method": "后羿大招先手开团与高攻速持续输出在阵地战中具备极高上限。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/519/519.jpg",
+      "difficulty": "普"
     },
     {
       "id": "garo",
@@ -1982,7 +2080,9 @@
           "level": 1,
           "method": "后羿前期抢线速度更快，且大招远程先手开团能直接定住无位移的伽罗。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/508/508.jpg",
+      "difficulty": "普"
     },
     {
       "id": "luban",
@@ -2021,7 +2121,9 @@
           "level": 1,
           "method": "艾琳法术伤害与高机动拉扯，配合1/2技能持续风筝短腿鲁班。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/112/112.jpg",
+      "difficulty": "易"
     },
     {
       "id": "marcopolo",
@@ -2060,7 +2162,9 @@
           "level": 1,
           "method": "艾琳法术输出不受马可出肉/护甲影响，对线消耗更稳。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/132/132.jpg",
+      "difficulty": "难"
     },
     {
       "id": "ladysun",
@@ -2099,7 +2203,9 @@
           "level": 1,
           "method": "敖隐大招规避孙尚香一套爆发并反手压制。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/111/111.jpg",
+      "difficulty": "普"
     },
     {
       "id": "consort_yu",
@@ -2138,7 +2244,9 @@
           "level": 1,
           "method": "狄仁杰令牌含法术伤害且2技能可解虞姬大招减速眩晕。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/174/174.jpg",
+      "difficulty": "普"
     },
     {
       "id": "erin",
@@ -2177,7 +2285,9 @@
           "level": 1,
           "method": "孙尚香后期爆发高，21A大招直接秒杀脆皮艾琳。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/155/155.jpg",
+      "difficulty": "普"
     },
     {
       "id": "direnjie",
@@ -2216,7 +2326,9 @@
           "level": 1,
           "method": "敖隐手长爆发与大招规避黄牌能力使其在中后期更占上风。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/133/133.jpg",
+      "difficulty": "易"
     },
     {
       "id": "arli",
@@ -2255,7 +2367,9 @@
           "level": 1,
           "method": "虞姬2技能免疫公孙离前期爆发，大招必中减速反打。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/199/199.jpg",
+      "difficulty": "难"
     },
     {
       "id": "caiyan",
@@ -2294,7 +2408,9 @@
           "level": 1,
           "method": "游走夏侯惇身板硬、控制链足，可直接大招突脸逼出蔡文姬大招并承伤。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/184/184.jpg",
+      "difficulty": "易"
     },
     {
       "id": "donghuang",
@@ -2333,7 +2449,9 @@
           "level": 1,
           "method": "墨子2技能远距离消耗并限制东皇近身走位，大招也能阻止敌方集火被咬队友。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/187/187.jpg",
+      "difficulty": "普"
     },
     {
       "id": "dyadia",
@@ -2372,7 +2490,9 @@
           "level": 1,
           "method": "蔡文姬阵地战持续抬血稳住队伍状态，抵消少司缘的消耗与留人。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/577/577.jpg",
+      "difficulty": "普"
     },
     {
       "id": "zhangfei",
@@ -2411,7 +2531,9 @@
           "level": 1,
           "method": "墨子2技能远距离消耗压低张飞及其后排血线，大招可限制开大张飞贴脸。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/171/171.jpg",
+      "difficulty": "易"
     },
     {
       "id": "daqiao",
@@ -2450,7 +2572,9 @@
           "level": 1,
           "method": "张良大招压制防止关键目标进圈回城或趁大乔摇人落地瞬间抓单。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/191/191.jpg",
+      "difficulty": "难"
     },
     {
       "id": "guiguzi",
@@ -2489,7 +2613,9 @@
           "level": 1,
           "method": "蔡文姬2技能弹射打断鬼谷子走位，大招加双抗抗住鬼谷子开团第一波爆发。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/189/189.jpg",
+      "difficulty": "难"
     },
     {
       "id": "dun_roam",
@@ -2528,7 +2654,9 @@
           "level": 1,
           "method": "墨子远程Poke配合大招控制，能有效限制夏侯惇在阵地战中的进场。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/126/126.jpg",
+      "difficulty": "易"
     },
     {
       "id": "mozi_roam",
@@ -2567,7 +2695,9 @@
           "level": 1,
           "method": "大乔2技能直接将墨子打残的队友送回泉水满血归来。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/108/108.jpg",
+      "difficulty": "易"
     },
     {
       "id": "yaria",
@@ -2606,7 +2736,9 @@
           "level": 1,
           "method": "大乔多线运营与强行4抓1，让瑶附身单核体系顾此失彼。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/505/505.jpg",
+      "difficulty": "易"
     },
     {
       "id": "dolia",
@@ -2645,7 +2777,9 @@
           "level": 1,
           "method": "大乔运营节奏更快，不与朵莉亚阵容打正面双大招阵地战。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/159/159.jpg",
+      "difficulty": "普"
     },
     {
       "id": "liang_roam",
@@ -2684,7 +2818,9 @@
           "level": 1,
           "method": "蔡文姬2技能弹射也能在团战中意外打断张良大招，且团队续航更稳。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/156/156.jpg",
+      "difficulty": "普"
     },
     {
       "id": "zhuangzi",
@@ -2723,7 +2859,9 @@
           "level": 1,
           "method": "张良大招同样属于不可解除的压制，庄周无法帮队友解开。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/113/113.jpg",
+      "difficulty": "易"
     },
     {
       "id": "florentino",
@@ -2763,13 +2901,15 @@
           "level": 1,
           "method": "夏侯惇多段硬控+护盾，配合队友在团战中直接集火限制弗洛伦。"
         }
-      ]
+      ],
+      "avatar": "https://cdngarenanow-a.akamaihd.net/mgames/kgcenter/tw/client/GameData/Hero/78/20190221061837-7570.jpg",
+      "difficulty": "难"
     },
     {
       "id": "devara",
       "lane": "clash",
       "nameEn": "Devara",
-      "nameCn": "德瓦拉",
+      "nameCn": "谛梵罗(司空震)",
       "tier": "S",
       "winRate": 51.2,
       "pickRate": 1.2,
@@ -2802,19 +2942,62 @@
           "level": 1,
           "method": "夏侯惇护盾+控制链拖住德瓦拉节奏，团战先手开团更稳。"
         }
-      ]
+      ],
+      "avatar": "https://world.honorofkings.com/zlkdatasys/images/image/20260521/17793517803676.jpg",
+      "difficulty": "普"
     },
     {
       "id": "chicha",
       "lane": "clash",
       "nameEn": "Chicha",
-      "nameCn": "影",
+      "nameCn": "蚩奼",
       "tier": "S",
       "winRate": 50.5,
       "pickRate": 1.3,
       "banRate": 1.2,
       "color": "#7c3aed",
-      "weakness": "依赖大招不死/狂暴收割与多形态切换，怕强控留人、重伤与风筝拉扯。",
+      "weakness": "五兵之主依赖叠层切换武器形态与超杀爆发，怕强控打断叠层节奏及长手风筝拉扯。",
+      "counters": [
+        {
+          "id": "ata",
+          "level": 2,
+          "method": "猪八戒1技能霸体反控，高回复吃满蚩奼切换形态爆发后反手留住。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连大招不可选中躲避蚩奼超杀期爆发，混伤持续对拼不虚。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇护盾+两段击飞有效打断蚩奼叠层连招节奏。"
+        },
+        {
+          "id": "miyue",
+          "level": 1,
+          "method": "芈月2技能降攻+大招保命，远程风筝限制蚩奼近身叠层。"
+        },
+        {
+          "id": "fuzi",
+          "level": 1,
+          "method": "老夫子大招限制蚩奼走位，2技能免伤硬扛武器切换输出。"
+        }
+      ],
+      "avatar": "https://world.honorofkings.com/zlkdatasys/images/image/20251124/17639699141923.jpg",
+      "difficulty": "难"
+    },
+    {
+      "id": "umbrosa",
+      "lane": "clash",
+      "nameEn": "Umbrosa",
+      "nameCn": "影",
+      "tier": "S",
+      "winRate": 51.0,
+      "pickRate": 1.1,
+      "banRate": 0.9,
+      "color": "#312e81",
+      "weakness": "依赖大招不死/狂暴收割与近远双形态切换，怕强控留人、重伤与风筝拉扯。",
       "counters": [
         {
           "id": "fuzi",
@@ -2841,46 +3024,9 @@
           "level": 1,
           "method": "夏侯惇硬控留人限制影突进后排，保护己方输出位。"
         }
-      ]
-    },
-    {
-      "id": "umbrosa",
-      "lane": "clash",
-      "nameEn": "Umbrosa",
-      "nameCn": "乌姆布罗莎",
-      "tier": "S",
-      "winRate": 51.0,
-      "pickRate": 1.1,
-      "banRate": 0.9,
-      "color": "#312e81",
-      "weakness": "重做后侧重进场收割与边路压制，怕硬控打断与高坦度反打。",
-      "counters": [
-        {
-          "id": "ata",
-          "level": 2,
-          "method": "猪八戒1技能霸体反控，高回复吃满爆发后反手留住。"
-        },
-        {
-          "id": "allain",
-          "level": 1,
-          "method": "亚连大招躲避爆发，混伤持续对拼不虚。"
-        },
-        {
-          "id": "dun",
-          "level": 1,
-          "method": "夏侯惇护盾+两段击飞有效打断其连招节奏。"
-        },
-        {
-          "id": "miyue",
-          "level": 1,
-          "method": "芈月2技能降攻+大招保命，长线拉扯占优。"
-        },
-        {
-          "id": "fuzi",
-          "level": 1,
-          "method": "老夫子大招限制走位，2技能免伤硬扛输出。"
-        }
-      ]
+      ],
+      "avatar": "https://world.honorofkings.com/zlkdatasys/images/image/20250801/17540349974832.jpg",
+      "difficulty": "难"
     },
     {
       "id": "arthur",
@@ -2919,7 +3065,9 @@
           "level": 1,
           "method": "夏侯惇真伤+护盾前期换血占优，团战控制更强。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/166/166.jpg",
+      "difficulty": "易"
     },
     {
       "id": "flowborn_clash",
@@ -2958,7 +3106,9 @@
           "level": 1,
           "method": "吕布中后期真伤劈砍让元流战士正面站不住。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/581/581.jpg",
+      "difficulty": "易"
     },
     {
       "id": "menki",
@@ -2997,7 +3147,9 @@
           "level": 1,
           "method": "夏侯惇真伤换血与控制配合队友集火拆盾。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/198/198.jpg",
+      "difficulty": "普"
     },
     {
       "id": "zilong",
@@ -3036,7 +3188,9 @@
           "level": 1,
           "method": "宫本武藏1技能挡技能且大招锁头，残血反杀能力强。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/107/107.jpg",
+      "difficulty": "普"
     },
     {
       "id": "kongming_jg",
@@ -3075,7 +3229,9 @@
           "level": 1,
           "method": "大司命前期野区战斗力强，半肉出魔女后诸葛亮根本秒不掉。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/190/190.jpg",
+      "difficulty": "普"
     },
     {
       "id": "feyd",
@@ -3114,7 +3270,9 @@
           "level": 1,
           "method": "阿轲隐身抓暃下墙后的技能真空期，爆发瞬秒。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/542/542.jpg",
+      "difficulty": "难"
     },
     {
       "id": "yao",
@@ -3153,7 +3311,9 @@
           "level": 1,
           "method": "宫本武藏大招锁头+禁疗限制曜的回血与拉扯。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/522/522.jpg",
+      "difficulty": "难"
     },
     {
       "id": "agudo",
@@ -3192,7 +3352,9 @@
           "level": 1,
           "method": "刀锋宝贝击杀召唤物/本体可触发刷新收割。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/533/533.jpg",
+      "difficulty": "普"
     },
     {
       "id": "luna",
@@ -3231,7 +3393,9 @@
           "level": 1,
           "method": "李白不可选中规避露娜标记，前期配合队友反蓝。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/146/146.jpg",
+      "difficulty": "难"
     },
     {
       "id": "jing",
@@ -3270,7 +3434,9 @@
           "level": 1,
           "method": "铠开大格挡镜大招内高频飞雷神伤害，站撸反杀。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/531/531.jpg",
+      "difficulty": "难"
     },
     {
       "id": "pei",
@@ -3309,7 +3475,9 @@
           "level": 1,
           "method": "阿轲拖过前期后，中后期隐身绕后收割脆皮人形态老虎。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/502/502.jpg",
+      "difficulty": "难"
     },
     {
       "id": "ukyo",
@@ -3348,7 +3516,9 @@
           "level": 1,
           "method": "李白不可选中轻松躲掉橘右京2技能眩晕与大招。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/163/163.jpg",
+      "difficulty": "普"
     },
     {
       "id": "nakoruru",
@@ -3387,7 +3557,9 @@
           "level": 1,
           "method": "阿轲反手隐身收割交完大招后的娜可露露。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/162/162.jpg",
+      "difficulty": "普"
     },
     {
       "id": "cirrus",
@@ -3426,7 +3598,9 @@
           "level": 1,
           "method": "铠开大格挡大幅降低云中君普攻撕裂伤害。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/506/506.jpg",
+      "difficulty": "普"
     },
     {
       "id": "liubei",
@@ -3465,7 +3639,9 @@
           "level": 1,
           "method": "大司命持续拉扯等刘备护盾结束完成斩杀。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/170/170.jpg",
+      "difficulty": "普"
     },
     {
       "id": "athena",
@@ -3504,7 +3680,9 @@
           "level": 1,
           "method": "刀锋宝贝整体版本强度与容错率高于雅典娜。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/183/183.jpg",
+      "difficulty": "普"
     },
     {
       "id": "xuance",
@@ -3543,7 +3721,9 @@
           "level": 1,
           "method": "宫本武藏1技能可挡技能，大招锁头直接击杀脆皮玄策。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/195/195.jpg",
+      "difficulty": "难"
     },
     {
       "id": "flowborn_jg",
@@ -3582,7 +3762,9 @@
           "level": 1,
           "method": "宫本武藏大招锁定限制其多段位移切后。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/583/583.jpg",
+      "difficulty": "普"
     },
     {
       "id": "aoi",
@@ -3622,7 +3804,9 @@
           "level": 1,
           "method": "赵云反手大招砸地留住进场的葵配合队友击杀。"
         }
-      ]
+      ],
+      "avatar": "https://cdngarenanow-a.akamaihd.net/mgames/kgcenter/tw/client/GameData/Hero/107/53600.jpg",
+      "difficulty": "难"
     },
     {
       "id": "lorion",
@@ -3662,7 +3846,9 @@
           "level": 1,
           "method": "甄姬大招封路限制洛里昂进场接大招范围。"
         }
-      ]
+      ],
+      "avatar": "https://cdngarenanow-a.akamaihd.net/mgames/kgcenter/tw/client/GameData/Hero/110/53900.jpg",
+      "difficulty": "普"
     },
     {
       "id": "liliana",
@@ -3702,7 +3888,9 @@
           "level": 1,
           "method": "墨子2技能远程消耗+大招控住切入的狐狸形态。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/630/630.jpg",
+      "difficulty": "难"
     },
     {
       "id": "wangwei",
@@ -3741,7 +3929,9 @@
           "level": 1,
           "method": "安琪拉草丛爆发瞬间融化无位移王维。"
         }
-      ]
+      ],
+      "avatar": "https://world.honorofkings.com/zlkdatasys/images/image/20260915/17894551128353.jpg",
+      "difficulty": "难"
     },
     {
       "id": "kongming_mid",
@@ -3780,7 +3970,9 @@
           "level": 1,
           "method": "扁鹊半肉出魔女斗篷后诸葛亮大招完全斩杀不了。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/190/190.jpg",
+      "difficulty": "普"
     },
     {
       "id": "yixing",
@@ -3819,7 +4011,9 @@
           "level": 1,
           "method": "米莱狄趁弈星前期伤害低快速推掉中路一塔。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/197/197.jpg",
+      "difficulty": "普"
     },
     {
       "id": "haya",
@@ -3858,7 +4052,9 @@
           "level": 1,
           "method": "米莱狄小机器人挡海月1/2技能，推进节奏更快。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/521/521.jpg",
+      "difficulty": "普"
     },
     {
       "id": "xiaoqiao",
@@ -3897,7 +4093,9 @@
           "level": 1,
           "method": "张良大招压制冲脸开大的小乔配合队友秒杀。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/106/106.jpg",
+      "difficulty": "普"
     },
     {
       "id": "shi",
@@ -3936,7 +4134,9 @@
           "level": 1,
           "method": "米莱狄机器人干扰西施1技能释放视野并快速拆塔。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/523/523.jpg",
+      "difficulty": "普"
     },
     {
       "id": "zhouyu",
@@ -3975,7 +4175,9 @@
           "level": 1,
           "method": "安琪拉清线快且草丛爆发可秒杀无位移周瑜。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/124/124.jpg",
+      "difficulty": "普"
     },
     {
       "id": "ziya",
@@ -4014,7 +4216,9 @@
           "level": 1,
           "method": "扁鹊整体团战续航与坦度容错率高于姜子牙。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/148/148.jpg",
+      "difficulty": "普"
     },
     {
       "id": "mai",
@@ -4053,7 +4257,9 @@
           "level": 1,
           "method": "扁鹊清线快+半肉出装，火舞一套爆发秒不掉扁鹊。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/157/157.jpg",
+      "difficulty": "难"
     },
     {
       "id": "shangguan",
@@ -4092,7 +4298,9 @@
           "level": 1,
           "method": "女娲矩阵推人阻挡婉儿踩笔路径，自身站位极远。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/513/513.jpg",
+      "difficulty": "难"
     },
     {
       "id": "flowborn_mid",
@@ -4131,13 +4339,15 @@
           "level": 1,
           "method": "张良大招稳定抓单配合队友秒杀无位移元流法师。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/582/582.jpg",
+      "difficulty": "易"
     },
     {
       "id": "garuda",
       "lane": "mid",
       "nameEn": "Garuda",
-      "nameCn": "迦楼罗",
+      "nameCn": "迦楼罗(嬴政)",
       "tier": "A",
       "winRate": 51.2,
       "pickRate": 0.6,
@@ -4170,7 +4380,9 @@
           "level": 1,
           "method": "米莱狄快速推塔抢节奏不给其发育空间。"
         }
-      ]
+      ],
+      "avatar": "https://world.honorofkings.com/zlkdatasys/images/image/20250925/17587939256234.jpg",
+      "difficulty": "普"
     },
     {
       "id": "gao",
@@ -4209,7 +4421,9 @@
           "level": 1,
           "method": "墨子大招直接控住开大冲脸的高渐离阻止其靠近后排。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/115/115.jpg",
+      "difficulty": "普"
     },
     {
       "id": "shenmengxi",
@@ -4248,7 +4462,9 @@
           "level": 1,
           "method": "米莱狄快速拆塔抢中一塔压缩沈梦溪转线空间。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/312/312.jpg",
+      "difficulty": "普"
     },
     {
       "id": "chano",
@@ -4287,7 +4503,9 @@
           "level": 1,
           "method": "敖隐大招不可选中躲掉苍的爆发收割。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/177/177.jpg",
+      "difficulty": "普"
     },
     {
       "id": "alessio",
@@ -4326,7 +4544,9 @@
           "level": 1,
           "method": "敖隐大招同样升空规避莱西奥大招轰炸并反杀。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/545/545.jpg",
+      "difficulty": "普"
     },
     {
       "id": "shouyue",
@@ -4365,7 +4585,9 @@
           "level": 1,
           "method": "艾琳高机动滑步走位极难被守约2技能狙中。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/196/196.jpg",
+      "difficulty": "难"
     },
     {
       "id": "mengya",
@@ -4404,7 +4626,9 @@
           "level": 1,
           "method": "艾琳灵活走位风筝短腿蒙犽。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/524/524.jpg",
+      "difficulty": "普"
     },
     {
       "id": "huangzhong",
@@ -4443,7 +4667,9 @@
           "level": 1,
           "method": "敖隐大招高空强切架炮黄忠完成收割。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/192/192.jpg",
+      "difficulty": "易"
     },
     {
       "id": "fang",
@@ -4482,7 +4708,9 @@
           "level": 1,
           "method": "艾琳手长法术风筝让李元芳2技能滚不起来。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/173/173.jpg",
+      "difficulty": "普"
     },
     {
       "id": "luara",
@@ -4521,7 +4749,9 @@
           "level": 1,
           "method": "敖隐大招躲掉致盲期间并反手打爆发。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/547/547.jpg",
+      "difficulty": "普"
     },
     {
       "id": "flowborn_farm",
@@ -4560,7 +4790,9 @@
           "level": 1,
           "method": "敖隐爆发与保命大招全面占优。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/584/584.jpg",
+      "difficulty": "易"
     },
     {
       "id": "capheny",
@@ -4600,7 +4832,9 @@
           "level": 1,
           "method": "敖隐大招躲掉重炮爆发并反手斩杀。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/633/633.jpg",
+      "difficulty": "普"
     },
     {
       "id": "thorne",
@@ -4640,7 +4874,9 @@
           "level": 1,
           "method": "敖隐大招保命与后期爆发比索恩更稳定。"
         }
-      ]
+      ],
+      "avatar": "https://cdngarenanow-a.akamaihd.net/mgames/kgcenter/tw/client/GameData/Hero/103/20200717111041-9137.jpg",
+      "difficulty": "普"
     },
     {
       "id": "annette",
@@ -4680,13 +4916,15 @@
           "level": 1,
           "method": "大乔运营转线避开安奈特大招阵地保护圈。"
         }
-      ]
+      ],
+      "avatar": "https://cdngarenanow-a.akamaihd.net/mgames/kgcenter/tw/client/GameData/Hero/72/20180830094302-1327.jpg",
+      "difficulty": "普"
     },
     {
       "id": "lapulapu",
       "lane": "roam",
       "nameEn": "Lapulapu",
-      "nameCn": "拉普拉普",
+      "nameCn": "拉普拉普(牛魔)",
       "tier": "A",
       "winRate": 50.8,
       "pickRate": 0.9,
@@ -4719,7 +4957,9 @@
           "level": 1,
           "method": "东皇太一直接按住冲脸进场的拉普拉普配合队友集火。"
         }
-      ]
+      ],
+      "avatar": "https://world.honorofkings.com/zlkdatasys/images/image/20251024/17613060736205.jpg",
+      "difficulty": "易"
     },
     {
       "id": "sakeer",
@@ -4758,7 +4998,9 @@
           "level": 1,
           "method": "墨子2技能远程精准晕住蓄力或刚落地的桑启。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/534/534.jpg",
+      "difficulty": "易"
     },
     {
       "id": "kui",
@@ -4797,7 +5039,9 @@
           "level": 1,
           "method": "东皇太一最喜欢被钟馗钩过去，直接反手大招咬住敌方后排。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/175/175.jpg",
+      "difficulty": "普"
     },
     {
       "id": "sunbin",
@@ -4836,7 +5080,9 @@
           "level": 1,
           "method": "蔡文姬阵地战直接抬血同样稳健且自带2技能弹射控制。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/118/118.jpg",
+      "difficulty": "易"
     },
     {
       "id": "liushan",
@@ -4875,7 +5121,9 @@
           "level": 1,
           "method": "大乔快速转线支援守塔并反推边路，化解刘禅抱团推塔。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/114/114.jpg",
+      "difficulty": "易"
     },
     {
       "id": "ming",
@@ -4914,7 +5162,9 @@
           "level": 1,
           "method": "大乔多线运营抓单，让缺乏视野与硬控的小明非常被动。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/501/501.jpg",
+      "difficulty": "易"
     },
     {
       "id": "flowborn_roam",
@@ -4953,7 +5203,9 @@
           "level": 1,
           "method": "东皇太一强压制专门针对敌方单核体系。"
         }
-      ]
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/585/585.jpg",
+      "difficulty": "易"
     }
   ],
   "updateStatus": "success"
