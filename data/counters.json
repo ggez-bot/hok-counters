@@ -73,7 +73,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/507/507.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "不祥征兆",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "dun",
@@ -114,7 +118,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/126/126.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "制裁之刃",
+        "碎星锤",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "sunce",
@@ -155,7 +164,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/510/510.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "反伤刺甲",
+        "纯净苍穹",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "ata",
@@ -196,7 +210,11 @@
         }
       ],
       "avatar": "https://world.honorofkings.com/zlkdatasys/images/image/20230215/16764542743510.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "制裁之刃",
+        "碎星锤"
+      ]
     },
     {
       "id": "allain",
@@ -237,7 +255,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/514/514.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "制裁之刃",
+        "不祥征兆"
+      ]
     },
     {
       "id": "biron",
@@ -278,7 +300,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/503/503.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "制裁之刃",
+        "不祥征兆",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "kaizer",
@@ -319,7 +346,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/193/193.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "碎星锤",
+        "不祥征兆",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "augran",
@@ -360,7 +392,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/517/517.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "制裁之刃",
+        "不祥征兆",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "miyue",
@@ -401,7 +438,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/121/121.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "制裁之刃",
+        "永夜守护"
+      ]
     },
     {
       "id": "fuzi",
@@ -442,7 +483,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/139/139.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "不祥征兆",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "charlotte",
@@ -483,7 +528,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/536/536.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "反伤刺甲",
+        "纯净苍穹"
+      ]
     },
     {
       "id": "heino_clash",
@@ -524,7 +573,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/563/563.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "制裁之刃",
+        "永夜守护"
+      ]
     },
     {
       "id": "lubu",
@@ -565,7 +618,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/123/123.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "不祥征兆",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "fatih",
@@ -606,7 +663,12 @@
         }
       ],
       "avatar": "https://world.honorofkings.com/zlkdatasys/images/image/20250513/17471254286955.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "制裁之刃",
+        "不祥征兆",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "xiangyu",
@@ -647,7 +709,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/135/135.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "碎星锤",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "lianpo",
@@ -688,7 +754,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/105/105.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "碎星锤",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "mayene",
@@ -729,7 +799,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/564/564.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "反伤刺甲",
+        "纯净苍穹"
+      ]
     },
     {
       "id": "mulan",
@@ -770,7 +844,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/154/154.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "反伤刺甲",
+        "纯净苍穹"
+      ]
     },
     {
       "id": "guanyu",
@@ -811,7 +889,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/140/140.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "抵抗之靴",
+        "不祥征兆"
+      ]
     },
     {
       "id": "nezha",
@@ -852,7 +934,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/180/180.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "碎星锤",
+        "不祥征兆",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "liubang",
@@ -893,7 +980,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/149/149.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "碎星锤",
+        "不祥征兆",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "dharma",
@@ -934,7 +1026,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/134/134.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "抵抗之靴",
+        "不祥征兆"
+      ]
     },
     {
       "id": "yangjian",
@@ -975,7 +1071,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/178/178.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "制裁之刃",
+        "不祥征兆",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "wuyan",
@@ -1016,7 +1117,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/117/117.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "抵抗之靴",
+        "不祥征兆"
+      ]
     },
     {
       "id": "baiqi",
@@ -1057,7 +1162,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/120/120.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "制裁之刃",
+        "碎星锤",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "butterfly",
@@ -1098,7 +1208,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/646/646.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "反伤刺甲",
+        "纯净苍穹"
+      ]
     },
     {
       "id": "augran_jg",
@@ -1139,7 +1253,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/517/517.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "制裁之刃",
+        "不祥征兆",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "sima_yi",
@@ -1180,7 +1299,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/137/137.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "魔女斗篷",
+        "反伤刺甲",
+        "纯净苍穹"
+      ]
     },
     {
       "id": "arke",
@@ -1221,7 +1345,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/116/116.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "反伤刺甲",
+        "纯净苍穹"
+      ]
     },
     {
       "id": "libai",
@@ -1262,7 +1390,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/131/131.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "反伤刺甲",
+        "纯净苍穹"
+      ]
     },
     {
       "id": "gaochanggong",
@@ -1303,7 +1435,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/153/153.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "反伤刺甲",
+        "纯净苍穹"
+      ]
     },
     {
       "id": "hanxin",
@@ -1344,7 +1480,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/150/150.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "不祥征兆",
+        "反伤刺甲",
+        "纯净苍穹"
+      ]
     },
     {
       "id": "musashi",
@@ -1385,7 +1526,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/130/130.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "反伤刺甲",
+        "纯净苍穹"
+      ]
     },
     {
       "id": "lam",
@@ -1426,7 +1571,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/528/528.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "制裁之刃",
+        "反伤刺甲",
+        "纯净苍穹"
+      ]
     },
     {
       "id": "wukong",
@@ -1467,7 +1617,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/167/167.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "反伤刺甲",
+        "纯净苍穹"
+      ]
     },
     {
       "id": "kaizer_jg",
@@ -1508,7 +1662,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/193/193.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "碎星锤",
+        "不祥征兆",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "drbian",
@@ -1549,7 +1708,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/119/119.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "梦魇之牙",
+        "永夜守护"
+      ]
     },
     {
       "id": "angela",
@@ -1590,7 +1753,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/142/142.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "魔女斗篷",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "daji",
@@ -1631,7 +1798,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/109/109.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "魔女斗篷",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "nuwa",
@@ -1672,7 +1843,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/179/179.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "永夜守护",
+        "魔女斗篷",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "liang_mid",
@@ -1713,7 +1889,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/156/156.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "抵抗之靴",
+        "魔女斗篷"
+      ]
     },
     {
       "id": "milady",
@@ -1754,7 +1934,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/504/504.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "永夜守护",
+        "魔女斗篷",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "ladyzhen",
@@ -1795,7 +1980,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/127/127.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "永夜守护",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "diaochan",
@@ -1836,7 +2025,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/141/141.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "梦魇之牙",
+        "永夜守护"
+      ]
     },
     {
       "id": "wangzhaojun",
@@ -1877,7 +2070,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/152/152.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "永夜守护",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "heino_mid",
@@ -1918,7 +2115,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/563/563.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "梦魇之牙",
+        "永夜守护"
+      ]
     },
     {
       "id": "mozi_mid",
@@ -1959,7 +2160,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/108/108.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "永夜守护",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "houyi",
@@ -2000,7 +2205,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/169/169.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "不祥征兆",
+        "影忍之足"
+      ]
     },
     {
       "id": "aoyin",
@@ -2041,7 +2250,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/519/519.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "不祥征兆",
+        "反伤刺甲"
+      ]
     },
     {
       "id": "garo",
@@ -2082,7 +2295,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/508/508.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "不祥征兆",
+        "影忍之足"
+      ]
     },
     {
       "id": "luban",
@@ -2123,7 +2340,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/112/112.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "不祥征兆",
+        "影忍之足"
+      ]
     },
     {
       "id": "marcopolo",
@@ -2164,7 +2385,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/132/132.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "不祥征兆",
+        "反伤刺甲"
+      ]
     },
     {
       "id": "ladysun",
@@ -2205,7 +2430,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/111/111.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "不祥征兆",
+        "影忍之足"
+      ]
     },
     {
       "id": "consort_yu",
@@ -2246,7 +2475,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/174/174.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "不祥征兆",
+        "影忍之足"
+      ]
     },
     {
       "id": "erin",
@@ -2287,7 +2520,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/155/155.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "永夜守护",
+        "不祥征兆"
+      ]
     },
     {
       "id": "direnjie",
@@ -2328,7 +2565,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/133/133.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "不祥征兆",
+        "影忍之足"
+      ]
     },
     {
       "id": "arli",
@@ -2369,7 +2610,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/199/199.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "不祥征兆",
+        "影忍之足"
+      ]
     },
     {
       "id": "caiyan",
@@ -2410,7 +2655,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/184/184.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "梦魇之牙",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "donghuang",
@@ -2451,7 +2700,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/187/187.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "梦魇之牙",
+        "碎星锤",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "dyadia",
@@ -2492,7 +2746,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/577/577.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "梦魇之牙",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "zhangfei",
@@ -2533,7 +2791,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/171/171.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "碎星锤",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "daqiao",
@@ -2574,7 +2836,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/191/191.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "抵抗之靴",
+        "梦魇之牙"
+      ]
     },
     {
       "id": "guiguzi",
@@ -2615,7 +2881,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/189/189.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "抵抗之靴",
+        "梦魇之牙"
+      ]
     },
     {
       "id": "dun_roam",
@@ -2656,7 +2926,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/126/126.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "梦魇之牙",
+        "碎星锤",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "mozi_roam",
@@ -2697,7 +2972,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/108/108.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "永夜守护",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "yaria",
@@ -2738,7 +3017,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/505/505.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "抵抗之靴",
+        "梦魇之牙"
+      ]
     },
     {
       "id": "dolia",
@@ -2779,7 +3062,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/159/159.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "梦魇之牙",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "liang_roam",
@@ -2820,7 +3107,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/156/156.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "抵抗之靴",
+        "梦魇之牙"
+      ]
     },
     {
       "id": "zhuangzi",
@@ -2861,7 +3152,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/113/113.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "碎星锤",
+        "抵抗之靴",
+        "梦魇之牙"
+      ]
     },
     {
       "id": "florentino",
@@ -2903,7 +3199,12 @@
         }
       ],
       "avatar": "https://cdngarenanow-a.akamaihd.net/mgames/kgcenter/tw/client/GameData/Hero/78/20190221061837-7570.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "制裁之刃",
+        "不祥征兆",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "devara",
@@ -2944,7 +3245,12 @@
         }
       ],
       "avatar": "https://world.honorofkings.com/zlkdatasys/images/image/20260521/17793517803676.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "制裁之刃",
+        "永夜守护",
+        "不祥征兆"
+      ]
     },
     {
       "id": "chicha",
@@ -2985,7 +3291,11 @@
         }
       ],
       "avatar": "https://world.honorofkings.com/zlkdatasys/images/image/20251124/17639699141923.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "制裁之刃",
+        "不祥征兆"
+      ]
     },
     {
       "id": "umbrosa",
@@ -3026,7 +3336,11 @@
         }
       ],
       "avatar": "https://world.honorofkings.com/zlkdatasys/images/image/20250801/17540349974832.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "制裁之刃",
+        "不祥征兆"
+      ]
     },
     {
       "id": "arthur",
@@ -3067,7 +3381,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/166/166.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "碎星锤",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "flowborn_clash",
@@ -3108,7 +3426,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/581/581.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "碎星锤",
+        "不祥征兆",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "menki",
@@ -3149,7 +3472,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/198/198.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "碎星锤",
+        "不祥征兆",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "zilong",
@@ -3190,7 +3518,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/107/107.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "反伤刺甲",
+        "纯净苍穹",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "kongming_jg",
@@ -3231,7 +3564,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/190/190.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "魔女斗篷",
+        "不祥征兆",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "feyd",
@@ -3272,7 +3610,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/542/542.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "反伤刺甲",
+        "纯净苍穹"
+      ]
     },
     {
       "id": "yao",
@@ -3313,7 +3655,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/522/522.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "反伤刺甲",
+        "纯净苍穹"
+      ]
     },
     {
       "id": "agudo",
@@ -3354,7 +3700,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/533/533.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "制裁之刃",
+        "不祥征兆",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "luna",
@@ -3395,7 +3746,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/146/146.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "制裁之刃",
+        "永夜守护"
+      ]
     },
     {
       "id": "jing",
@@ -3436,7 +3791,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/531/531.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "反伤刺甲",
+        "纯净苍穹"
+      ]
     },
     {
       "id": "pei",
@@ -3477,7 +3836,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/502/502.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "不祥征兆",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "ukyo",
@@ -3518,7 +3881,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/163/163.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "反伤刺甲",
+        "纯净苍穹"
+      ]
     },
     {
       "id": "nakoruru",
@@ -3559,7 +3926,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/162/162.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "反伤刺甲",
+        "纯净苍穹"
+      ]
     },
     {
       "id": "cirrus",
@@ -3600,7 +3971,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/506/506.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "反伤刺甲",
+        "纯净苍穹"
+      ]
     },
     {
       "id": "liubei",
@@ -3641,7 +4016,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/170/170.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "制裁之刃",
+        "不祥征兆"
+      ]
     },
     {
       "id": "athena",
@@ -3682,7 +4061,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/183/183.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "反伤刺甲",
+        "纯净苍穹"
+      ]
     },
     {
       "id": "xuance",
@@ -3723,7 +4106,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/195/195.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "抵抗之靴",
+        "不祥征兆"
+      ]
     },
     {
       "id": "flowborn_jg",
@@ -3764,7 +4151,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/583/583.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "反伤刺甲",
+        "纯净苍穹"
+      ]
     },
     {
       "id": "lorion",
@@ -3806,7 +4197,12 @@
         }
       ],
       "avatar": "https://cdngarenanow-a.akamaihd.net/mgames/kgcenter/tw/client/GameData/Hero/110/53900.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "永夜守护",
+        "魔女斗篷",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "wangwei",
@@ -3847,7 +4243,12 @@
         }
       ],
       "avatar": "https://world.honorofkings.com/zlkdatasys/images/image/20260915/17894551128353.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "永夜守护",
+        "魔女斗篷",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "kongming_mid",
@@ -3888,7 +4289,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/190/190.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "魔女斗篷",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "yixing",
@@ -3929,7 +4334,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/197/197.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "永夜守护",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "haya",
@@ -3970,7 +4379,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/521/521.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "永夜守护",
+        "魔女斗篷",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "xiaoqiao",
@@ -4011,7 +4425,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/106/106.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "魔女斗篷",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "shi",
@@ -4052,7 +4470,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/523/523.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "永夜守护",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "zhouyu",
@@ -4093,7 +4515,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/124/124.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "永夜守护",
+        "魔女斗篷",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "ziya",
@@ -4134,7 +4561,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/148/148.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "永夜守护",
+        "魔女斗篷",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "mai",
@@ -4175,7 +4607,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/157/157.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "魔女斗篷",
+        "辉月"
+      ]
     },
     {
       "id": "shangguan",
@@ -4216,7 +4652,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/513/513.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "魔女斗篷",
+        "辉月"
+      ]
     },
     {
       "id": "flowborn_mid",
@@ -4257,7 +4697,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/582/582.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "永夜守护",
+        "魔女斗篷",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "garuda",
@@ -4298,7 +4743,11 @@
         }
       ],
       "avatar": "https://world.honorofkings.com/zlkdatasys/images/image/20250925/17587939256234.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "魔女斗篷",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "gao",
@@ -4339,7 +4788,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/115/115.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "永夜守护",
+        "魔女斗篷",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "chano",
@@ -4380,7 +4834,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/177/177.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "不祥征兆",
+        "影忍之足"
+      ]
     },
     {
       "id": "alessio",
@@ -4421,7 +4879,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/545/545.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "不祥征兆",
+        "影忍之足"
+      ]
     },
     {
       "id": "shouyue",
@@ -4462,7 +4924,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/196/196.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "不祥征兆",
+        "影忍之足"
+      ]
     },
     {
       "id": "mengya",
@@ -4503,7 +4969,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/524/524.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "不祥征兆",
+        "影忍之足"
+      ]
     },
     {
       "id": "huangzhong",
@@ -4544,7 +5014,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/192/192.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "不祥征兆",
+        "影忍之足"
+      ]
     },
     {
       "id": "fang",
@@ -4585,7 +5059,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/173/173.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "不祥征兆",
+        "影忍之足"
+      ]
     },
     {
       "id": "luara",
@@ -4626,7 +5104,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/547/547.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "不祥征兆",
+        "影忍之足"
+      ]
     },
     {
       "id": "flowborn_farm",
@@ -4667,7 +5149,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/584/584.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "不祥征兆",
+        "影忍之足"
+      ]
     },
     {
       "id": "annette",
@@ -4709,7 +5195,11 @@
         }
       ],
       "avatar": "https://cdngarenanow-a.akamaihd.net/mgames/kgcenter/tw/client/GameData/Hero/72/20180830094302-1327.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "抵抗之靴",
+        "梦魇之牙"
+      ]
     },
     {
       "id": "lapulapu",
@@ -4750,7 +5240,11 @@
         }
       ],
       "avatar": "https://world.honorofkings.com/zlkdatasys/images/image/20251024/17613060736205.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "碎星锤",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "sakeer",
@@ -4791,7 +5285,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/534/534.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "梦魇之牙",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "kui",
@@ -4832,7 +5330,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/175/175.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "抵抗之靴",
+        "梦魇之牙"
+      ]
     },
     {
       "id": "sunbin",
@@ -4873,7 +5375,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/118/118.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "抵抗之靴",
+        "梦魇之牙"
+      ]
     },
     {
       "id": "liushan",
@@ -4914,7 +5420,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/114/114.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "碎星锤",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "ming",
@@ -4955,7 +5465,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/501/501.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "抵抗之靴",
+        "梦魇之牙"
+      ]
     },
     {
       "id": "flowborn_roam",
@@ -4996,7 +5510,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/585/585.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "抵抗之靴",
+        "梦魇之牙"
+      ]
     },
     {
       "id": "lianpo_roam",
@@ -5037,7 +5555,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/105/105.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "碎星锤",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "wangzhaojun_roam",
@@ -5078,7 +5600,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/152/152.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "永夜守护",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "arthur_jg",
@@ -5119,7 +5645,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/166/166.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "碎星锤",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "umbrosa_jg",
@@ -5160,7 +5690,11 @@
         }
       ],
       "avatar": "https://world.honorofkings.com/zlkdatasys/images/image/20250801/17540349974832.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "制裁之刃",
+        "不祥征兆"
+      ]
     },
     {
       "id": "menki_jg",
@@ -5201,7 +5735,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/198/198.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "碎星锤",
+        "不祥征兆",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "yangjian_jg",
@@ -5242,7 +5781,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/178/178.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "制裁之刃",
+        "不祥征兆",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "zhuangzi_clash",
@@ -5283,7 +5827,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/113/113.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "碎星锤",
+        "不祥征兆",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "donghuang_clash",
@@ -5324,7 +5873,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/187/187.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "制裁之刃",
+        "碎星锤",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "chicha_jg",
@@ -5365,7 +5919,11 @@
         }
       ],
       "avatar": "https://world.honorofkings.com/zlkdatasys/images/image/20251124/17639699141923.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "制裁之刃",
+        "不祥征兆"
+      ]
     },
     {
       "id": "devara_jg",
@@ -5406,7 +5964,12 @@
         }
       ],
       "avatar": "https://world.honorofkings.com/zlkdatasys/images/image/20260521/17793517803676.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "制裁之刃",
+        "永夜守护",
+        "不祥征兆"
+      ]
     },
     {
       "id": "ata_jg",
@@ -5447,7 +6010,11 @@
         }
       ],
       "avatar": "https://world.honorofkings.com/zlkdatasys/images/image/20230215/16764542743510.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "制裁之刃",
+        "碎星锤"
+      ]
     },
     {
       "id": "fatih_jg",
@@ -5488,7 +6055,12 @@
         }
       ],
       "avatar": "https://world.honorofkings.com/zlkdatasys/images/image/20250513/17471254286955.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "制裁之刃",
+        "不祥征兆",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "yao_clash",
@@ -5529,7 +6101,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/522/522.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "反伤刺甲",
+        "纯净苍穹"
+      ]
     },
     {
       "id": "sima_yi_mid",
@@ -5570,7 +6146,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/137/137.jpg",
-      "difficulty": "难"
+      "difficulty": "难",
+      "counterItems": [
+        "魔女斗篷",
+        "辉月"
+      ]
     },
     {
       "id": "fang_jg",
@@ -5611,7 +6191,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/173/173.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "不祥征兆",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "xiangyu_roam",
@@ -5652,7 +6236,11 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/135/135.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "碎星锤",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "liubang_roam",
@@ -5693,7 +6281,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/149/149.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "碎星锤",
+        "抵抗之靴",
+        "梦魇之牙"
+      ]
     },
     {
       "id": "sunce_jg",
@@ -5734,7 +6327,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/510/510.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "反伤刺甲",
+        "纯净苍穹",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "baiqi_roam",
@@ -5775,7 +6373,12 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/120/120.jpg",
-      "difficulty": "易"
+      "difficulty": "易",
+      "counterItems": [
+        "梦魇之牙",
+        "碎星锤",
+        "抵抗之靴"
+      ]
     },
     {
       "id": "ukyo_clash",
@@ -5816,8 +6419,32 @@
         }
       ],
       "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/163/163.jpg",
-      "difficulty": "普"
+      "difficulty": "普",
+      "counterItems": [
+        "反伤刺甲",
+        "纯净苍穹"
+      ]
     }
   ],
-  "updateStatus": "success"
+  "updateStatus": "success",
+  "items": {
+    "制裁之刃": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/11210.jpg",
+    "梦魇之牙": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/12211.jpg",
+    "抵抗之靴": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1422.jpg",
+    "影忍之足": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1421.jpg",
+    "魔女斗篷": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1335.jpg",
+    "永夜守护": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1347.jpg",
+    "不祥征兆": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1333.jpg",
+    "极寒风暴": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1336.jpg",
+    "反伤刺甲": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1327.jpg",
+    "纯净苍穹": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/11311.jpg",
+    "辉月": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1239.jpg",
+    "名刀·司命": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1127.jpg",
+    "碎星锤": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1131.jpg",
+    "破晓": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1155.jpg",
+    "虚无法杖": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1231.jpg",
+    "炽热支配": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1227.jpg",
+    "红莲斗篷": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1331.jpg",
+    "旭日初光": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1353.jpg"
+  }
 }
