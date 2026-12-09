@@ -37,6 +37,13 @@
     .avatar-card:hover .avatar-ring {
       transform: translateY(-2px);
     }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
     .glass-card {
       background: linear-gradient(180deg, rgba(20, 28, 46, 0.96) 0%, rgba(13, 19, 33, 0.98) 100%);
       border: 1px solid rgba(148, 163, 184, 0.14);
@@ -8514,6 +8521,65 @@
                               "sameLane": false
                         }
                   ]
+            },
+            {
+                  "id": "dun_jg",
+                  "lane": "jungle",
+                  "nameEn": "Dun",
+                  "nameCn": "夏侯惇",
+                  "tier": "A",
+                  "winRate": 51.7,
+                  "pickRate": 1.2,
+                  "banRate": 0.4,
+                  "color": "#0284c7",
+                  "weakness": "肉野夏侯惇刷野与转线偏慢，怕高机动野核反野拉扯、持续法伤/百分比伤害融化，残血被动回血怕重伤。",
+                  "counters": [
+                        {
+                              "id": "luna",
+                              "level": 2,
+                              "method": "无限月下连招与高额法伤无视夏侯惇物抗，轻松风筝躲开1技能二段与大招。"
+                        },
+                        {
+                              "id": "musashi",
+                              "level": 2,
+                              "method": "大招重伤直接废掉夏侯惇残血被动回血，贴身强化普攻拆盾压制力极强。"
+                        },
+                        {
+                              "id": "augran_jg",
+                              "level": 2,
+                              "method": "高额持续回复与斩杀机制在野区长线拼刀中完胜夏侯惇，刷野转线节奏也更快。"
+                        },
+                        {
+                              "id": "jing",
+                              "level": 1,
+                              "method": "极快刷野与多段换位机动，全程控图反野拉扯，让腿短的夏侯惇疲于奔命。"
+                        },
+                        {
+                              "id": "hanxin",
+                              "level": 1,
+                              "method": "多段位移高频反野断节奏并拉扯视野，避开正面硬拼即可用经济差压垮肉野。"
+                        }
+                  ],
+                  "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/126/126.jpg",
+                  "difficulty": "易",
+                  "counterItems": [
+                        {
+                              "name": "制裁之刃",
+                              "sameLane": true
+                        },
+                        {
+                              "name": "碎星锤",
+                              "sameLane": true
+                        },
+                        {
+                              "name": "抵抗之靴",
+                              "sameLane": true
+                        },
+                        {
+                              "name": "虚无法杖",
+                              "sameLane": false
+                        }
+                  ]
             }
       ],
       "updateStatus": "success",
@@ -8772,16 +8838,28 @@
         .join("");
     }
 
-    function renderHeroCard(h) {
+    function renderHeroCard(h, compact = false) {
       const isSelected = state.overlayOpen && h.id === state.selectedHeroId && h.lane === state.selectedHeroLane;
       const lanes = state.multiLaneMap.get(h.nameEn.toLowerCase()) || [];
       const isMulti = lanes.length > 1;
+      const cardSizing = compact
+        ? "w-[56px] shrink-0 sm:w-auto rounded-lg sm:rounded-xl p-1 sm:p-2"
+        : "rounded-xl p-1 sm:p-2";
+      const avatarSizing = compact
+        ? "avatar-ring mb-0.5 sm:mb-1 h-10 w-10 sm:h-14 sm:w-14 text-xs sm:text-base"
+        : "avatar-ring mb-1 h-12 w-12 sm:h-14 sm:w-14 text-sm sm:text-base";
+      const nameSizing = compact
+        ? "w-full truncate text-[10px] sm:text-xs font-semibold text-slate-100 leading-tight"
+        : "w-full truncate text-[11px] sm:text-xs font-semibold text-slate-100 leading-tight";
+      const statsRowClass = compact
+        ? "hidden sm:flex mt-1 items-center justify-center gap-1 text-[10px] whitespace-nowrap"
+        : "mt-0.5 sm:mt-1 flex items-center justify-center gap-0.5 sm:gap-1 text-[9px] sm:text-[10px] whitespace-nowrap";
       return `
         <button
           type="button"
           data-hero-id="${h.id}"
           data-hero-lane="${h.lane}"
-          class="avatar-card group relative flex flex-col items-center rounded-xl border p-1 sm:p-2 text-center transition ${
+          class="avatar-card group relative flex flex-col items-center border text-center transition ${cardSizing} ${
             isSelected
               ? "border-amber-400 bg-amber-500/15 shadow-lg shadow-amber-500/10"
               : "border-slate-800/90 bg-slate-900/65 hover:border-slate-700 hover:bg-slate-800/80 active:scale-95"
@@ -8794,13 +8872,13 @@
           }
           ${
             isMulti
-              ? `<span title="摇摆位置英雄，当前仅显示本分路数据" class="pointer-events-none absolute right-0.5 top-0.5 z-10 rounded bg-slate-950/90 px-1 text-[8px] sm:text-[9px] font-semibold leading-tight shadow-sm text-amber-300 border-amber-500/50 border">摇摆</span>`
+              ? `<span title="摇摆位置英雄，当前仅显示本分路数据" class="pointer-events-none absolute right-0.5 top-0.5 z-10 rounded bg-slate-950/90 px-1 text-[7px] sm:text-[9px] font-semibold leading-tight shadow-sm text-amber-300 border-amber-500/50 border">摇摆</span>`
               : ""
           }
-          ${renderAvatar(h, "avatar-ring mb-1 h-12 w-12 sm:h-14 sm:w-14 text-sm sm:text-base", "rounded-lg", `border-2 ${isSelected ? "border-amber-400" : "border-slate-700/80"}`)}
-          <div class="w-full truncate text-[11px] sm:text-xs font-semibold text-slate-100 leading-tight" title="${h.nameCn}">${h.nameCn.replace(/^元流之子\(/, "元流(")}</div>
+          ${renderAvatar(h, avatarSizing, "rounded-lg", `border-2 ${isSelected ? "border-amber-400" : "border-slate-700/80"}`)}
+          <div class="${nameSizing}" title="${h.nameCn}">${h.nameCn.replace(/^元流之子\(/, "元流(")}</div>
           <div class="hidden sm:block w-full truncate text-[10px] text-slate-400">${h.nameEn}</div>
-          <div class="mt-0.5 sm:mt-1 flex items-center justify-center gap-0.5 sm:gap-1 text-[9px] sm:text-[10px] whitespace-nowrap">
+          <div class="${statsRowClass}">
             <span class="rounded border px-1 font-bold ${tierBadgeColor(h.tier)}">${h.tier}</span>
             <span class="font-semibold ${diffColor(h.difficulty)}">${h.difficulty || "普"}</span>
             <span class="font-medium ${h.winRate >= 50 ? "text-emerald-400/70" : "text-slate-500"}"><span class="sm:hidden">${Math.round(h.winRate)}%</span><span class="hidden sm:inline">${h.winRate.toFixed(1)}%</span></span>
@@ -8833,21 +8911,25 @@
       emptyEl.classList.add("hidden");
 
       if (state.activeLetter) {
-        // 首字母模式：按 5 个分路紧凑分栏（仅渲染有英雄的分路，尽量一屏显示）
-        grid.className = "space-y-1.5 sm:space-y-2.5";
+        // 首字母模式：手机端采用左侧分路标签 + 右侧单行紧凑头像条，确保 5 个分路同屏可见；桌面端保持多列网格
+        grid.className = "space-y-1 sm:space-y-2.5";
         const sections = state.dataset.lanes
           .map((lane) => {
             const group = filtered.filter((h) => h.lane === lane.id);
             if (!group.length) return "";
             return `
-              <section class="rounded-xl border border-slate-800/70 bg-slate-950/40 p-1.5 sm:p-2">
-                <div class="mb-1 flex items-center gap-1.5 px-0.5">
-                  <span class="inline-block h-2 w-1 rounded-full bg-amber-400"></span>
-                  <span class="text-[11px] font-bold text-slate-200">${lane.name}</span>
+              <section class="flex sm:block items-stretch gap-1.5 rounded-xl border border-slate-800/70 bg-slate-950/40 p-1 sm:p-2">
+                <div class="flex sm:hidden w-10 shrink-0 flex-col items-center justify-center rounded-lg border-l-2 border-amber-400/80 bg-slate-900/90 px-1 py-1 text-center">
+                  <span class="text-[11px] font-bold leading-tight text-slate-200">${lane.short || lane.name}</span>
+                  <span class="mt-0.5 text-[9px] leading-none text-slate-500">${group.length}位</span>
+                </div>
+                <div class="hidden sm:flex mb-1.5 items-center gap-1.5 px-0.5">
+                  <span class="inline-block h-2.5 w-1 rounded-full bg-amber-400"></span>
+                  <span class="text-xs font-bold text-slate-200">${lane.name}</span>
                   <span class="text-[10px] text-slate-500">${group.length}位</span>
                 </div>
-                <div class="grid grid-cols-5 gap-1 sm:grid-cols-7 md:grid-cols-8 lg:grid-cols-9 sm:gap-2">
-                  ${group.map(renderHeroCard).join("")}
+                <div class="flex flex-nowrap overflow-x-auto no-scrollbar gap-1.5 flex-1 min-w-0 sm:grid sm:grid-cols-7 md:grid-cols-8 lg:grid-cols-9 sm:gap-2 sm:overflow-visible">
+                  ${group.map((h) => renderHeroCard(h, true)).join("")}
                 </div>
               </section>
             `;
@@ -8857,7 +8939,7 @@
         grid.innerHTML = sections;
       } else {
         grid.className = "grid grid-cols-5 gap-1 sm:grid-cols-7 md:grid-cols-8 lg:grid-cols-9 sm:gap-2";
-        grid.innerHTML = filtered.map(renderHeroCard).join("");
+        grid.innerHTML = filtered.map((h) => renderHeroCard(h, false)).join("");
       }
     }
 
@@ -8894,7 +8976,7 @@
         .filter((l) => l !== hero.lane)
         .map((lid) => {
           const lo = state.dataset.lanes.find((x) => x.id === lid);
-          return `<button type="button" data-jump-lane="${lid}" data-jump-name="${hero.nameEn}" class="inline-flex items-center gap-0.5 rounded-md border border-amber-500/40 bg-amber-500/15 px-2.5 py-1 text-xs font-semibold text-amber-300 hover:bg-amber-500/25 active:scale-95 transition">切${lo ? (lo.short || lo.name) : lid} →</button>`;
+          return `<button type="button" data-jump-lane="${lid}" data-jump-name="${hero.nameEn}" class="inline-flex items-center gap-0.5 whitespace-nowrap rounded-md border border-amber-500/40 bg-amber-500/15 px-2.5 py-1 text-xs font-semibold text-amber-300 hover:bg-amber-500/25 active:scale-95 transition">切${lo ? (lo.short || lo.name) : lid} →</button>`;
         })
         .join("");
 
@@ -8916,8 +8998,8 @@
                 <div class="mt-0.5 flex flex-wrap items-center gap-x-3 text-[11px] text-slate-400">
                   <span>胜率 <strong class="${hero.winRate >= 50 ? "text-emerald-400" : "text-slate-200"}">${hero.winRate.toFixed(1)}%</strong></span>
                   <span>Ban <strong class="${hero.banRate >= 2.5 ? "text-rose-400" : "text-slate-200"}">${hero.banRate.toFixed(1)}%</strong></span>
-                  ${otherLanes}
                 </div>
+                ${otherLanes ? `<div class="mt-1.5 flex flex-wrap items-center gap-1.5">${otherLanes}</div>` : ""}
               </div>
             </div>
 

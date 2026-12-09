@@ -8330,6 +8330,65 @@
           "sameLane": false
         }
       ]
+    },
+    {
+      "id": "dun_jg",
+      "lane": "jungle",
+      "nameEn": "Dun",
+      "nameCn": "夏侯惇",
+      "tier": "A",
+      "winRate": 51.7,
+      "pickRate": 1.2,
+      "banRate": 0.4,
+      "color": "#0284c7",
+      "weakness": "肉野夏侯惇刷野与转线偏慢，怕高机动野核反野拉扯、持续法伤/百分比伤害融化，残血被动回血怕重伤。",
+      "counters": [
+        {
+          "id": "luna",
+          "level": 2,
+          "method": "无限月下连招与高额法伤无视夏侯惇物抗，轻松风筝躲开1技能二段与大招。"
+        },
+        {
+          "id": "musashi",
+          "level": 2,
+          "method": "大招重伤直接废掉夏侯惇残血被动回血，贴身强化普攻拆盾压制力极强。"
+        },
+        {
+          "id": "augran_jg",
+          "level": 2,
+          "method": "高额持续回复与斩杀机制在野区长线拼刀中完胜夏侯惇，刷野转线节奏也更快。"
+        },
+        {
+          "id": "jing",
+          "level": 1,
+          "method": "极快刷野与多段换位机动，全程控图反野拉扯，让腿短的夏侯惇疲于奔命。"
+        },
+        {
+          "id": "hanxin",
+          "level": 1,
+          "method": "多段位移高频反野断节奏并拉扯视野，避开正面硬拼即可用经济差压垮肉野。"
+        }
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/126/126.jpg",
+      "difficulty": "易",
+      "counterItems": [
+        {
+          "name": "制裁之刃",
+          "sameLane": true
+        },
+        {
+          "name": "碎星锤",
+          "sameLane": true
+        },
+        {
+          "name": "抵抗之靴",
+          "sameLane": true
+        },
+        {
+          "name": "虚无法杖",
+          "sameLane": false
+        }
+      ]
     }
   ],
   "updateStatus": "success",
