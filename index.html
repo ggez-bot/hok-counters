@@ -66,7 +66,7 @@
 
     <!-- 26-Letter Pinyin Quick Index (above lane tabs) -->
     <div class="mx-auto max-w-6xl border-t border-slate-800/60 px-2 py-1.5 sm:px-5">
-      <div id="alpha-bar" class="grid grid-cols-7 sm:grid-cols-[repeat(13,minmax(0,1fr))] lg:grid-cols-[repeat(26,minmax(0,1fr))] gap-1.5 sm:gap-1" aria-label="拼音首字母筛选">
+      <div id="alpha-bar" class="grid grid-cols-9 sm:grid-cols-none sm:grid-flow-col sm:auto-cols-fr gap-1" aria-label="拼音首字母筛选">
         <!-- Rendered by JS -->
       </div>
     </div>
@@ -8629,23 +8629,20 @@
       const container = document.getElementById("alpha-bar");
       container.innerHTML = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
         .split("")
+        .filter((ltr) => (state.letterMap.get(ltr) || []).length > 0)
         .map((ltr) => {
           const list = state.letterMap.get(ltr) || [];
-          const hasAny = list.length > 0;
           const active = state.activeLetter === ltr;
           return `
             <button
               type="button"
               data-letter="${ltr}"
-              ${hasAny ? "" : "disabled"}
-              class="h-9 sm:h-8 rounded-lg text-sm sm:text-xs font-bold leading-none transition flex items-center justify-center active:scale-95 ${
+              class="h-[30px] sm:h-7 rounded-md text-xs font-bold leading-none transition flex items-center justify-center active:scale-95 ${
                 active
                   ? "bg-amber-500 text-slate-950 shadow-sm shadow-amber-500/30"
-                  : hasAny
-                    ? "bg-slate-800/70 text-slate-200 hover:bg-slate-700 hover:text-amber-300"
-                    : "bg-slate-900/40 text-slate-600/50 cursor-default"
+                  : "bg-slate-800/70 text-slate-200 hover:bg-slate-700 hover:text-amber-300"
               }"
-              title="${hasAny ? `${ltr} (${list.length}位)` : `${ltr} (无)`}"
+              title="${ltr} (${list.length}位)"
             >${ltr}</button>
           `;
         })
