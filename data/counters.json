@@ -135,11 +135,11 @@
           "sameLane": true
         },
         {
-          "name": "碎星锤",
+          "name": "红莲斗篷",
           "sameLane": true
         },
         {
-          "name": "抵抗之靴",
+          "name": "碎星锤",
           "sameLane": true
         }
       ]
@@ -245,11 +245,11 @@
           "sameLane": true
         },
         {
-          "name": "碎星锤",
+          "name": "红莲斗篷",
           "sameLane": true
         },
         {
-          "name": "抵抗之靴",
+          "name": "碎星锤",
           "sameLane": true
         }
       ]
@@ -300,11 +300,11 @@
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "红莲斗篷",
           "sameLane": true
         },
         {
-          "name": "影忍之足",
+          "name": "不祥征兆",
           "sameLane": true
         }
       ]
@@ -355,11 +355,11 @@
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "红莲斗篷",
           "sameLane": true
         },
         {
-          "name": "影忍之足",
+          "name": "不祥征兆",
           "sameLane": true
         }
       ]
@@ -465,11 +465,11 @@
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "红莲斗篷",
           "sameLane": true
         },
         {
-          "name": "影忍之足",
+          "name": "不祥征兆",
           "sameLane": true
         }
       ]
@@ -520,12 +520,12 @@
           "sameLane": true
         },
         {
-          "name": "永夜守护",
+          "name": "红莲斗篷",
           "sameLane": true
         },
         {
-          "name": "反伤刺甲",
-          "sameLane": false
+          "name": "永夜守护",
+          "sameLane": true
         }
       ]
     },
@@ -685,12 +685,12 @@
           "sameLane": true
         },
         {
-          "name": "永夜守护",
+          "name": "红莲斗篷",
           "sameLane": true
         },
         {
-          "name": "反伤刺甲",
-          "sameLane": false
+          "name": "永夜守护",
+          "sameLane": true
         }
       ]
     },
@@ -795,11 +795,11 @@
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "红莲斗篷",
           "sameLane": true
         },
         {
-          "name": "影忍之足",
+          "name": "不祥征兆",
           "sameLane": true
         }
       ]
@@ -1290,11 +1290,11 @@
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "红莲斗篷",
           "sameLane": true
         },
         {
-          "name": "影忍之足",
+          "name": "不祥征兆",
           "sameLane": true
         }
       ]
@@ -1400,11 +1400,11 @@
           "sameLane": true
         },
         {
-          "name": "碎星锤",
+          "name": "红莲斗篷",
           "sameLane": true
         },
         {
-          "name": "抵抗之靴",
+          "name": "碎星锤",
           "sameLane": true
         }
       ]
@@ -1451,15 +1451,15 @@
       "difficulty": "普",
       "counterItems": [
         {
-          "name": "反伤刺甲",
-          "sameLane": true
-        },
-        {
           "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "名刀·司命",
+          "sameLane": true
+        },
+        {
+          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -1510,11 +1510,11 @@
           "sameLane": true
         },
         {
-          "name": "反伤刺甲",
+          "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "纯净苍穹",
+          "name": "名刀·司命",
           "sameLane": true
         }
       ]
@@ -1561,7 +1561,7 @@
       "difficulty": "难",
       "counterItems": [
         {
-          "name": "魔女斗篷",
+          "name": "破魔刀",
           "sameLane": true
         },
         {
@@ -1569,7 +1569,7 @@
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "魔女斗篷",
           "sameLane": false
         }
       ]
@@ -1616,15 +1616,15 @@
       "difficulty": "难",
       "counterItems": [
         {
-          "name": "反伤刺甲",
-          "sameLane": true
-        },
-        {
           "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "名刀·司命",
+          "sameLane": true
+        },
+        {
+          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -1671,15 +1671,15 @@
       "difficulty": "难",
       "counterItems": [
         {
-          "name": "反伤刺甲",
-          "sameLane": true
-        },
-        {
           "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "名刀·司命",
+          "sameLane": true
+        },
+        {
+          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -1726,15 +1726,15 @@
       "difficulty": "普",
       "counterItems": [
         {
-          "name": "反伤刺甲",
-          "sameLane": true
-        },
-        {
           "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "名刀·司命",
+          "sameLane": true
+        },
+        {
+          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -1781,15 +1781,15 @@
       "difficulty": "难",
       "counterItems": [
         {
-          "name": "反伤刺甲",
-          "sameLane": true
-        },
-        {
           "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "名刀·司命",
+          "sameLane": true
+        },
+        {
+          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -1836,15 +1836,15 @@
       "difficulty": "普",
       "counterItems": [
         {
-          "name": "反伤刺甲",
-          "sameLane": true
-        },
-        {
           "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "名刀·司命",
+          "sameLane": true
+        },
+        {
+          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -1895,11 +1895,11 @@
           "sameLane": true
         },
         {
-          "name": "反伤刺甲",
+          "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "纯净苍穹",
+          "name": "名刀·司命",
           "sameLane": true
         }
       ]
@@ -1946,15 +1946,15 @@
       "difficulty": "普",
       "counterItems": [
         {
-          "name": "反伤刺甲",
-          "sameLane": true
-        },
-        {
           "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "名刀·司命",
+          "sameLane": true
+        },
+        {
+          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -2661,15 +2661,15 @@
       "difficulty": "易",
       "counterItems": [
         {
+          "name": "逐日之弓",
+          "sameLane": true
+        },
+        {
           "name": "影忍之足",
           "sameLane": true
         },
         {
           "name": "不祥征兆",
-          "sameLane": true
-        },
-        {
-          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -2720,7 +2720,7 @@
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "纯净苍穹",
           "sameLane": true
         },
         {
@@ -2771,15 +2771,15 @@
       "difficulty": "普",
       "counterItems": [
         {
+          "name": "逐日之弓",
+          "sameLane": true
+        },
+        {
           "name": "影忍之足",
           "sameLane": true
         },
         {
           "name": "不祥征兆",
-          "sameLane": true
-        },
-        {
-          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -2826,15 +2826,15 @@
       "difficulty": "易",
       "counterItems": [
         {
+          "name": "逐日之弓",
+          "sameLane": true
+        },
+        {
           "name": "影忍之足",
           "sameLane": true
         },
         {
           "name": "不祥征兆",
-          "sameLane": true
-        },
-        {
-          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -2881,7 +2881,7 @@
       "difficulty": "难",
       "counterItems": [
         {
-          "name": "不祥征兆",
+          "name": "影忍之足",
           "sameLane": true
         },
         {
@@ -2889,7 +2889,7 @@
           "sameLane": true
         },
         {
-          "name": "抵抗之靴",
+          "name": "不祥征兆",
           "sameLane": false
         }
       ]
@@ -2940,7 +2940,7 @@
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "纯净苍穹",
           "sameLane": true
         },
         {
@@ -2995,7 +2995,7 @@
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "纯净苍穹",
           "sameLane": true
         },
         {
@@ -3046,7 +3046,7 @@
       "difficulty": "普",
       "counterItems": [
         {
-          "name": "魔女斗篷",
+          "name": "破魔刀",
           "sameLane": true
         },
         {
@@ -3054,7 +3054,7 @@
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "魔女斗篷",
           "sameLane": false
         }
       ]
@@ -3105,11 +3105,11 @@
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "逐日之弓",
           "sameLane": true
         },
         {
-          "name": "反伤刺甲",
+          "name": "不祥征兆",
           "sameLane": false
         }
       ]
@@ -3160,11 +3160,11 @@
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "逐日之弓",
           "sameLane": true
         },
         {
-          "name": "反伤刺甲",
+          "name": "不祥征兆",
           "sameLane": false
         }
       ]
@@ -3876,11 +3876,11 @@
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "红莲斗篷",
           "sameLane": true
         },
         {
-          "name": "影忍之足",
+          "name": "不祥征兆",
           "sameLane": true
         }
       ]
@@ -3931,12 +3931,12 @@
           "sameLane": true
         },
         {
-          "name": "永夜守护",
+          "name": "红莲斗篷",
           "sameLane": true
         },
         {
-          "name": "反伤刺甲",
-          "sameLane": false
+          "name": "永夜守护",
+          "sameLane": true
         }
       ]
     },
@@ -3986,11 +3986,11 @@
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "红莲斗篷",
           "sameLane": true
         },
         {
-          "name": "影忍之足",
+          "name": "不祥征兆",
           "sameLane": true
         }
       ]
@@ -4041,11 +4041,11 @@
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "红莲斗篷",
           "sameLane": true
         },
         {
-          "name": "影忍之足",
+          "name": "不祥征兆",
           "sameLane": true
         }
       ]
@@ -4253,15 +4253,15 @@
       "difficulty": "普",
       "counterItems": [
         {
-          "name": "反伤刺甲",
-          "sameLane": true
-        },
-        {
           "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "名刀·司命",
+          "sameLane": true
+        },
+        {
+          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -4308,7 +4308,7 @@
       "difficulty": "普",
       "counterItems": [
         {
-          "name": "魔女斗篷",
+          "name": "破魔刀",
           "sameLane": true
         },
         {
@@ -4316,7 +4316,7 @@
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "魔女斗篷",
           "sameLane": false
         }
       ]
@@ -4363,15 +4363,15 @@
       "difficulty": "难",
       "counterItems": [
         {
-          "name": "反伤刺甲",
-          "sameLane": true
-        },
-        {
           "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "名刀·司命",
+          "sameLane": true
+        },
+        {
+          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -4418,15 +4418,15 @@
       "difficulty": "难",
       "counterItems": [
         {
-          "name": "反伤刺甲",
-          "sameLane": true
-        },
-        {
           "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "名刀·司命",
+          "sameLane": true
+        },
+        {
+          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -4477,11 +4477,11 @@
           "sameLane": true
         },
         {
-          "name": "反伤刺甲",
+          "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "纯净苍穹",
+          "name": "名刀·司命",
           "sameLane": true
         }
       ]
@@ -4532,7 +4532,7 @@
           "sameLane": true
         },
         {
-          "name": "魔女斗篷",
+          "name": "破魔刀",
           "sameLane": true
         },
         {
@@ -4583,15 +4583,15 @@
       "difficulty": "难",
       "counterItems": [
         {
-          "name": "反伤刺甲",
-          "sameLane": true
-        },
-        {
           "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "名刀·司命",
+          "sameLane": true
+        },
+        {
+          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -4638,15 +4638,15 @@
       "difficulty": "难",
       "counterItems": [
         {
-          "name": "反伤刺甲",
-          "sameLane": true
-        },
-        {
           "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "名刀·司命",
+          "sameLane": true
+        },
+        {
+          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -4693,15 +4693,15 @@
       "difficulty": "普",
       "counterItems": [
         {
-          "name": "反伤刺甲",
-          "sameLane": true
-        },
-        {
           "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "名刀·司命",
+          "sameLane": true
+        },
+        {
+          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -4748,15 +4748,15 @@
       "difficulty": "普",
       "counterItems": [
         {
-          "name": "反伤刺甲",
-          "sameLane": true
-        },
-        {
           "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "名刀·司命",
+          "sameLane": true
+        },
+        {
+          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -4803,15 +4803,15 @@
       "difficulty": "普",
       "counterItems": [
         {
-          "name": "反伤刺甲",
-          "sameLane": true
-        },
-        {
           "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "名刀·司命",
+          "sameLane": true
+        },
+        {
+          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -4862,11 +4862,11 @@
           "sameLane": true
         },
         {
-          "name": "反伤刺甲",
+          "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "纯净苍穹",
+          "name": "名刀·司命",
           "sameLane": true
         }
       ]
@@ -4913,15 +4913,15 @@
       "difficulty": "普",
       "counterItems": [
         {
-          "name": "反伤刺甲",
-          "sameLane": true
-        },
-        {
           "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "名刀·司命",
+          "sameLane": true
+        },
+        {
+          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -4968,15 +4968,15 @@
       "difficulty": "难",
       "counterItems": [
         {
-          "name": "反伤刺甲",
-          "sameLane": true
-        },
-        {
           "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "名刀·司命",
+          "sameLane": true
+        },
+        {
+          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -5023,15 +5023,15 @@
       "difficulty": "普",
       "counterItems": [
         {
-          "name": "反伤刺甲",
-          "sameLane": true
-        },
-        {
           "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "名刀·司命",
+          "sameLane": true
+        },
+        {
+          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -5853,11 +5853,11 @@
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "逐日之弓",
           "sameLane": true
         },
         {
-          "name": "反伤刺甲",
+          "name": "不祥征兆",
           "sameLane": false
         }
       ]
@@ -5908,7 +5908,7 @@
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "纯净苍穹",
           "sameLane": true
         },
         {
@@ -5959,15 +5959,15 @@
       "difficulty": "难",
       "counterItems": [
         {
+          "name": "逐日之弓",
+          "sameLane": true
+        },
+        {
           "name": "影忍之足",
           "sameLane": true
         },
         {
           "name": "不祥征兆",
-          "sameLane": true
-        },
-        {
-          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -6018,11 +6018,11 @@
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "逐日之弓",
           "sameLane": true
         },
         {
-          "name": "反伤刺甲",
+          "name": "不祥征兆",
           "sameLane": false
         }
       ]
@@ -6069,15 +6069,15 @@
       "difficulty": "易",
       "counterItems": [
         {
+          "name": "逐日之弓",
+          "sameLane": true
+        },
+        {
           "name": "影忍之足",
           "sameLane": true
         },
         {
           "name": "不祥征兆",
-          "sameLane": true
-        },
-        {
-          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -6128,7 +6128,7 @@
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "纯净苍穹",
           "sameLane": true
         },
         {
@@ -6183,7 +6183,7 @@
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "纯净苍穹",
           "sameLane": true
         },
         {
@@ -6238,11 +6238,11 @@
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "逐日之弓",
           "sameLane": true
         },
         {
-          "name": "反伤刺甲",
+          "name": "不祥征兆",
           "sameLane": false
         }
       ]
@@ -6899,11 +6899,11 @@
           "sameLane": true
         },
         {
-          "name": "反伤刺甲",
+          "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "纯净苍穹",
+          "name": "名刀·司命",
           "sameLane": true
         }
       ]
@@ -6950,7 +6950,7 @@
       "difficulty": "普",
       "counterItems": [
         {
-          "name": "魔女斗篷",
+          "name": "破魔刀",
           "sameLane": true
         },
         {
@@ -6958,7 +6958,7 @@
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "魔女斗篷",
           "sameLane": false
         }
       ]
@@ -7009,11 +7009,11 @@
           "sameLane": true
         },
         {
-          "name": "反伤刺甲",
+          "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "纯净苍穹",
+          "name": "名刀·司命",
           "sameLane": true
         }
       ]
@@ -7115,11 +7115,11 @@
           "sameLane": true
         },
         {
-          "name": "永夜守护",
+          "name": "红莲斗篷",
           "sameLane": true
         },
         {
-          "name": "抵抗之靴",
+          "name": "永夜守护",
           "sameLane": true
         }
       ]
@@ -7170,11 +7170,11 @@
           "sameLane": true
         },
         {
-          "name": "反伤刺甲",
+          "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "纯净苍穹",
+          "name": "名刀·司命",
           "sameLane": true
         }
       ]
@@ -7225,7 +7225,7 @@
           "sameLane": true
         },
         {
-          "name": "魔女斗篷",
+          "name": "破魔刀",
           "sameLane": true
         },
         {
@@ -7335,11 +7335,11 @@
           "sameLane": true
         },
         {
-          "name": "反伤刺甲",
+          "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "纯净苍穹",
+          "name": "名刀·司命",
           "sameLane": true
         }
       ]
@@ -7496,15 +7496,15 @@
       "difficulty": "普",
       "counterItems": [
         {
-          "name": "反伤刺甲",
-          "sameLane": true
-        },
-        {
           "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "名刀·司命",
+          "sameLane": true
+        },
+        {
+          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -7661,15 +7661,15 @@
       "difficulty": "普",
       "counterItems": [
         {
-          "name": "反伤刺甲",
-          "sameLane": true
-        },
-        {
           "name": "纯净苍穹",
           "sameLane": true
         },
         {
-          "name": "不祥征兆",
+          "name": "名刀·司命",
+          "sameLane": true
+        },
+        {
+          "name": "反伤刺甲",
           "sameLane": false
         }
       ]
@@ -7804,6 +7804,8 @@
     "虚无法杖": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1231.jpg",
     "炽热支配": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1227.jpg",
     "红莲斗篷": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1331.jpg",
-    "旭日初光": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1353.jpg"
+    "旭日初光": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1353.jpg",
+    "逐日之弓": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1141.jpg",
+    "破魔刀": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1125.jpg"
   }
 }
