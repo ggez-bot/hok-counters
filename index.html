@@ -4,6 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>HoK Global 同位置克制速查站 · Honor of Kings Counter Guide</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+  <link rel="manifest" href="./manifest.json" />
+  <meta name="theme-color" content="#090d16" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="克制速查" />
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -41,9 +48,66 @@
   <header class="sticky top-0 z-30 border-b border-slate-800/80 bg-[#090d16]/95 backdrop-blur">
     <div class="mx-auto flex max-w-6xl items-center justify-between gap-2 px-3 py-2 sm:px-5">
       <div class="flex items-center gap-2 min-w-0">
-        <div class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-amber-400 to-amber-600 text-slate-950 font-extrabold text-[11px] shadow">
-          HoK
-        </div>
+<svg class="h-8 w-8 shrink-0 rounded-lg shadow" viewBox="0 0 512 512" fill="none" aria-hidden="true">
+  <defs>
+    <radialGradient id="hdr-bg" cx="50%" cy="38%" r="68%">
+      <stop offset="0%" stop-color="#192642"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </radialGradient>
+    <linearGradient id="hdr-shieldRim" x1="256" y1="68" x2="256" y2="444" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="hdr-goldBright" x1="150" y1="360" x2="365" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fef08a"/>
+    </linearGradient>
+    <linearGradient id="hdr-goldDark" x1="150" y1="360" x2="365" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="hdr-emeraldBright" x1="360" y1="360" x2="145" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#a7f3d0"/>
+    </linearGradient>
+    <linearGradient id="hdr-emeraldDark" x1="360" y1="360" x2="145" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="112" fill="url(#hdr-bg)"/>
+  <rect x="18" y="18" width="476" height="476" rx="96" stroke="#f59e0b" stroke-opacity="0.22" stroke-width="5"/>
+
+  <!-- Symmetrical Tactical Shield Crest -->
+  <polygon points="256,68 412,134 392,320 256,444 120,320 100,134" fill="url(#hdr-shieldRim)"/>
+  <polygon points="256,82 114,143 132,312 256,428" fill="#162138"/>
+  <polygon points="256,82 398,143 380,312 256,428" fill="#0f172a"/>
+
+  <!-- Blade 1 (Emerald-Teal, pointing top-left) -->
+  <polygon points="144.3,144.3 163.4,193.1 294.2,316.8 305.5,305.5" fill="url(#hdr-emeraldBright)"/>
+  <polygon points="144.3,144.3 193.1,163.4 316.8,294.2 305.5,305.5" fill="url(#hdr-emeraldDark)"/>
+  <polygon points="305.5,318.2 318.2,305.5 352.9,343.0 343.0,352.9" fill="#1e293b"/>
+  <polygon points="274.4,331.0 297.0,297.0 331.0,274.4 338.0,292.8 311.2,311.2 292.8,338.0" fill="#34d399"/>
+  <polygon points="345.1,345.1 366.3,346.5 367.7,367.7 346.5,366.3" fill="#059669"/>
+
+  <!-- Clean dark separation behind primary Gold Blade -->
+  <polygon points="373.4,138.6 314.7,156.3 185.3,292.8 219.2,326.7 355.7,197.3" fill="#0d1424"/>
+
+  <!-- Blade 2 (Amber-Gold, pointing top-right, crossing over) -->
+  <polygon points="367.7,144.3 318.9,163.4 195.2,294.2 206.5,305.5" fill="url(#hdr-goldBright)"/>
+  <polygon points="367.7,144.3 348.6,193.1 217.8,316.8 206.5,305.5" fill="url(#hdr-goldDark)"/>
+  <polygon points="193.8,305.5 206.5,318.2 169.0,352.9 159.1,343.0" fill="#1e293b"/>
+  <polygon points="181.0,274.4 215.0,297.0 237.6,331.0 219.2,338.0 200.8,311.2 174.0,292.8" fill="#fbbf24"/>
+  <polygon points="166.9,345.1 165.5,366.3 144.3,367.7 145.7,346.5" fill="#d97706"/>
+
+  <!-- Center crisp diamond rivet -->
+  <polygon points="256,238 274,256 256,274 238,256" fill="#090d16"/>
+  <polygon points="256,244 268,256 256,268 244,256" fill="#fde68a"/>
+</svg>
+
         <div class="min-w-0">
           <div class="flex items-center gap-1.5">
             <h1 class="truncate text-sm font-bold tracking-tight text-slate-100 sm:text-base">HoK 克制速查</h1>

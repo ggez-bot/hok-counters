@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="68%">
+      <stop offset="0%" stop-color="#192642"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </radialGradient>
+    <linearGradient id="shieldRim" x1="256" y1="68" x2="256" y2="444" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="goldBright" x1="150" y1="360" x2="365" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fef08a"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="150" y1="360" x2="365" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="emeraldBright" x1="360" y1="360" x2="145" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#a7f3d0"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="360" y1="360" x2="145" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="18" y="18" width="476" height="476" rx="96" stroke="#f59e0b" stroke-opacity="0.22" stroke-width="5"/>
+
+  <!-- Symmetrical Tactical Shield Crest -->
+  <polygon points="256,68 412,134 392,320 256,444 120,320 100,134" fill="url(#shieldRim)"/>
+  <polygon points="256,82 114,143 132,312 256,428" fill="#162138"/>
+  <polygon points="256,82 398,143 380,312 256,428" fill="#0f172a"/>
+
+  <!-- Blade 1 (Emerald-Teal, pointing top-left) -->
+  <polygon points="144.3,144.3 163.4,193.1 294.2,316.8 305.5,305.5" fill="url(#emeraldBright)"/>
+  <polygon points="144.3,144.3 193.1,163.4 316.8,294.2 305.5,305.5" fill="url(#emeraldDark)"/>
+  <polygon points="305.5,318.2 318.2,305.5 352.9,343.0 343.0,352.9" fill="#1e293b"/>
+  <polygon points="274.4,331.0 297.0,297.0 331.0,274.4 338.0,292.8 311.2,311.2 292.8,338.0" fill="#34d399"/>
+  <polygon points="345.1,345.1 366.3,346.5 367.7,367.7 346.5,366.3" fill="#059669"/>
+
+  <!-- Clean dark separation behind primary Gold Blade -->
+  <polygon points="373.4,138.6 314.7,156.3 185.3,292.8 219.2,326.7 355.7,197.3" fill="#0d1424"/>
+
+  <!-- Blade 2 (Amber-Gold, pointing top-right, crossing over) -->
+  <polygon points="367.7,144.3 318.9,163.4 195.2,294.2 206.5,305.5" fill="url(#goldBright)"/>
+  <polygon points="367.7,144.3 348.6,193.1 217.8,316.8 206.5,305.5" fill="url(#goldDark)"/>
+  <polygon points="193.8,305.5 206.5,318.2 169.0,352.9 159.1,343.0" fill="#1e293b"/>
+  <polygon points="181.0,274.4 215.0,297.0 237.6,331.0 219.2,338.0 200.8,311.2 174.0,292.8" fill="#fbbf24"/>
+  <polygon points="166.9,345.1 165.5,366.3 144.3,367.7 145.7,346.5" fill="#d97706"/>
+
+  <!-- Center crisp diamond rivet -->
+  <polygon points="256,238 274,256 256,274 238,256" fill="#090d16"/>
+  <polygon points="256,244 268,256 256,268 244,256" fill="#fde68a"/>
+</svg>
