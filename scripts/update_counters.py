@@ -35,6 +35,9 @@ HEADERS = {
 
 # Normalize known English naming differences between HoK Camp/Hub and local dataset
 NAME_ALIASES = {
+    "dian wei": ["dianwei"],
+    "dunshan": ["dun shan"],
+    "gan & mo": ["gan and mo", "gan mo", "ganjiang"],
     "flowborn (tank)": ["flowborn (clash)", "flowborn (tank)"],
     "flowborn (clash)": ["flowborn (tank)", "flowborn (clash)"],
     "ao'yin": ["ao'yin / loong", "loong", "ao'yin"],

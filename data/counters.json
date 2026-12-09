@@ -862,7 +862,7 @@
           "id": "flowborn_clash",
           "level": 0,
           "matchupScore": 70,
-          "method": "同分路面对元流之子(战)对线与团战容错更高"
+          "method": "同分路面对元流之子(坦)对线与团战容错更高"
         },
         {
           "id": "menki",
@@ -983,7 +983,7 @@
           "id": "flowborn_clash",
           "level": 0,
           "matchupScore": 70,
-          "method": "同分路面对元流之子(战)对线与团战容错更高"
+          "method": "同分路面对元流之子(坦)对线与团战容错更高"
         },
         {
           "id": "biron",
@@ -1457,7 +1457,7 @@
           "id": "flowborn_clash",
           "level": 0,
           "matchupScore": 70,
-          "method": "同分路面对元流之子(战)对线与团战容错更高"
+          "method": "同分路面对元流之子(坦)对线与团战容错更高"
         },
         {
           "id": "biron",
@@ -1707,7 +1707,7 @@
           "id": "flowborn_clash",
           "level": 0,
           "matchupScore": 70,
-          "method": "同分路面对元流之子(战)对线与团战容错更高"
+          "method": "同分路面对元流之子(坦)对线与团战容错更高"
         }
       ],
       "strength": "开大高额解控吸血与持续爆发，贴身对拼续航强"
@@ -8940,14 +8940,14 @@
     {
       "id": "flowborn_clash",
       "lane": "clash",
-      "nameEn": "Flowborn (Fighter)",
-      "nameCn": "元流之子(战)",
+      "nameEn": "Flowborn (Tank)",
+      "nameCn": "元流之子(坦)",
       "tier": "B",
       "winRate": 48.9,
       "pickRate": 0.8,
       "banRate": 0.2,
       "color": "#0284c7",
-      "weakness": "技能前摇明显且机动性一般",
+      "weakness": "腿短手短缺远距离消耗，极怕真实伤害与高机动风筝拉扯",
       "counters": [
         {
           "id": "florentino",
@@ -9013,46 +9013,46 @@
           "id": "chicha",
           "level": 2,
           "matchupScore": 84,
-          "method": "元流之子(战)肉野高坦度与多段控制，限制脆皮刺客进场收割"
+          "method": "元流之子(坦)肉野高坦度与多段控制，限制脆皮刺客进场收割"
         },
         {
           "id": "ukyo_clash",
           "level": 2,
           "matchupScore": 84,
-          "method": "元流之子(战)肉野高坦度与多段控制，限制脆皮刺客进场收割"
+          "method": "元流之子(坦)肉野高坦度与多段控制，限制脆皮刺客进场收割"
         },
         {
           "id": "miyue",
           "level": 2,
           "matchupScore": 84,
-          "method": "元流之子(战)肉野高坦度与多段控制，限制脆皮刺客进场收割"
+          "method": "元流之子(坦)肉野高坦度与多段控制，限制脆皮刺客进场收割"
         },
         {
           "id": "mayene",
           "level": 2,
           "matchupScore": 84,
-          "method": "元流之子(战)肉野高坦度与多段控制，限制脆皮刺客进场收割"
+          "method": "元流之子(坦)肉野高坦度与多段控制，限制脆皮刺客进场收割"
         },
         {
           "id": "sunce",
           "level": 1,
           "matchupScore": 80,
-          "method": "元流之子(战)肉野高坦度与多段控制，限制脆皮刺客进场收割"
+          "method": "元流之子(坦)肉野高坦度与多段控制，限制脆皮刺客进场收割"
         },
         {
           "id": "mulan",
           "level": 1,
           "matchupScore": 80,
-          "method": "元流之子(战)肉野高坦度与多段控制，限制脆皮刺客进场收割"
+          "method": "元流之子(坦)肉野高坦度与多段控制，限制脆皮刺客进场收割"
         },
         {
           "id": "umbrosa",
           "level": 1,
           "matchupScore": 80,
-          "method": "元流之子(战)肉野高坦度与多段控制，限制脆皮刺客进场收割"
+          "method": "元流之子(坦)肉野高坦度与多段控制，限制脆皮刺客进场收割"
         }
       ],
-      "strength": "多段控制与厚盾承伤，正面团战与保排均衡"
+      "strength": "高坦度配流转高频刷新控制，二技能连顶与大招开团极强"
     },
     {
       "id": "menki",
@@ -18459,6 +18459,1176 @@
           "level": 2,
           "matchupScore": 84,
           "method": "高频推人打断桑启阵地拉扯，直接推出回血草丛范围"
+        }
+      ]
+    },
+    {
+      "id": "flowborn_tank_jg",
+      "lane": "jungle",
+      "nameEn": "Flowborn (Tank)",
+      "nameCn": "元流之子(坦)",
+      "tier": "B",
+      "winRate": 49.4,
+      "pickRate": 2.8,
+      "banRate": 0.4,
+      "color": "#3b82f6",
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/581/581.jpg",
+      "difficulty": "easy",
+      "strength": "蓝领坦野极肉且连控极强，大招配二技能连顶开团保排稳",
+      "weakness": "前期刷野偏慢易被反野，腿短怕真伤野核与高机动风筝",
+      "counterItems": [
+        {
+          "name": "碎星锤",
+          "sameLane": true
+        },
+        {
+          "name": "红莲斗篷",
+          "sameLane": true
+        },
+        {
+          "name": "抵抗之靴",
+          "sameLane": true
+        }
+      ],
+      "counters": [
+        {
+          "id": "miyue_jg",
+          "level": 2,
+          "matchupScore": 93,
+          "method": "二技能抽攻+大招无敌规避连控，持续风筝让元坦摸不到人"
+        },
+        {
+          "id": "augran_jg",
+          "level": 2,
+          "matchupScore": 91,
+          "method": "持续拉扯回复与斩杀线全面压制笨重坦野，野区碰撞完胜"
+        },
+        {
+          "id": "luna",
+          "level": 2,
+          "matchupScore": 90,
+          "method": "高机动月下无限连招轻松躲击飞，法伤持续拉扯融化坦克"
+        },
+        {
+          "id": "pei",
+          "level": 2,
+          "matchupScore": 89,
+          "method": "前期野区强势入侵反烂节奏，不给元坦安稳发育出肉空间"
+        },
+        {
+          "id": "cirrus",
+          "level": 2,
+          "matchupScore": 87,
+          "method": "前期撕裂流血与穿墙入侵压制刷野，野区单挑节奏碾压"
+        },
+        {
+          "id": "hanxin",
+          "level": 2,
+          "matchupScore": 85,
+          "method": "多段位移疯狂反野带线，避开正面控制直接拉爆经济差"
+        },
+        {
+          "id": "jing",
+          "level": 2,
+          "matchupScore": 84,
+          "method": "超高刷野速度与换位拉扯，节奏与切后效率远胜笨重坦野"
+        }
+      ],
+      "strongAgainst": [
+        {
+          "id": "arke",
+          "level": 2,
+          "matchupScore": 92,
+          "method": "高坦度与高频连控反手留人，让脆皮阿轲进场秒不掉人"
+        },
+        {
+          "id": "gaochanggong",
+          "level": 2,
+          "matchupScore": 90,
+          "method": "身板极厚不怕兰陵王一套，反手连顶控制直接留住秒杀"
+        },
+        {
+          "id": "wukong",
+          "level": 2,
+          "matchupScore": 89,
+          "method": "坦度护盾硬吃暴击，高频击飞打断猴子敲棍节奏稳占优"
+        },
+        {
+          "id": "libai",
+          "level": 2,
+          "matchupScore": 87,
+          "method": "团战大招进场与连控保排，压缩李白刷大与进场收割空间"
+        },
+        {
+          "id": "nakoruru",
+          "level": 2,
+          "matchupScore": 86,
+          "method": "高血量扛住爆发并反手连控留人，团战正面作用更稳定"
+        },
+        {
+          "id": "zilong",
+          "level": 2,
+          "matchupScore": 85,
+          "method": "同为前排进场但坦度与控制频率更高，正面碰撞占优"
+        },
+        {
+          "id": "butterfly",
+          "level": 2,
+          "matchupScore": 84,
+          "method": "极高坦度断掉刀锋收割刷新链，反手连控限制其进场"
+        }
+      ]
+    },
+    {
+      "id": "dunshan",
+      "lane": "roam",
+      "nameEn": "Dunshan",
+      "nameCn": "盾山",
+      "tier": "A",
+      "winRate": 50.8,
+      "pickRate": 4.2,
+      "banRate": 12.5,
+      "color": "#d97706",
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/509/509.jpg",
+      "difficulty": "medium",
+      "strength": "举盾格挡全飞行物天克射法，二闪背人强开且能修防御塔",
+      "weakness": "极怕范围破盾控制打断举盾，被断盾后笨重易被集火融化",
+      "counterItems": [
+        {
+          "name": "抵抗之靴",
+          "sameLane": true
+        },
+        {
+          "name": "极寒风暴",
+          "sameLane": true
+        },
+        {
+          "name": "碎星锤",
+          "sameLane": false
+        }
+      ],
+      "counters": [
+        {
+          "id": "kui",
+          "level": 2,
+          "matchupScore": 95,
+          "method": "二技能钩子无视举盾直接把盾山拉过来集火，天克机制"
+        },
+        {
+          "id": "mozi_roam",
+          "level": 2,
+          "matchupScore": 93,
+          "method": "二技能穿透眩晕+大招直接打断盾山举盾，线上极度克制"
+        },
+        {
+          "id": "wangzhaojun_roam",
+          "level": 2,
+          "matchupScore": 92,
+          "method": "二技能冰冻与大招暴风雪直接破盾，让盾山根本举不起盾"
+        },
+        {
+          "id": "lianpo_roam",
+          "level": 2,
+          "matchupScore": 90,
+          "method": "多段霸体击飞轻松打断盾山举盾与大招，正面团战完压"
+        },
+        {
+          "id": "donghuang",
+          "level": 2,
+          "matchupScore": 89,
+          "method": "大招压制无视举盾直接咬死二闪背人的盾山，强力反制"
+        },
+        {
+          "id": "liang_roam",
+          "level": 2,
+          "matchupScore": 87,
+          "method": "一技能墙体与大招直接打断盾山举盾，彻底限制其开团"
+        },
+        {
+          "id": "guanyu_roam",
+          "level": 2,
+          "matchupScore": 85,
+          "method": "冲锋劈推高频打断举盾姿态，绕后冲散盾山保护阵型"
+        }
+      ],
+      "strongAgainst": [
+        {
+          "id": "caiyan",
+          "level": 2,
+          "matchupScore": 92,
+          "method": "举盾直接挡掉蔡文姬二技能弹弹乐，二闪背人强开连体"
+        },
+        {
+          "id": "sunbin",
+          "level": 2,
+          "matchupScore": 91,
+          "method": "举盾格挡孙膑一技能炸弹与大招，让孙膑拉扯体系失效"
+        },
+        {
+          "id": "yaria",
+          "level": 2,
+          "matchupScore": 90,
+          "method": "举盾挡瑶一技能控制并格挡射手普攻，团战压制力极强"
+        },
+        {
+          "id": "dyadia",
+          "level": 2,
+          "matchupScore": 88,
+          "method": "举盾格挡飞行物消耗，二闪强开打乱少司缘拉扯节奏"
+        },
+        {
+          "id": "ming",
+          "level": 2,
+          "matchupScore": 87,
+          "method": "二闪直接把连体射手背回集火秒杀，举盾挡输出克制连体"
+        },
+        {
+          "id": "annette",
+          "level": 2,
+          "matchupScore": 86,
+          "method": "举盾格挡远程消耗技能，强开背人打破安奈特阵地保护"
+        },
+        {
+          "id": "sakeer",
+          "level": 2,
+          "matchupScore": 84,
+          "method": "修塔托后期与举盾挡飞行物，二闪强开克制草丛拉扯"
+        }
+      ]
+    },
+    {
+      "id": "yango",
+      "lane": "clash",
+      "nameEn": "Yango",
+      "nameCn": "元歌",
+      "tier": "A",
+      "winRate": 50.2,
+      "pickRate": 3.6,
+      "banRate": 2.4,
+      "color": "#8b5cf6",
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/125/125.jpg",
+      "difficulty": "hard",
+      "strength": "傀儡探视野换位与多段不可选中，远程消耗切后上限极高",
+      "weakness": "本体极脆傀儡被秒会眩晕，怕强突进贴脸与高频清傀儡爆发",
+      "counterItems": [
+        {
+          "name": "影忍之足",
+          "sameLane": true
+        },
+        {
+          "name": "反伤刺甲",
+          "sameLane": true
+        },
+        {
+          "name": "不祥征兆",
+          "sameLane": true
+        }
+      ],
+      "counters": [
+        {
+          "id": "sunce",
+          "level": 2,
+          "matchupScore": 92,
+          "method": "开船强开本体+前期超高爆发直接秒傀儡，压制脆皮元歌"
+        },
+        {
+          "id": "biron",
+          "level": 2,
+          "matchupScore": 90,
+          "method": "高爆发护盾一套瞬秒傀儡并贴脸强杀，前期线权碾压"
+        },
+        {
+          "id": "mulan",
+          "level": 2,
+          "matchupScore": 89,
+          "method": "重剑霸体不怕傀儡控制，轻剑沉默突进直接秒杀本体"
+        },
+        {
+          "id": "fuzi",
+          "level": 2,
+          "matchupScore": 88,
+          "method": "大招捆住本体限制换位拉扯，二技能免伤硬抗一套爆发"
+        },
+        {
+          "id": "miyue",
+          "level": 2,
+          "matchupScore": 86,
+          "method": "二技能链子抽攻+大招无敌躲控制，单挑持续压制元歌"
+        },
+        {
+          "id": "allain",
+          "level": 2,
+          "matchupScore": 85,
+          "method": "大招不可选中躲核心爆发，高机动混伤黏死脆皮本体"
+        },
+        {
+          "id": "dharma",
+          "level": 2,
+          "matchupScore": 84,
+          "method": "高爆发突进踢墙秒杀本体或瞬清傀儡，对线威慑力极强"
+        }
+      ],
+      "strongAgainst": [
+        {
+          "id": "lubu",
+          "level": 2,
+          "matchupScore": 92,
+          "method": "傀儡灵活骗掉附魔与大招，远程拉扯消耗让笨重吕布难受"
+        },
+        {
+          "id": "xiangyu",
+          "level": 2,
+          "matchupScore": 90,
+          "method": "多段位移躲冲锋与劈砍，傀儡持续消耗拉扯笨重项羽"
+        },
+        {
+          "id": "baiqi",
+          "level": 2,
+          "matchupScore": 89,
+          "method": "大招净化解嘲讽并拉开身位，灵活消耗让纯坦白起摸不到"
+        },
+        {
+          "id": "ata",
+          "level": 2,
+          "matchupScore": 87,
+          "method": "远程消耗与多段位移风筝，不给阿塔近身换血回灰血机会"
+        },
+        {
+          "id": "lianpo",
+          "level": 2,
+          "matchupScore": 86,
+          "method": "多段位移轻松规避廉颇笨重连招，切后排价值远高于对手"
+        },
+        {
+          "id": "dun",
+          "level": 2,
+          "matchupScore": 85,
+          "method": "大招解控躲夏侯惇控制链，远程拉扯消耗建立血线优势"
+        },
+        {
+          "id": "arthur",
+          "level": 2,
+          "matchupScore": 84,
+          "method": "傀儡先手试探与换位拉扯，避开短手亚瑟沉默贴脸爆发"
+        }
+      ]
+    },
+    {
+      "id": "yuhuan",
+      "lane": "mid",
+      "nameEn": "Yuhuan",
+      "nameCn": "杨玉环",
+      "tier": "B",
+      "winRate": 50.3,
+      "pickRate": 3.8,
+      "banRate": 0.9,
+      "color": "#ec4899",
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/176/176.jpg",
+      "difficulty": "medium",
+      "strength": "二技能大范围晕控配大招无敌群奶，拉扯消耗与续航极强",
+      "weakness": "前期清线慢爆发不足，怕高机动刺客贴脸逼大与强控集火",
+      "counterItems": [
+        {
+          "name": "梦魇之牙",
+          "sameLane": true
+        },
+        {
+          "name": "魔女斗篷",
+          "sameLane": true
+        },
+        {
+          "name": "抵抗之靴",
+          "sameLane": true
+        }
+      ],
+      "counters": [
+        {
+          "id": "mai",
+          "level": 2,
+          "matchupScore": 92,
+          "method": "高爆发连控直接逼出大招或瞬秒，前期转线节奏碾压"
+        },
+        {
+          "id": "shangguan",
+          "level": 2,
+          "matchupScore": 91,
+          "method": "四级飞天超高爆发轻松逼大越塔，前期线权全面压制"
+        },
+        {
+          "id": "sima_yi_mid",
+          "level": 2,
+          "matchupScore": 90,
+          "method": "远距离沉默突进让杨玉环开不出大招直接瞬秒，天克"
+        },
+        {
+          "id": "liang_mid",
+          "level": 2,
+          "matchupScore": 88,
+          "method": "大招强控压制直接摁死，阻止其开大无敌回血拉扯"
+        },
+        {
+          "id": "nuwa",
+          "level": 2,
+          "matchupScore": 86,
+          "method": "超远射程炮台消耗与矩阵封路，压制中程拉扯的杨玉环"
+        },
+        {
+          "id": "gan_mo",
+          "level": 2,
+          "matchupScore": 85,
+          "method": "超远飞剑高爆发直接压低血线逼大，手长优势明显"
+        },
+        {
+          "id": "diaochan",
+          "level": 2,
+          "matchupScore": 84,
+          "method": "二技能轻松躲杨玉环晕圈，真伤粘人打穿续航拉扯体系"
+        }
+      ],
+      "strongAgainst": [
+        {
+          "id": "daji",
+          "level": 2,
+          "matchupScore": 91,
+          "method": "大招不可选中轻松躲妲己一套爆发，拉扯反打稳压"
+        },
+        {
+          "id": "xiaoqiao",
+          "level": 2,
+          "matchupScore": 89,
+          "method": "二技能拉扯与大招躲扇子大招，中后期团战续航更强"
+        },
+        {
+          "id": "angela",
+          "level": 2,
+          "matchupScore": 88,
+          "method": "二技能远距离打断安琪拉大招，大招无敌规避蹲草爆发"
+        },
+        {
+          "id": "ladyzhen",
+          "level": 2,
+          "matchupScore": 87,
+          "method": "高移速拉扯躲冰冻，大招群体抬血化解甄姬消耗伤害"
+        },
+        {
+          "id": "drbian",
+          "level": 2,
+          "matchupScore": 86,
+          "method": "同为续航法师但手更长控制更稳，拉扯压制短手扁鹊"
+        },
+        {
+          "id": "zhouyu",
+          "level": 2,
+          "matchupScore": 85,
+          "method": "群体回血抵消火区消耗，二技能控制限制无位移周瑜"
+        },
+        {
+          "id": "milady",
+          "level": 2,
+          "matchupScore": 84,
+          "method": "一技能高频清机器人配大招保命，团战拉扯价值更高"
+        }
+      ]
+    },
+    {
+      "id": "yuhuan_jg",
+      "lane": "jungle",
+      "nameEn": "Yuhuan",
+      "nameCn": "杨玉环",
+      "tier": "A",
+      "winRate": 50.9,
+      "pickRate": 3.2,
+      "banRate": 0.9,
+      "color": "#ec4899",
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/176/176.jpg",
+      "difficulty": "medium",
+      "strength": "法野拉扯控场配大招无敌越塔，中后期团战续航与容错极高",
+      "weakness": "前期野区对抗偏弱刷野吃蓝，怕强势反野刺客前期入侵压烂",
+      "counterItems": [
+        {
+          "name": "梦魇之牙",
+          "sameLane": false
+        },
+        {
+          "name": "制裁之刃",
+          "sameLane": true
+        },
+        {
+          "name": "魔女斗篷",
+          "sameLane": true
+        }
+      ],
+      "counters": [
+        {
+          "id": "pei",
+          "level": 2,
+          "matchupScore": 93,
+          "method": "前期野区强势入侵反蓝打崩节奏，不给杨玉环发育空间"
+        },
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "matchupScore": 92,
+          "method": "高爆发沉默突进直接秒杀，让杨玉环按不出大招无敌"
+        },
+        {
+          "id": "jing",
+          "level": 2,
+          "matchupScore": 90,
+          "method": "极快刷野节奏与超高爆发换位，野区遭遇与切C全面压制"
+        },
+        {
+          "id": "lam",
+          "level": 2,
+          "matchupScore": 89,
+          "method": "前中期野区入侵与抓人节奏更快，持续追击逼出大招收割"
+        },
+        {
+          "id": "hanxin",
+          "level": 2,
+          "matchupScore": 87,
+          "method": "多段位移频繁反蓝偷野，用刷钱速度与节奏压制法野"
+        },
+        {
+          "id": "cirrus",
+          "level": 2,
+          "matchupScore": 86,
+          "method": "前期野区强入侵撕裂伤害极高，针对杨玉环前期弱势期"
+        },
+        {
+          "id": "augran_jg",
+          "level": 2,
+          "matchupScore": 84,
+          "method": "高续航与斩杀线无视拉扯，野区正面碰撞与控龙占优"
+        }
+      ],
+      "strongAgainst": [
+        {
+          "id": "dun_jg",
+          "level": 2,
+          "matchupScore": 91,
+          "method": "手长减速拉扯+二技能晕控风筝，让笨重夏侯惇极难近身"
+        },
+        {
+          "id": "ata_jg",
+          "level": 2,
+          "matchupScore": 90,
+          "method": "持续拉扯风筝与群体抬血，让猪八戒摸不到人难回灰血"
+        },
+        {
+          "id": "kaizer_jg",
+          "level": 2,
+          "matchupScore": 89,
+          "method": "大招无敌规避铠开大爆发期，移速拉扯持续风筝短手铠"
+        },
+        {
+          "id": "arthur_jg",
+          "level": 2,
+          "matchupScore": 88,
+          "method": "二技能拉扯与大招躲斩杀，团战拉扯与续航远胜亚瑟"
+        },
+        {
+          "id": "dianwei",
+          "level": 2,
+          "matchupScore": 87,
+          "method": "风筝拉扯与大招无敌规避真伤爆发，让短手典韦摸不到人"
+        },
+        {
+          "id": "liubei",
+          "level": 2,
+          "matchupScore": 85,
+          "method": "大招拖过刘备免控护盾期，持续风筝拉扯反打占优"
+        },
+        {
+          "id": "flowborn_tank_jg",
+          "level": 2,
+          "matchupScore": 84,
+          "method": "远程拉扯风筝笨重坦野，大招无敌轻松规避连控开团"
+        }
+      ]
+    },
+    {
+      "id": "yuhuan_roam",
+      "lane": "roam",
+      "nameEn": "Yuhuan",
+      "nameCn": "杨玉环",
+      "tier": "B",
+      "winRate": 50.1,
+      "pickRate": 2.5,
+      "banRate": 0.9,
+      "color": "#ec4899",
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/176/176.jpg",
+      "difficulty": "medium",
+      "strength": "二技能远距离先手留人配大招群体无敌回血，半肉拉扯极强",
+      "weakness": "前期身板偏脆无硬坦度，怕强开硬控直接秒杀与重伤压制",
+      "counterItems": [
+        {
+          "name": "梦魇之牙",
+          "sameLane": true
+        },
+        {
+          "name": "制裁之刃",
+          "sameLane": false
+        },
+        {
+          "name": "抵抗之靴",
+          "sameLane": true
+        }
+      ],
+      "counters": [
+        {
+          "id": "donghuang",
+          "level": 2,
+          "matchupScore": 93,
+          "method": "大招压制直接摁死，让杨玉环开不出大招无敌瞬间蒸发"
+        },
+        {
+          "id": "liang_roam",
+          "level": 2,
+          "matchupScore": 92,
+          "method": "大招强控直接锁死拉扯中的杨玉环，彻底废掉无敌回血"
+        },
+        {
+          "id": "kui",
+          "level": 2,
+          "matchupScore": 90,
+          "method": "钩子强开无位移杨玉环，中钩控死难以按出大招自保"
+        },
+        {
+          "id": "guiguzi",
+          "level": 2,
+          "matchupScore": 89,
+          "method": "隐身加速强拉先手秒杀，前期节奏全面压制发育软辅"
+        },
+        {
+          "id": "lianpo_roam",
+          "level": 2,
+          "matchupScore": 87,
+          "method": "霸体无视二技能晕控，正面强开承伤能力远高于杨玉环"
+        },
+        {
+          "id": "daqiao",
+          "level": 2,
+          "matchupScore": 86,
+          "method": "电梯转线与沉默打断大招节奏，全图运营全面压制"
+        },
+        {
+          "id": "gaochanggong_roam",
+          "level": 2,
+          "matchupScore": 84,
+          "method": "隐身视野压制与爆发偷袭，大幅压缩杨玉环探草拉扯空间"
+        }
+      ],
+      "strongAgainst": [
+        {
+          "id": "caiyan",
+          "level": 2,
+          "matchupScore": 91,
+          "method": "出梦魇远程拉扯消耗+二技能先手控，压制连体蔡文姬"
+        },
+        {
+          "id": "ming",
+          "level": 2,
+          "matchupScore": 90,
+          "method": "远程消耗同时打双人，大招无敌防集火拉扯克制连体"
+        },
+        {
+          "id": "liushan",
+          "level": 2,
+          "matchupScore": 88,
+          "method": "二技能精准控制+群体抬血，有效限制短手刘禅冲塔"
+        },
+        {
+          "id": "yaria",
+          "level": 2,
+          "matchupScore": 87,
+          "method": "团战控制范围与群体回血上限高于瑶，拉扯换血占优"
+        },
+        {
+          "id": "baiqi_roam",
+          "level": 2,
+          "matchupScore": 86,
+          "method": "二技能拉扯风筝并靠大招规避嘲讽爆发，团战容错更高"
+        },
+        {
+          "id": "xiangyu_roam",
+          "level": 2,
+          "matchupScore": 85,
+          "method": "远程减速晕控持续风筝短手项羽，大招无敌躲斩杀"
+        },
+        {
+          "id": "sakeer",
+          "level": 2,
+          "matchupScore": 84,
+          "method": "二技能范围控制打断阵地拉扯，大招瞬间抬血更稳"
+        }
+      ]
+    },
+    {
+      "id": "dianwei",
+      "lane": "jungle",
+      "nameEn": "Dian Wei",
+      "nameCn": "典韦",
+      "tier": "B",
+      "winRate": 50.4,
+      "pickRate": 5.1,
+      "banRate": 1.2,
+      "color": "#dc2626",
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/129/129.jpg",
+      "difficulty": "easy",
+      "strength": "全技能解控配大招真伤附魔与超高吸血，近战站撸统治力极强",
+      "weakness": "无穿墙位移极怕拉扯风筝，追人吃移速且前期抓人节奏偏弱",
+      "counterItems": [
+        {
+          "name": "不祥征兆",
+          "sameLane": true
+        },
+        {
+          "name": "反伤刺甲",
+          "sameLane": true
+        },
+        {
+          "name": "制裁之刃",
+          "sameLane": true
+        }
+      ],
+      "counters": [
+        {
+          "id": "luna",
+          "level": 2,
+          "matchupScore": 93,
+          "method": "超高机动月下连招持续拉扯风筝，短手典韦完全摸不到"
+        },
+        {
+          "id": "hanxin",
+          "level": 2,
+          "matchupScore": 91,
+          "method": "多段穿墙位移反野带线，避开站撸直接拉爆典韦经济"
+        },
+        {
+          "id": "jing",
+          "level": 2,
+          "matchupScore": 90,
+          "method": "镜像换位拉扯与超高爆发，轻松戏耍无位移笨重典韦"
+        },
+        {
+          "id": "miyue_jg",
+          "level": 2,
+          "matchupScore": 89,
+          "method": "链子抽攻+大招无敌躲大招真伤，边打边退完克典韦"
+        },
+        {
+          "id": "yuhuan_jg",
+          "level": 2,
+          "matchupScore": 87,
+          "method": "远距离拉扯风筝+大招无敌躲爆发，让短手典韦干瞪眼"
+        },
+        {
+          "id": "lam",
+          "level": 2,
+          "matchupScore": 86,
+          "method": "高机动拉扯与团战收割远超典韦，避开正面硬拼节奏完压"
+        },
+        {
+          "id": "feyd",
+          "level": 2,
+          "matchupScore": 85,
+          "method": "上墙地形拉扯让无位移典韦完全追不上，消耗斩杀占优"
+        }
+      ],
+      "strongAgainst": [
+        {
+          "id": "dun_jg",
+          "level": 2,
+          "matchupScore": 93,
+          "method": "全技能解控无视夏侯惇控制，大招真伤+高吸血站撸完胜"
+        },
+        {
+          "id": "ata_jg",
+          "level": 2,
+          "matchupScore": 92,
+          "method": "大招真实伤害直接穿透猪八戒高护甲与灰血，近战碾压"
+        },
+        {
+          "id": "kaizer_jg",
+          "level": 2,
+          "matchupScore": 90,
+          "method": "真伤附魔穿透铠大招格挡，超高攻速吸血对砍稳占上风"
+        },
+        {
+          "id": "arthur_jg",
+          "level": 2,
+          "matchupScore": 89,
+          "method": "解控不怕沉默且真伤吸血完爆亚瑟，近身单挑完全压制"
+        },
+        {
+          "id": "liubei",
+          "level": 2,
+          "matchupScore": 87,
+          "method": "大招真伤快速打穿刘备护盾，贴脸对拼爆发与续航占优"
+        },
+        {
+          "id": "flowborn_tank_jg",
+          "level": 2,
+          "matchupScore": 86,
+          "method": "全技能解控废掉元坦连控，真实伤害站撸融化纯肉坦克"
+        },
+        {
+          "id": "wukong",
+          "level": 2,
+          "matchupScore": 85,
+          "method": "反甲+大招真伤反伤站撸，贴脸硬拼让脆皮猴子极难打赢"
+        }
+      ]
+    },
+    {
+      "id": "ying",
+      "lane": "jungle",
+      "nameEn": "Ying",
+      "nameCn": "云缨",
+      "tier": "A",
+      "winRate": 50.6,
+      "pickRate": 4.8,
+      "banRate": 0.8,
+      "color": "#f97316",
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/538/538.jpg",
+      "difficulty": "medium",
+      "strength": "三层枪意灵活切换兼顾护盾续航、控制与超远燎原百斩收割",
+      "weakness": "极吃技能连贯与枪意把控，怕硬控打断连招与超高爆发瞬秒",
+      "counterItems": [
+        {
+          "name": "反伤刺甲",
+          "sameLane": true
+        },
+        {
+          "name": "不祥征兆",
+          "sameLane": true
+        },
+        {
+          "name": "抵抗之靴",
+          "sameLane": true
+        }
+      ],
+      "counters": [
+        {
+          "id": "augran_jg",
+          "level": 2,
+          "matchupScore": 91,
+          "method": "持续拉扯回复与斩杀线在中期对拼中全面压制云缨"
+        },
+        {
+          "id": "jing",
+          "level": 2,
+          "matchupScore": 90,
+          "method": "更高爆发与换位机动躲开三层枪意斩杀，节奏上限更高"
+        },
+        {
+          "id": "luna",
+          "level": 2,
+          "matchupScore": 89,
+          "method": "月下无限连招机动极高，轻松躲掉云缨大招与枪意爆发"
+        },
+        {
+          "id": "kaizer_jg",
+          "level": 2,
+          "matchupScore": 87,
+          "method": "大招格挡大幅减免云缨多段枪意伤害，贴脸对砍占优"
+        },
+        {
+          "id": "musashi",
+          "level": 2,
+          "matchupScore": 86,
+          "method": "大招重伤锁头削弱云缨二层枪意回血，爆发反打极强"
+        },
+        {
+          "id": "dianwei",
+          "level": 2,
+          "matchupScore": 85,
+          "method": "解控不怕云缨挑飞，真伤与高额吸血近战站撸压制云缨"
+        },
+        {
+          "id": "lam",
+          "level": 2,
+          "matchupScore": 84,
+          "method": "刷野支援与团战收割效率更高，拉扯节奏略胜一筹"
+        }
+      ],
+      "strongAgainst": [
+        {
+          "id": "libai",
+          "level": 2,
+          "matchupScore": 90,
+          "method": "高护盾与大招免伤扛住一套，三层枪意超远收割脆皮李白"
+        },
+        {
+          "id": "arke",
+          "level": 2,
+          "matchupScore": 89,
+          "method": "一层枪意厚盾与大招免伤防秒杀，反手挑飞一套秒脆皮"
+        },
+        {
+          "id": "hanxin",
+          "level": 2,
+          "matchupScore": 88,
+          "method": "控制链与大招霸体反打强，脆皮韩信贴脸极易被挑飞带走"
+        },
+        {
+          "id": "wukong",
+          "level": 2,
+          "matchupScore": 87,
+          "method": "一层枪意护盾+大招减伤硬吃三棍，反手枪意连招稳赢"
+        },
+        {
+          "id": "gaochanggong",
+          "level": 2,
+          "matchupScore": 86,
+          "method": "身板较硬且有护盾免伤，不怕兰陵王偷袭反手控杀极快"
+        },
+        {
+          "id": "nakoruru",
+          "level": 2,
+          "matchupScore": 85,
+          "method": "大招免伤扛住落地爆发，反手挑飞加枪意轻松完成反杀"
+        },
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "matchupScore": 84,
+          "method": "高额护盾免伤扛住切入爆发，近身拉扯反打能力更强"
+        }
+      ]
+    },
+    {
+      "id": "ying_clash",
+      "lane": "clash",
+      "nameEn": "Ying",
+      "nameCn": "云缨",
+      "tier": "B",
+      "winRate": 49.9,
+      "pickRate": 2.6,
+      "banRate": 0.8,
+      "color": "#f97316",
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/538/538.jpg",
+      "difficulty": "medium",
+      "strength": "二层枪意回血续航极强配超远三层斩杀，拉扯消耗与支援快",
+      "weakness": "对线纯坦与高免伤战边伤害偏刮，怕前期强压线与硬控打断",
+      "counterItems": [
+        {
+          "name": "反伤刺甲",
+          "sameLane": true
+        },
+        {
+          "name": "不祥征兆",
+          "sameLane": true
+        },
+        {
+          "name": "影忍之足",
+          "sameLane": true
+        }
+      ],
+      "counters": [
+        {
+          "id": "miyue",
+          "level": 2,
+          "matchupScore": 92,
+          "method": "链子抽攻大幅削弱枪意伤害，大招无敌躲三层枪意斩杀"
+        },
+        {
+          "id": "biron",
+          "level": 2,
+          "matchupScore": 90,
+          "method": "前期护盾回复与爆发远高于云缨，抢线对拼全面压制"
+        },
+        {
+          "id": "fuzi",
+          "level": 2,
+          "matchupScore": 89,
+          "method": "二技能高免伤硬抗枪意爆发，大招捆住后站撸稳赢云缨"
+        },
+        {
+          "id": "dun",
+          "level": 2,
+          "matchupScore": 88,
+          "method": "高护盾与真伤对拼不虚，云缨多段伤害打在夏侯惇身上偏刮"
+        },
+        {
+          "id": "charlotte",
+          "level": 2,
+          "matchupScore": 87,
+          "method": "减攻速与免伤拉扯，轻松压制依赖普攻放枪意的云缨"
+        },
+        {
+          "id": "allain",
+          "level": 2,
+          "matchupScore": 85,
+          "method": "大招躲三层枪意斩杀，混伤贴脸持续换血压制云缨"
+        },
+        {
+          "id": "lubu",
+          "level": 2,
+          "matchupScore": 84,
+          "method": "附魔真伤无视云缨一层枪意护盾，中后期单挑逐步反压"
+        }
+      ],
+      "strongAgainst": [
+        {
+          "id": "yango",
+          "level": 2,
+          "matchupScore": 90,
+          "method": "高机动挑飞快速清傀儡，大招免伤护盾不怕元歌一套秒"
+        },
+        {
+          "id": "lixin",
+          "level": 2,
+          "matchupScore": 89,
+          "method": "多段突进贴脸压制四级前李信，免伤护盾扛光信剑气强杀"
+        },
+        {
+          "id": "mulan",
+          "level": 2,
+          "matchupScore": 87,
+          "method": "二层枪意回血续航占优，一层护盾与大招免伤扛重剑爆发"
+        },
+        {
+          "id": "dharma",
+          "level": 2,
+          "matchupScore": 86,
+          "method": "大招霸体免伤防上墙一套，中距离二层枪意拉扯换血占优"
+        },
+        {
+          "id": "guanyu",
+          "level": 2,
+          "matchupScore": 85,
+          "method": "一技能挑飞与大招拉回高频断马腿，对线限制关羽冲锋"
+        },
+        {
+          "id": "sunce",
+          "level": 2,
+          "matchupScore": 84,
+          "method": "一层护盾+大招减伤扛住开船一套爆发，反手枪意拉扯反打"
+        },
+        {
+          "id": "yao_clash",
+          "level": 1,
+          "matchupScore": 83,
+          "method": "续航与远程斩杀稳定，一层护盾抵消曜消耗对拼不虚"
+        }
+      ]
+    },
+    {
+      "id": "gan_mo",
+      "lane": "mid",
+      "nameEn": "Gan & Mo",
+      "nameCn": "干将莫邪",
+      "tier": "B",
+      "winRate": 50.4,
+      "pickRate": 4.4,
+      "banRate": 1.5,
+      "color": "#6366f1",
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/182/182.jpg",
+      "difficulty": "hard",
+      "strength": "超远双剑交汇爆发瞬秒脆皮，一技能击退保命且压塔极强",
+      "weakness": "极吃命中率怕贴脸突进，一技能交掉后无位移极易被强杀",
+      "counterItems": [
+        {
+          "name": "魔女斗篷",
+          "sameLane": true
+        },
+        {
+          "name": "炽热支配",
+          "sameLane": true
+        },
+        {
+          "name": "辉月",
+          "sameLane": true
+        }
+      ],
+      "counters": [
+        {
+          "id": "shangguan",
+          "level": 2,
+          "matchupScore": 93,
+          "method": "四级飞天霸体不可选中无视一技能弹开，直接越塔瞬秒"
+        },
+        {
+          "id": "mai",
+          "level": 2,
+          "matchupScore": 92,
+          "method": "多段闪现突进绕开飞剑弹道，连控直接秒杀无位移干将"
+        },
+        {
+          "id": "sima_yi_mid",
+          "level": 2,
+          "matchupScore": 91,
+          "method": "远距离突进+沉默让干将按不出一技能弹开，天克炮台"
+        },
+        {
+          "id": "diaochan",
+          "level": 2,
+          "matchupScore": 89,
+          "method": "二技能无敌精准规避四剑爆发，近身黏住干将毫无办法"
+        },
+        {
+          "id": "haya",
+          "level": 2,
+          "matchupScore": 87,
+          "method": "大招直接拉进幻境单挑，废掉干将远距离安全输出环境"
+        },
+        {
+          "id": "kongming_mid",
+          "level": 2,
+          "matchupScore": 86,
+          "method": "三段位移灵活躲双剑，近身贴脸爆发轻松收割干将"
+        },
+        {
+          "id": "nuwa",
+          "level": 2,
+          "matchupScore": 84,
+          "method": "同等超远射程但矩阵封路与全图支援更稳，后期压制力强"
+        }
+      ],
+      "strongAgainst": [
+        {
+          "id": "milady",
+          "level": 2,
+          "matchupScore": 91,
+          "method": "远程飞剑轻松清理机器人并直接秒杀无位移脆皮米莱狄"
+        },
+        {
+          "id": "angela",
+          "level": 2,
+          "matchupScore": 90,
+          "method": "安琪拉放大招原地站桩极易吃满四剑，远程直接秒杀"
+        },
+        {
+          "id": "ladyzhen",
+          "level": 2,
+          "matchupScore": 89,
+          "method": "超远射程全面压制无位移甄姬，团前两剑直接打残逼退"
+        },
+        {
+          "id": "xiaoqiao",
+          "level": 2,
+          "matchupScore": 88,
+          "method": "射程与前期爆发远超小乔，精准四剑轻松瞬秒脆皮小乔"
+        },
+        {
+          "id": "daji",
+          "level": 2,
+          "matchupScore": 87,
+          "method": "超远清线与探草消耗让短手妲己根本近不了身蹲草"
+        },
+        {
+          "id": "zhouyu",
+          "level": 2,
+          "matchupScore": 86,
+          "method": "超远飞剑无视火区阵地直接压血秒杀无位移周瑜"
+        },
+        {
+          "id": "yuhuan",
+          "level": 2,
+          "matchupScore": 85,
+          "method": "超高瞬时爆发轻松压低血线逼出大招，手长优势克制"
         }
       ]
     }
