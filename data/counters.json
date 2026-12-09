@@ -1,0 +1,4998 @@
+{
+  "updatedAt": "2026-12-03",
+  "source": "HoK Camp (Diamond+) & Hub 机制克制库",
+  "lanes": [
+    {
+      "id": "clash",
+      "name": "对抗路",
+      "en": "Clash",
+      "short": "对抗"
+    },
+    {
+      "id": "jungle",
+      "name": "打野",
+      "en": "Jungle",
+      "short": "打野"
+    },
+    {
+      "id": "mid",
+      "name": "中路",
+      "en": "Mid",
+      "short": "中路"
+    },
+    {
+      "id": "farm",
+      "name": "发育路",
+      "en": "Farm",
+      "short": "发育"
+    },
+    {
+      "id": "roam",
+      "name": "游走",
+      "en": "Roam",
+      "short": "游走"
+    }
+  ],
+  "heroes": [
+    {
+      "id": "lixin",
+      "lane": "clash",
+      "nameEn": "Li Xin",
+      "nameCn": "李信",
+      "tier": "S",
+      "winRate": 50.6,
+      "pickRate": 1.5,
+      "banRate": 0.8,
+      "color": "#d97706",
+      "weakness": "4级前极弱且怕强突脸高坦度英雄贴身，暗信怕高爆发/重伤风筝，光信怕霸体硬切。",
+      "counters": [
+        {
+          "id": "miyue",
+          "level": 2,
+          "method": "利用芈月远程普攻与2技能链条风筝暗信/光信，大招规避光信大招爆发，边路单带压制力极强。"
+        },
+        {
+          "id": "ata",
+          "level": 2,
+          "method": "猪八戒高坦度与残血回血能硬吃光信消耗，2技能撞墙打断暗信带线节奏，出红莲+反甲克制显著。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇前期强压4级前李信，护盾+真伤换血占优，1技能二段击飞与大招可强开光信。"
+        },
+        {
+          "id": "fuzi",
+          "level": 2,
+          "method": "老夫子2技能高额免伤抗光信爆发，大招直接栓住暗信使其无法开1技能加速逃生。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连混伤+大招不可选中能直接跳过光信正面火力网贴脸收割。"
+        }
+      ]
+    },
+    {
+      "id": "dun",
+      "lane": "clash",
+      "nameEn": "Dun",
+      "nameCn": "夏侯惇",
+      "tier": "A",
+      "winRate": 51.7,
+      "pickRate": 1.3,
+      "banRate": 0.4,
+      "color": "#0284c7",
+      "weakness": "机动性较差、怕灵活拉扯与真伤/高法伤消耗，残血依赖被动回血怕重伤。",
+      "counters": [
+        {
+          "id": "allain",
+          "level": 2,
+          "method": "亚连具备物理/法术/真伤混合输出与多段位移，持续贴身换血无视夏侯惇护盾。"
+        },
+        {
+          "id": "miyue",
+          "level": 2,
+          "method": "芈月2技能持续抽攻吸蓝+大招无敌躲控制，完美风筝短腿夏侯惇。"
+        },
+        {
+          "id": "ata",
+          "level": 1,
+          "method": "猪八戒团战控制与回复更强，对线不易被单杀，中后期团战作用优于夏侯惇。"
+        },
+        {
+          "id": "kaizer",
+          "level": 1,
+          "method": "铠开大后格挡机制克制夏侯惇多段普攻，中后期单挑拆盾极快。"
+        },
+        {
+          "id": "lixin",
+          "level": 1,
+          "method": "4级后光信手长清线快、暗信转线偷野，避开夏侯惇前期强势期即可掌控兵线。"
+        }
+      ]
+    },
+    {
+      "id": "sunce",
+      "lane": "clash",
+      "nameEn": "Sun Ce",
+      "nameCn": "孙策",
+      "tier": "A",
+      "winRate": 51,
+      "pickRate": 1.4,
+      "banRate": 0.7,
+      "color": "#2563eb",
+      "weakness": "依赖1技能+晕眩连招命中与大招开船支援，怕霸体免控或反手更硬的战士。",
+      "counters": [
+        {
+          "id": "ata",
+          "level": 2,
+          "method": "猪八戒1技能霸体可顶掉孙策1技能击飞，高回复让孙策一套爆发打不死反被留住。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连大招可躲孙策开船撞击，被动叠加后贴身对拼完全不虚。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇身板硬且自带护盾与真伤，孙策难以在4级单套秒杀，1v1换血稳占上风。"
+        },
+        {
+          "id": "biron",
+          "level": 1,
+          "method": "狂铁有能量时护盾极厚，能硬吃孙策一套连招并反打回血。"
+        },
+        {
+          "id": "kaizer",
+          "level": 1,
+          "method": "铠开大后高额格挡大幅削减孙策2技能与普攻伤害，反手两刀压低血线。"
+        }
+      ]
+    },
+    {
+      "id": "ata",
+      "lane": "clash",
+      "nameEn": "Ata",
+      "nameCn": "猪八戒",
+      "tier": "A",
+      "winRate": 53.6,
+      "pickRate": 1.1,
+      "banRate": 0.5,
+      "color": "#ea580c",
+      "weakness": "极度依赖灰血回复机制与近身肉搏，怕真实伤害、远程拉扯与制裁/梦魇重伤。",
+      "counters": [
+        {
+          "id": "allain",
+          "level": 2,
+          "method": "亚连高频混伤+真伤直接穿透猪八戒高护甲，后期单带与切后能力远胜。"
+        },
+        {
+          "id": "miyue",
+          "level": 2,
+          "method": "芈月远程拉扯+法术吸血，猪八戒摸不到人且难以通过技能回血。"
+        },
+        {
+          "id": "fuzi",
+          "level": 1,
+          "method": "老夫子被动真伤+2技能免伤+末世百分比伤害，单挑能持续压制猪八戒。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇被动真伤与高频控制能与猪八戒正面换血，补红莲/反甲拖住其转线。"
+        },
+        {
+          "id": "augran",
+          "level": 1,
+          "method": "大司命斩杀线与持续拉扯回复在中期小规模团战中比猪八戒更具收割力。"
+        }
+      ]
+    },
+    {
+      "id": "allain",
+      "lane": "clash",
+      "nameEn": "Allain",
+      "nameCn": "亚连",
+      "tier": "A",
+      "winRate": 53,
+      "pickRate": 1.2,
+      "banRate": 0.9,
+      "color": "#7c3aed",
+      "weakness": "依赖普攻叠被动与大招进场，怕强回复拼消耗、远程风筝或免伤反打。",
+      "counters": [
+        {
+          "id": "miyue",
+          "level": 2,
+          "method": "芈月2技能链条降攻击+大招躲亚连大招落地伤害，边路长线拉扯完全克制。"
+        },
+        {
+          "id": "fuzi",
+          "level": 2,
+          "method": "老夫子2技能高免伤反弹普攻+大招留人，亚连近身站撸占不到便宜。"
+        },
+        {
+          "id": "ata",
+          "level": 1,
+          "method": "猪八戒前中期清线后直接进野区或支援，利用高频控制限制亚连进场节奏。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇前期护盾与控制可稳住发育，团战保后排反制亚连大招切入。"
+        },
+        {
+          "id": "lixin",
+          "level": 1,
+          "method": "光信远距离清线守塔不给亚连近身叠被动机会，团战远程AOE压低其血量。"
+        }
+      ]
+    },
+    {
+      "id": "biron",
+      "lane": "clash",
+      "nameEn": "Biron",
+      "nameCn": "狂铁",
+      "tier": "A",
+      "winRate": 49.3,
+      "pickRate": 1.5,
+      "banRate": 0.3,
+      "color": "#dc2626",
+      "weakness": "依赖能量条强化技能与大招护盾，低能量期战斗力骤降，手短怕风筝。",
+      "counters": [
+        {
+          "id": "miyue",
+          "level": 2,
+          "method": "芈月利用手长优势控线消耗，不让狂铁轻易摸兵攒能量，大招躲狂铁2闪爆发。"
+        },
+        {
+          "id": "ata",
+          "level": 2,
+          "method": "猪八戒全期高坦度与回复，狂铁一套打不穿护盾后进入真空期极易被黏死。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连混伤+真伤无视狂铁大招护盾，叠满被动后持续对拼能力更强。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇2技能护盾+真伤对拼不吃亏，留意狂铁低能量窗口再交1技能反打。"
+        },
+        {
+          "id": "lixin",
+          "level": 1,
+          "method": "4级后光信塔下安全清线，不与狂铁贴身换血，后期手长优势明显。"
+        }
+      ]
+    },
+    {
+      "id": "kaizer",
+      "lane": "clash",
+      "nameEn": "Kaizer",
+      "nameCn": "铠",
+      "tier": "A",
+      "winRate": 49,
+      "pickRate": 1.3,
+      "banRate": 0.4,
+      "color": "#0ea5e9",
+      "weakness": "极度依赖大招8秒变身期，没大招时机动性差、清线慢且怕远程风筝。",
+      "counters": [
+        {
+          "id": "miyue",
+          "level": 2,
+          "method": "芈月2技能持续抽攻让铠输出大打折扣，铠开大时直接拉扯或开大规避8秒强势期。"
+        },
+        {
+          "id": "ata",
+          "level": 1,
+          "method": "猪八戒利用位移与控制拉扯铠的大招时间，等铠大招结束再反打留人。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连可通过大招不可选中拖过铠大招爆发期，落地后依靠混伤收割。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇前期压制力强于铠，团战1技能两段击飞配合队友风筝无位移的铠。"
+        },
+        {
+          "id": "sunce",
+          "level": 1,
+          "method": "孙策清线后开大支援边中，利用高机动性打人数差，避开与开大铠正面硬刚。"
+        }
+      ]
+    },
+    {
+      "id": "augran",
+      "lane": "clash",
+      "nameEn": "Augran",
+      "nameCn": "大司命",
+      "tier": "S",
+      "winRate": 48.3,
+      "pickRate": 1.5,
+      "banRate": 3,
+      "color": "#6366f1",
+      "weakness": "依赖普攻灵链持续吸血与斩杀线，怕重伤装备、高爆发瞬间秒杀或强控断链。",
+      "counters": [
+        {
+          "id": "miyue",
+          "level": 2,
+          "method": "芈月出梦魇+法术吸血，2技能降低大司命伤害，大招躲大司命斩杀与大招落地。"
+        },
+        {
+          "id": "ata",
+          "level": 2,
+          "method": "猪八戒补红莲+反甲/制裁体系配合队友控制，直接打断大司命持续拉扯回血。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连4级后具备强爆发与真伤，大招追击能力不让大司命轻易拉脱。"
+        },
+        {
+          "id": "fuzi",
+          "level": 1,
+          "method": "老夫子大招强行把大司命留在原地，2技能高免伤配合红莲重伤站撸克制。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇多段硬控配合团队爆发，防止大司命在残血时通过灵链反复吸满。"
+        }
+      ]
+    },
+    {
+      "id": "miyue",
+      "lane": "clash",
+      "nameEn": "Mi Yue",
+      "nameCn": "芈月",
+      "tier": "B",
+      "winRate": 48.3,
+      "pickRate": 0.9,
+      "banRate": 0.2,
+      "color": "#9333ea",
+      "weakness": "团战缺乏强开与硬控，极怕多段强控、高爆发一套秒杀及重伤装备。",
+      "counters": [
+        {
+          "id": "dun",
+          "level": 2,
+          "method": "夏侯惇自身肉度高且控制足，后期配合团队重伤限制芈月单带，团战作用完胜。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连大招跟进芈月1技能位移，逼出芈月大招后落地爆发完成击杀。"
+        },
+        {
+          "id": "sunce",
+          "level": 1,
+          "method": "孙策快速清线后开船支援，强行带节奏推塔逼迫单带的芈月回防。"
+        },
+        {
+          "id": "lixin",
+          "level": 1,
+          "method": "光信守塔清线极稳，暗信对带不虚且推塔速度更快，不给芈月滚雪球空间。"
+        },
+        {
+          "id": "ata",
+          "level": 1,
+          "method": "猪八戒团战正面5打4能力极强，芈月单带速度跟不上正面团战崩盘速度。"
+        }
+      ]
+    },
+    {
+      "id": "fuzi",
+      "lane": "clash",
+      "nameEn": "Fuzi",
+      "nameCn": "老夫子",
+      "tier": "B",
+      "winRate": 49.5,
+      "pickRate": 0.8,
+      "banRate": 0.2,
+      "color": "#b45309",
+      "weakness": "手短无位移，极其依赖大招先手开人与2技能免伤周期，怕霸体/远程风筝。",
+      "counters": [
+        {
+          "id": "miyue",
+          "level": 2,
+          "method": "芈月2技能持续抽攻且1技能随时穿墙拉扯，大招直接化解老夫子大招捆绑。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连真伤无视老夫子2技能物理免伤比例，大招不可选中能拖过老夫子强势期。"
+        },
+        {
+          "id": "ata",
+          "level": 1,
+          "method": "猪八戒前期换血不吃亏，团战大招筑墙分割老夫子进场路线。"
+        },
+        {
+          "id": "lixin",
+          "level": 1,
+          "method": "光信蓄力1/大招自带霸体，可免疫老夫子大招控制并在安全距离消耗。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇护盾+控制能限制老夫子追击，大招可越墙脱困或反手开团。"
+        }
+      ]
+    },
+    {
+      "id": "charlotte",
+      "lane": "clash",
+      "nameEn": "Charlotte",
+      "nameCn": "夏洛特",
+      "tier": "B",
+      "winRate": 49.2,
+      "pickRate": 0.9,
+      "banRate": 0.2,
+      "color": "#e11d48",
+      "weakness": "依赖叠加被动七星光芒剑与减攻速机制，怕高坦度回复英雄与沉默/强控打断节奏。",
+      "counters": [
+        {
+          "id": "ata",
+          "level": 2,
+          "method": "猪八戒不依赖攻速吃饭，高回复硬吃夏洛特刮痧，反甲红莲让夏洛特越打越亏。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连混伤+霸体大招让夏洛特很难靠免伤硬扛，持续换血亚连占优。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇前期身板硬，护盾与真伤可打断夏洛特连招衔接节奏。"
+        },
+        {
+          "id": "sunce",
+          "level": 1,
+          "method": "孙策爆发高且支援快，前期蹲草1晕眩直接打残夏洛特使其难以叠被动。"
+        },
+        {
+          "id": "biron",
+          "level": 1,
+          "method": "狂铁4级前抢线压制夏洛特发育，高护盾硬扛夏洛特强化普攻。"
+        }
+      ]
+    },
+    {
+      "id": "heino_clash",
+      "lane": "clash",
+      "nameEn": "Heino",
+      "nameCn": "海诺",
+      "tier": "B",
+      "winRate": 47.8,
+      "pickRate": 0.7,
+      "banRate": 0.4,
+      "color": "#14b8a6",
+      "weakness": "依赖远程标枪消耗与大招回溯保命，怕高机动强贴脸与持续压制回溯落点。",
+      "counters": [
+        {
+          "id": "allain",
+          "level": 2,
+          "method": "亚连多段位移紧贴海诺输出，海诺开大回溯后亚连也能大招迅速跟进收割。"
+        },
+        {
+          "id": "miyue",
+          "level": 1,
+          "method": "芈月2技能链住海诺持续吸血消耗，单带推线速度不逊于海诺。"
+        },
+        {
+          "id": "sunce",
+          "level": 1,
+          "method": "孙策开大远距离撞击配合1技能连控，逼出或秒杀没来得及开大的海诺。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇大招强突配合队友高爆发直接秒掉海诺，不给回溯机会。"
+        },
+        {
+          "id": "lixin",
+          "level": 1,
+          "method": "暗信贴脸追砍与光信超远对轰都能有效限制海诺在线上的消耗空间。"
+        }
+      ]
+    },
+    {
+      "id": "lubu",
+      "lane": "clash",
+      "nameEn": "Lu Bu",
+      "nameCn": "吕布",
+      "tier": "A",
+      "winRate": 49.6,
+      "pickRate": 1.6,
+      "banRate": 0.4,
+      "color": "#b91c1c",
+      "weakness": "前期清线偏慢且极依赖1技能附魔真伤，没附魔时输出乏力，怕高机动拉扯与前期强压。",
+      "counters": [
+        {
+          "id": "miyue",
+          "level": 2,
+          "method": "芈月2技能持续抽攻吸蓝+1技能穿墙拉扯，吕布1技能极难劈中附魔，边路全程风筝压制。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连多段位移与大招不可选中轻松躲掉吕布1技能附魔和大招落地，前期换血占优。"
+        },
+        {
+          "id": "fatih",
+          "level": 1,
+          "method": "法提赫前期机动与换血节奏更快，利用位移绕开吕布1技能挥砍范围。"
+        },
+        {
+          "id": "biron",
+          "level": 1,
+          "method": "狂铁4级前抢线压制发育极慢的吕布，有能量时护盾硬扛吕布平A。"
+        },
+        {
+          "id": "ata",
+          "level": 1,
+          "method": "猪八戒前中期清线转线进野区打节奏，不与后期吕布拖到大后期。"
+        }
+      ]
+    },
+    {
+      "id": "fatih",
+      "lane": "clash",
+      "nameEn": "Fatih",
+      "nameCn": "法提赫",
+      "tier": "A",
+      "winRate": 50.2,
+      "pickRate": 1.1,
+      "banRate": 0.5,
+      "color": "#0d9488",
+      "weakness": "依赖技能连招进场切入与强化普攻，怕重装高坦度硬控留人及持续反伤消耗。",
+      "counters": [
+        {
+          "id": "ata",
+          "level": 2,
+          "method": "猪八戒高坦度与反甲/红莲克制近战突进，1技能霸体吃满控制后反手留住法提赫。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇护盾+真伤对拼不吃亏，两段击飞有效打断法提赫的切入连招。"
+        },
+        {
+          "id": "fuzi",
+          "level": 1,
+          "method": "老夫子大招直接拴住法提赫限制其灵活位移，2技能免伤硬扛爆发。"
+        },
+        {
+          "id": "lixin",
+          "level": 1,
+          "method": "光信远程消耗压低血线，暗信带线牵制不给法提赫轻松抱团。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连混伤+大招规避关键爆发，持续站撸能力更强。"
+        }
+      ]
+    },
+    {
+      "id": "caocao",
+      "lane": "clash",
+      "nameEn": "Cao Cao",
+      "nameCn": "曹操",
+      "tier": "B",
+      "winRate": 48.2,
+      "pickRate": 0.8,
+      "banRate": 0.1,
+      "color": "#7f1d1d",
+      "weakness": "极度依赖大招期间普攻回血，极怕重伤装备、风筝拉扯与强控断大招输出。",
+      "counters": [
+        {
+          "id": "miyue",
+          "level": 2,
+          "method": "芈月出梦魇之牙+远程风筝，曹操开大期间摸不到人就吸不到血。"
+        },
+        {
+          "id": "fuzi",
+          "level": 1,
+          "method": "老夫子2技能免伤+大招强留，出末世与重伤在曹操大招真空期单吃。"
+        },
+        {
+          "id": "ata",
+          "level": 1,
+          "method": "猪八戒补红莲/反甲拖住曹操回复，控制链配合队友集火秒杀。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连大招不可选中拖掉曹操大招吸血期，落地混伤收割。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇前期压制力强，控制链打断曹操三段1技能切入节奏。"
+        }
+      ]
+    },
+    {
+      "id": "xiangyu",
+      "lane": "clash",
+      "nameEn": "Xiang Yu",
+      "nameCn": "项羽",
+      "tier": "A",
+      "winRate": 50.4,
+      "pickRate": 1,
+      "banRate": 0.2,
+      "color": "#4338ca",
+      "weakness": "手短笨重，技能前摇明显，极怕真伤/百分比伤害与远程拉扯。",
+      "counters": [
+        {
+          "id": "lubu",
+          "level": 2,
+          "method": "吕布附魔后真实伤害完全无视项羽高额物理免伤与护甲，专克重装坦克。"
+        },
+        {
+          "id": "miyue",
+          "level": 2,
+          "method": "芈月远程风筝+百分比法术吸血，项羽1技能很难推到且摸不到芈月。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连真伤与法伤混合输出穿透项羽护甲，后期单带压制力极强。"
+        },
+        {
+          "id": "fuzi",
+          "level": 1,
+          "method": "老夫子真伤+末世百分比伤害，对线单挑持续压制项羽。"
+        },
+        {
+          "id": "ata",
+          "level": 1,
+          "method": "猪八戒团战搅局与回复能力更强，前期线权稳压项羽。"
+        }
+      ]
+    },
+    {
+      "id": "lianpo",
+      "lane": "clash",
+      "nameEn": "Lian Po",
+      "nameCn": "廉颇",
+      "tier": "A",
+      "winRate": 48.9,
+      "pickRate": 0.9,
+      "banRate": 0.2,
+      "color": "#9a3412",
+      "weakness": "后期输出不足、依赖技能霸体周期，怕真伤拆坦与远程吸血拉扯。",
+      "counters": [
+        {
+          "id": "lubu",
+          "level": 2,
+          "method": "吕布真实伤害无视廉颇被动高额免伤，1技能附魔后几刀劈穿前排。"
+        },
+        {
+          "id": "miyue",
+          "level": 2,
+          "method": "芈月2技能持续吸血，把笨重的廉颇当移动血包风筝。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连混伤+真伤对廉颇威胁极大，且能大招绕过廉颇直切后排。"
+        },
+        {
+          "id": "ata",
+          "level": 1,
+          "method": "猪八戒前期回复与团战持续控制不逊于廉颇，换血越打血越多。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇真伤与护盾让廉颇前期一套打不痛，稳控河道资源。"
+        }
+      ]
+    },
+    {
+      "id": "mayene",
+      "lane": "clash",
+      "nameEn": "Mayene",
+      "nameCn": "姬小满",
+      "tier": "A",
+      "winRate": 49.4,
+      "pickRate": 0.9,
+      "banRate": 0.3,
+      "color": "#f43f5e",
+      "weakness": "依赖2技能与1技能组合打爆发，怕高坦度不吃一套秒、或反手强控/重伤。",
+      "counters": [
+        {
+          "id": "miyue",
+          "level": 2,
+          "method": "芈月2技能降攻+大招躲姬小满关键连招，边路拉扯完全不给近身秒杀机会。"
+        },
+        {
+          "id": "ata",
+          "level": 2,
+          "method": "猪八戒高坦度与回血硬吃姬小满全套连招不死，反手留人击杀。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇前期身板硬、护盾厚，姬小满4级很难单杀反被1技能击飞反打。"
+        },
+        {
+          "id": "fuzi",
+          "level": 1,
+          "method": "老夫子2技能免伤抗住姬小满爆发，大招直接栓住限制其多段位移。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连大招躲姬小满收尾爆发，落地持续平A反杀。"
+        }
+      ]
+    },
+    {
+      "id": "mulan",
+      "lane": "clash",
+      "nameEn": "Mulan",
+      "nameCn": "花木兰",
+      "tier": "B",
+      "winRate": 48,
+      "pickRate": 0.7,
+      "banRate": 0.1,
+      "color": "#be185d",
+      "weakness": "4级前极弱，重剑蓄力怕霸体对顶或高回复硬扛。",
+      "counters": [
+        {
+          "id": "biron",
+          "level": 2,
+          "method": "狂铁1-4级全面压制花木兰发育，高护盾直接硬吃花木兰重剑一套爆发。"
+        },
+        {
+          "id": "dun",
+          "level": 2,
+          "method": "夏侯惇前期强压4级前花木兰，身板与护盾让花木兰一套秒不掉。"
+        },
+        {
+          "id": "ata",
+          "level": 1,
+          "method": "猪八戒1技能霸体对顶花木兰重剑推，高回复轻松化解沉默杀。"
+        },
+        {
+          "id": "miyue",
+          "level": 1,
+          "method": "芈月大招直接躲掉花木兰沉默连招与重剑蓄力一击。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连4级后混伤与大招不可选中让花木兰很难打出完整沉默。"
+        }
+      ]
+    },
+    {
+      "id": "guanyu",
+      "lane": "clash",
+      "nameEn": "Guan Yu",
+      "nameCn": "关羽",
+      "tier": "B",
+      "winRate": 48.1,
+      "pickRate": 0.8,
+      "banRate": 0.3,
+      "color": "#15803d",
+      "weakness": "极度依赖移速进入冲锋姿态，一切高频减速、软硬控制都能直接断马腿。",
+      "counters": [
+        {
+          "id": "ata",
+          "level": 2,
+          "method": "猪八戒全技能带减速与墙体阻挡，团战随时打断关羽冲锋马腿。"
+        },
+        {
+          "id": "dun",
+          "level": 2,
+          "method": "夏侯惇1技能第一段远程减速+大招留人，精准断马腿限制关羽绕后。"
+        },
+        {
+          "id": "fuzi",
+          "level": 2,
+          "method": "老夫子大招直接将关羽栓在原地，彻底废掉其高机动冲锋机制。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连被动与技能附带高频减速，粘住关羽使其难以重新跑起来。"
+        },
+        {
+          "id": "miyue",
+          "level": 1,
+          "method": "芈月2技能持续减速+冰杖/红buff粘人，关羽极难跑出冲锋状态。"
+        }
+      ]
+    },
+    {
+      "id": "nezha",
+      "lane": "clash",
+      "nameEn": "Nezha",
+      "nameCn": "哪吒",
+      "tier": "A",
+      "winRate": 50.8,
+      "pickRate": 0.6,
+      "banRate": 0.2,
+      "color": "#dc2626",
+      "weakness": "大招飞入后排后缺乏撤退手段，怕单带牵制或被高爆发/真伤反打。",
+      "counters": [
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连真伤与单带能力强，哪吒大招飞走支援时亚连可直接快速拆塔。"
+        },
+        {
+          "id": "lubu",
+          "level": 1,
+          "method": "吕布大招反手覆盖哪吒落点，真伤劈砍让哪吒进场后瞬间融化。"
+        },
+        {
+          "id": "miyue",
+          "level": 1,
+          "method": "芈月大招规避哪吒大招撞击与灼烧，边路单带速度远快于哪吒。"
+        },
+        {
+          "id": "ata",
+          "level": 1,
+          "method": "猪八戒正面团战控制与承伤极强，哪吒进场后容易被猪八戒反手留住。"
+        },
+        {
+          "id": "fuzi",
+          "level": 1,
+          "method": "老夫子大招留住落地的哪吒，配合队友快速集火秒杀。"
+        }
+      ]
+    },
+    {
+      "id": "liubang",
+      "lane": "clash",
+      "nameEn": "Liu Bang",
+      "nameCn": "刘邦",
+      "tier": "A",
+      "winRate": 50.6,
+      "pickRate": 0.7,
+      "banRate": 0.2,
+      "color": "#4f46e5",
+      "weakness": "单挑爆发弱，大招传送吟唱期间怕被强控打断。",
+      "counters": [
+        {
+          "id": "fuzi",
+          "level": 2,
+          "method": "老夫子大招捆绑与1技能拉回都能打断刘邦大招传送，且单挑完全碾压。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇1技能二段击飞与大招控制可随时打断刘邦吟唱传人。"
+        },
+        {
+          "id": "miyue",
+          "level": 1,
+          "method": "芈月单带推塔压力极大，刘邦一旦传走边路高地直接告破。"
+        },
+        {
+          "id": "lubu",
+          "level": 1,
+          "method": "吕布真实伤害无视刘邦1技能护盾，团战大招限制刘邦保护阵型。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连高爆发拆盾快，不给刘邦轻松拖入后期四一分带。"
+        }
+      ]
+    },
+    {
+      "id": "dharma",
+      "lane": "clash",
+      "nameEn": "Dharma",
+      "nameCn": "达摩",
+      "tier": "B",
+      "winRate": 48.5,
+      "pickRate": 0.6,
+      "banRate": 0.1,
+      "color": "#d97706",
+      "weakness": "极度依赖大招踢墙眩晕，空大或踢不中墙后战斗力骤降，怕霸体免控。",
+      "counters": [
+        {
+          "id": "ata",
+          "level": 2,
+          "method": "猪八戒1技能霸体免疫达摩大招击退，且高回复不怕达摩一套爆发。"
+        },
+        {
+          "id": "lixin",
+          "level": 1,
+          "method": "光信蓄力霸体免疫达摩大招上墙，远距离清线不给蹲草踢墙机会。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连大招不可选中躲掉达摩大招，落地持续混伤反杀。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇护盾厚且大招有霸体位移，不易被达摩一套秒杀。"
+        },
+        {
+          "id": "miyue",
+          "level": 1,
+          "method": "芈月大招无敌完美规避达摩大招控制，边路拉扯占尽优势。"
+        }
+      ]
+    },
+    {
+      "id": "yangjian",
+      "lane": "clash",
+      "nameEn": "Yang Jian",
+      "nameCn": "杨戬",
+      "tier": "A",
+      "winRate": 50.1,
+      "pickRate": 0.6,
+      "banRate": 0.1,
+      "color": "#0369a1",
+      "weakness": "中后期身板偏脆且依赖1技能狗命中与大招回血，怕重伤与强坦反控。",
+      "counters": [
+        {
+          "id": "ata",
+          "level": 2,
+          "method": "猪八戒出红莲/反甲压制杨戬大招回血，高坦度让杨戬斩杀线完全失效。"
+        },
+        {
+          "id": "miyue",
+          "level": 1,
+          "method": "芈月大招躲杨戬1技能二段斩杀与2技能眩晕，风筝消耗占优。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连大招躲杨戬爆发，后期单带与团战切后能力远胜杨戬。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇前期换血不虚，团战控制与坦度容错率高于杨戬。"
+        },
+        {
+          "id": "lubu",
+          "level": 1,
+          "method": "吕布中期开始真伤与护盾让杨戬正面完全打不动。"
+        }
+      ]
+    },
+    {
+      "id": "wuyan",
+      "lane": "clash",
+      "nameEn": "Wuyan",
+      "nameCn": "钟无艳",
+      "tier": "B",
+      "winRate": 48.7,
+      "pickRate": 0.7,
+      "banRate": 0.1,
+      "color": "#ca8a04",
+      "weakness": "依赖2技能砸人爆发与随机石化，前摇大、后期手短极怕风筝与真伤。",
+      "counters": [
+        {
+          "id": "miyue",
+          "level": 2,
+          "method": "芈月远程风筝与大招无敌轻松躲掉钟无艳2技能中心爆发和石化。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇护盾能吃下钟无艳一套爆发，反手真伤与击飞换血占优。"
+        },
+        {
+          "id": "ata",
+          "level": 1,
+          "method": "猪八戒1技能霸体免疫钟无艳石化，高回复让钟无艳一套打不死。"
+        },
+        {
+          "id": "lubu",
+          "level": 1,
+          "method": "吕布真伤无视钟无艳大招护盾，中期站撸轻松击杀。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连多段位移轻松躲开钟无艳2技能中心区域，持续粘打取胜。"
+        }
+      ]
+    },
+    {
+      "id": "baiqi",
+      "lane": "clash",
+      "nameEn": "Bai Qi",
+      "nameCn": "白起",
+      "tier": "B",
+      "winRate": 49,
+      "pickRate": 0.7,
+      "banRate": 0.1,
+      "color": "#475569",
+      "weakness": "手短无爆发且依赖大招嘲讽与回血，怕真伤拆坦与远程吸血拉扯。",
+      "counters": [
+        {
+          "id": "lubu",
+          "level": 2,
+          "method": "吕布真实伤害天克白起高护甲与回复，附魔后几刀直接劈穿。"
+        },
+        {
+          "id": "miyue",
+          "level": 2,
+          "method": "芈月2技能持续吸血风筝短腿白起，大招解掉白起嘲讽后的集火。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连混伤+真伤轻松打穿白起护甲，对线全程压制。"
+        },
+        {
+          "id": "ata",
+          "level": 1,
+          "method": "猪八戒同样高回复且前期清线抢节奏更快，不怕白起换血。"
+        },
+        {
+          "id": "fuzi",
+          "level": 1,
+          "method": "老夫子被动真伤+2技能免伤，边路单挑轻松压制白起。"
+        }
+      ]
+    },
+    {
+      "id": "butterfly",
+      "lane": "jungle",
+      "nameEn": "Butterfly",
+      "nameCn": "刀锋宝贝",
+      "tier": "S",
+      "winRate": 50.1,
+      "pickRate": 2.2,
+      "banRate": 2.7,
+      "color": "#ec4899",
+      "weakness": "依赖击杀/助攻刷新技能连续收割，极怕硬控断节奏与反甲/高坦度战士。",
+      "counters": [
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "method": "司马懿2技能沉默直接打断刀锋宝贝进场连招，爆发伤害瞬间秒杀脆皮刺客。"
+        },
+        {
+          "id": "hanxin",
+          "level": 1,
+          "method": "韩信多段位移拉扯并反野控图，不给刀锋宝贝残血收割刷新的机会。"
+        },
+        {
+          "id": "augran_jg",
+          "level": 1,
+          "method": "大司命半肉高回复身板不怕刀锋一套爆发，反手灵链粘住反杀。"
+        },
+        {
+          "id": "arke",
+          "level": 1,
+          "method": "阿轲隐身先手打先发爆发，在刀锋切入后排前先将其秒掉。"
+        },
+        {
+          "id": "kaizer_jg",
+          "level": 1,
+          "method": "铠开大格挡刀锋多段技能伤害，反手两刀直接劝退刀锋进场。"
+        }
+      ]
+    },
+    {
+      "id": "augran_jg",
+      "lane": "jungle",
+      "nameEn": "Augran",
+      "nameCn": "大司命",
+      "tier": "S",
+      "winRate": 48.3,
+      "pickRate": 1.5,
+      "banRate": 3,
+      "color": "#6366f1",
+      "weakness": "怕爆发高+带重伤/断疗的打野抢前期节奏，也怕高机动拉扯断开灵链。",
+      "counters": [
+        {
+          "id": "musashi",
+          "level": 2,
+          "method": "宫本武藏被动与大招自带重伤禁疗效果，直接废掉大司命残血回血机制，公认头号克星。"
+        },
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "method": "司马懿前期野区入侵力极强，沉默+高额法伤爆发在大司命吸起来前将其秒杀。"
+        },
+        {
+          "id": "hanxin",
+          "level": 1,
+          "method": "韩信高机动性反野控龙，大司命腿短追不上韩信的转线节奏。"
+        },
+        {
+          "id": "libai",
+          "level": 1,
+          "method": "李白两段不可选中规避大司命斩杀灵链，拉开距离消耗再进场。"
+        },
+        {
+          "id": "lam",
+          "level": 1,
+          "method": "澜在野区河道高机动转线抢资源，配合队友爆发秒杀大司命。"
+        }
+      ]
+    },
+    {
+      "id": "sima_yi",
+      "lane": "jungle",
+      "nameEn": "Sima Yi",
+      "nameCn": "司马懿",
+      "tier": "A",
+      "winRate": 54.6,
+      "pickRate": 0.9,
+      "banRate": 1.2,
+      "color": "#4f46e5",
+      "weakness": "依赖能量条与技能进场爆发，身板极脆且怕半肉战士反打、控制或魔女斗篷。",
+      "counters": [
+        {
+          "id": "kaizer_jg",
+          "level": 2,
+          "method": "铠开大后高额格挡硬吃司马懿一套爆发，司马懿没能量后只能被铠贴身砍死。"
+        },
+        {
+          "id": "augran_jg",
+          "level": 1,
+          "method": "大司命半肉出装+续航，司马懿一套秒不掉就会被大司命灵链反吸致死。"
+        },
+        {
+          "id": "musashi",
+          "level": 1,
+          "method": "宫本武藏1技能格挡+大招锁头，直接限制司马懿进场后的输出与撤退。"
+        },
+        {
+          "id": "hanxin",
+          "level": 1,
+          "method": "韩信利用多段位移躲司马懿2技能沉默圈，反野拖垮司马懿发育。"
+        },
+        {
+          "id": "arke",
+          "level": 1,
+          "method": "阿轲反手隐身绕后收割能量见底的司马懿，中后期容错更高。"
+        }
+      ]
+    },
+    {
+      "id": "arke",
+      "lane": "jungle",
+      "nameEn": "Arke",
+      "nameCn": "阿轲",
+      "tier": "A",
+      "winRate": 53,
+      "pickRate": 1.1,
+      "banRate": 0.6,
+      "color": "#be123c",
+      "weakness": "隐身怕显形视野（如兰陵王/鬼谷子/王昭君）与硬控，正面硬刚能力极弱。",
+      "counters": [
+        {
+          "id": "gaochanggong",
+          "level": 2,
+          "method": "兰陵王隐身反蹲与高爆发单挑完克阿轲，阿轲隐身接近前就会先被兰陵王被动探测。"
+        },
+        {
+          "id": "sima_yi",
+          "level": 1,
+          "method": "司马懿大招超远突进+2技能范围沉默，让阿轲隐身进场后无法瞬间打出暴击连招。"
+        },
+        {
+          "id": "hanxin",
+          "level": 1,
+          "method": "韩信前期狂偷阿轲野区，阿轲没经济和等级压制时团战毫无威胁。"
+        },
+        {
+          "id": "musashi",
+          "level": 1,
+          "method": "宫本武藏大招锁定+护盾霸体，能直接保住自家后排并反杀显形的阿轲。"
+        },
+        {
+          "id": "libai",
+          "level": 1,
+          "method": "李白1技能探草与2技能不可选中能有效化解阿轲的先手背刺。"
+        }
+      ]
+    },
+    {
+      "id": "libai",
+      "lane": "jungle",
+      "nameEn": "Li Bai",
+      "nameCn": "李白",
+      "tier": "A",
+      "winRate": 53,
+      "pickRate": 1.4,
+      "banRate": 0.5,
+      "color": "#0ea5e9",
+      "weakness": "身板脆、怕1技能影子被蹲守，前期野区防守弱，怕高频反野刺客。",
+      "counters": [
+        {
+          "id": "hanxin",
+          "level": 2,
+          "method": "韩信极高机动性不仅能全程入侵李白野区，还能直接多段位移摸到李白影子位置蹲杀。"
+        },
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "method": "司马懿1技能灵体与大招直接覆盖李白影子落点，2技能沉默让李白按不出2/3技能。"
+        },
+        {
+          "id": "gaochanggong",
+          "level": 1,
+          "method": "兰陵王前期野区强力入侵，2技能减速+眩晕直接抓死刷野的李白。"
+        },
+        {
+          "id": "arke",
+          "level": 1,
+          "method": "阿轲团战后手绕向李白影子位置收割，中后期爆发高于李白。"
+        },
+        {
+          "id": "musashi",
+          "level": 1,
+          "method": "宫本武藏大招在李白1技能返回前锁定，强行逼出不可选中并粘死。"
+        }
+      ]
+    },
+    {
+      "id": "gaochanggong",
+      "lane": "jungle",
+      "nameEn": "Gao Changgong",
+      "nameCn": "兰陵王",
+      "tier": "A",
+      "winRate": 50.1,
+      "pickRate": 0.6,
+      "banRate": 0.8,
+      "color": "#0f766e",
+      "weakness": "前期英雄，后期团战乏力，极怕高坦度半肉打野或视野/反手爆发英雄。",
+      "counters": [
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "method": "司马懿被动自带范围视野感知与高机动大招，兰陵王一旦显形极易被反杀。"
+        },
+        {
+          "id": "hanxin",
+          "level": 1,
+          "method": "韩信刷野与转线更快，避开兰陵王前期4级抓人高峰，中期经济碾压接管比赛。"
+        },
+        {
+          "id": "augran_jg",
+          "level": 1,
+          "method": "大司命半肉出装完全吃得下兰陵王一套爆发，反手灵链即可单吃。"
+        },
+        {
+          "id": "kaizer_jg",
+          "level": 1,
+          "method": "铠开大后兰陵王一套爆发犹如刮痧，反手贴身两刀带走。"
+        },
+        {
+          "id": "libai",
+          "level": 1,
+          "method": "李白2技能与大招不可选中能轻松躲掉兰陵王2技能飞镖标记。"
+        }
+      ]
+    },
+    {
+      "id": "hanxin",
+      "lane": "jungle",
+      "nameEn": "Han Xin",
+      "nameCn": "韩信",
+      "tier": "A",
+      "winRate": 52.4,
+      "pickRate": 1.3,
+      "banRate": 0.7,
+      "color": "#b91c1c",
+      "weakness": "身板极脆、怕强控与爆发刺客瞬间融化，逆风守高地能力弱。",
+      "counters": [
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "method": "司马懿大招超远距离追击+2技能范围沉默，韩信一旦被沉默连位移都放不出直接暴毙。"
+        },
+        {
+          "id": "arke",
+          "level": 1,
+          "method": "阿轲中后期爆发极高，野区草丛蹲伏可直接瞬秒脆皮韩信。"
+        },
+        {
+          "id": "musashi",
+          "level": 1,
+          "method": "宫本武藏大招锁定无法靠位移躲避，能强行把灵活的韩信摁在原地配合队友击杀。"
+        },
+        {
+          "id": "butterfly",
+          "level": 1,
+          "method": "刀锋宝贝团战收割与贴身爆发比韩信更稳定，容错更高。"
+        },
+        {
+          "id": "kaizer_jg",
+          "level": 1,
+          "method": "铠开大后配合反甲硬吃韩信输出，韩信挑飞后也打不动半肉铠。"
+        }
+      ]
+    },
+    {
+      "id": "musashi",
+      "lane": "jungle",
+      "nameEn": "Musashi",
+      "nameCn": "宫本武藏",
+      "tier": "A",
+      "winRate": 47.5,
+      "pickRate": 1.2,
+      "banRate": 0.3,
+      "color": "#334155",
+      "weakness": "刷野速度中等、无大招时机动性一般，怕高机动拉扯与法系/风筝流打野。",
+      "counters": [
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "method": "司马懿前期刷野与抓边节奏远快于宫本，沉默打断宫本技能衔接。"
+        },
+        {
+          "id": "hanxin",
+          "level": 1,
+          "method": "韩信利用超高刷钱与反野速度拉开经济差，不与有大的宫本正面单挑。"
+        },
+        {
+          "id": "libai",
+          "level": 1,
+          "method": "李白2技能与大招不可选中能躲掉宫本大招落地与二刀流爆发。"
+        },
+        {
+          "id": "arke",
+          "level": 1,
+          "method": "阿轲隐身绕后打先手或等待宫本交完大招后再进场收割。"
+        },
+        {
+          "id": "butterfly",
+          "level": 1,
+          "method": "刀锋宝贝当前版本整体胜率与团战收割效率略高于宫本。"
+        }
+      ]
+    },
+    {
+      "id": "lam",
+      "lane": "jungle",
+      "nameEn": "Lam",
+      "nameCn": "澜",
+      "tier": "S",
+      "winRate": 49.8,
+      "pickRate": 1.8,
+      "banRate": 1.9,
+      "color": "#0369a1",
+      "weakness": "极怕沉默、硬控与半肉高回复打野断掉无限刮痧连招。",
+      "counters": [
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "method": "司马懿2技能沉默直接切断澜的2技能强化普攻循环，爆发伤害瞬秒脆皮澜。"
+        },
+        {
+          "id": "augran_jg",
+          "level": 1,
+          "method": "大司命半肉持续回复极克制澜的多段刮痧，团战正面拉扯能力更强。"
+        },
+        {
+          "id": "hanxin",
+          "level": 1,
+          "method": "韩信前期刷野转线速度比澜更快，控住双龙拉开经济压制。"
+        },
+        {
+          "id": "musashi",
+          "level": 1,
+          "method": "宫本武藏大招强锁澜并施加禁疗，限制澜利用野怪与兵线回血。"
+        },
+        {
+          "id": "kaizer_jg",
+          "level": 1,
+          "method": "铠开大高格挡直接让澜的强化普攻伤害大幅缩水，反打站撸完胜。"
+        }
+      ]
+    },
+    {
+      "id": "wukong",
+      "lane": "jungle",
+      "nameEn": "Wukong",
+      "nameCn": "孙悟空",
+      "tier": "A",
+      "winRate": 48.5,
+      "pickRate": 1.7,
+      "banRate": 0.5,
+      "color": "#ca8a04",
+      "weakness": "前期极其吃发育且怕野区被反，极度依赖暴击与1技能护盾，怕真伤/多段控制。",
+      "counters": [
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "method": "司马懿前期直接入侵猴子野区，2技能沉默让猴子按不出1技能无敌护盾。"
+        },
+        {
+          "id": "hanxin",
+          "level": 2,
+          "method": "韩信1级即可反蓝控野，全面压缩猴子发育空间使其后期无暴击装备支撑。"
+        },
+        {
+          "id": "kaizer_jg",
+          "level": 1,
+          "method": "铠开大格挡机制天克猴子三棒暴击，同经济下猴子完全敲不动开大铠。"
+        },
+        {
+          "id": "augran_jg",
+          "level": 1,
+          "method": "大司命前期野区战斗力碾压猴子，中期半肉出装吃满三棒不死反杀。"
+        },
+        {
+          "id": "musashi",
+          "level": 1,
+          "method": "宫本武藏1技能可挡技能、大招锁头先手，逼出猴子1技能后轻松收割。"
+        }
+      ]
+    },
+    {
+      "id": "kaizer_jg",
+      "lane": "jungle",
+      "nameEn": "Kaizer",
+      "nameCn": "铠",
+      "tier": "B",
+      "winRate": 47.3,
+      "pickRate": 1,
+      "banRate": 0.4,
+      "color": "#0ea5e9",
+      "weakness": "打野位节奏偏慢、腿短怕风筝，极易被高机动打野拉开经济差。",
+      "counters": [
+        {
+          "id": "hanxin",
+          "level": 2,
+          "method": "韩信利用极高机动性疯狂反野与跨线抓人，让铠全程疲于奔命无法滚雪球。"
+        },
+        {
+          "id": "sima_yi",
+          "level": 1,
+          "method": "司马懿法术爆发绕过铠物理护甲优势，刷野与支援速度明显更快。"
+        },
+        {
+          "id": "libai",
+          "level": 1,
+          "method": "李白多段位移风筝无位移的铠，等铠大招结束再打残局。"
+        },
+        {
+          "id": "arke",
+          "level": 1,
+          "method": "阿轲避开开大铠正面，专抓敌方后排与铠大招真空期。"
+        },
+        {
+          "id": "butterfly",
+          "level": 1,
+          "method": "刀锋宝贝当前版本清野与团战收割效率显著高于打野铠。"
+        }
+      ]
+    },
+    {
+      "id": "drbian",
+      "lane": "mid",
+      "nameEn": "Dr Bian",
+      "nameCn": "扁鹊",
+      "tier": "S",
+      "winRate": 51.5,
+      "pickRate": 1.9,
+      "banRate": 0.6,
+      "color": "#059669",
+      "weakness": "手短无位移，怕超远程炮台法师消耗，且治疗机制怕梦魇之牙重伤。",
+      "counters": [
+        {
+          "id": "nuwa",
+          "level": 2,
+          "method": "女娲超远手长+矩阵分割地形，全程在扁鹊毒圈射程外白嫖消耗，扁鹊根本摸不到。"
+        },
+        {
+          "id": "mozi_mid",
+          "level": 1,
+          "method": "墨子2技能远距离炮击消耗+大招控住断节奏，让手短扁鹊极难舒服叠毒。"
+        },
+        {
+          "id": "angela",
+          "level": 1,
+          "method": "安琪拉清线后草丛蹲伏，2技能眩晕接大招高爆发直接融化无位移扁鹊。"
+        },
+        {
+          "id": "ladyzhen",
+          "level": 1,
+          "method": "甄姬远距离弹射控制+大招封路，出梦魇之牙后团战全面压制扁鹊推进。"
+        },
+        {
+          "id": "milady",
+          "level": 1,
+          "method": "米莱狄机械仆从快速清线推塔，逼迫扁鹊疲于守塔无法参与抱团拉扯。"
+        }
+      ]
+    },
+    {
+      "id": "angela",
+      "lane": "mid",
+      "nameEn": "Angela",
+      "nameCn": "安琪拉",
+      "tier": "S",
+      "winRate": 51.4,
+      "pickRate": 2.8,
+      "banRate": 1.07,
+      "color": "#ea580c",
+      "weakness": "大招站桩释放、无位移，极怕强打断控制、超远距离消耗与高机动绕后。",
+      "counters": [
+        {
+          "id": "nuwa",
+          "level": 2,
+          "method": "女娲3技能超远支援+1/2技能远距离打断与推开，安琪拉大招站桩就是活靶子。"
+        },
+        {
+          "id": "liang_mid",
+          "level": 2,
+          "method": "张良大招压制直接打断安琪拉大招护盾，且清线后游走抓边效率更高。"
+        },
+        {
+          "id": "mozi_mid",
+          "level": 1,
+          "method": "墨子2技能远程炮击随时打断安琪拉开大站桩，护盾也能抗住部分消耗。"
+        },
+        {
+          "id": "diaochan",
+          "level": 1,
+          "method": "貂蝉2技能无敌帧轻松躲掉安琪拉2技能眩晕，近身拉扯轻松风筝站桩安琪拉。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊当前版本坦度半肉出装不易被安琪拉一套秒，反手叠毒持续耗血。"
+        }
+      ]
+    },
+    {
+      "id": "daji",
+      "lane": "mid",
+      "nameEn": "Daji",
+      "nameCn": "妲己",
+      "tier": "S",
+      "winRate": 50.4,
+      "pickRate": 2.5,
+      "banRate": 1.75,
+      "color": "#ec4899",
+      "weakness": "前期清线极慢、手偏短，大招伤害容易被小兵/召唤物/多名敌人分摊。",
+      "counters": [
+        {
+          "id": "milady",
+          "level": 2,
+          "method": "米莱狄小机器人直接完美分摊妲己大招弹道，且清线拆塔速度碾压妲己，公认天克。"
+        },
+        {
+          "id": "nuwa",
+          "level": 2,
+          "method": "女娲快速清线+矩阵隔绝视野，妲己根本无法安全走到脸前释放231连招。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊清线快且半肉出装根本不怕妲己一套，团战持续抬血让妲己毫无办法。"
+        },
+        {
+          "id": "angela",
+          "level": 1,
+          "method": "安琪拉4级前抢线速度完爆妲己，先手抢到河道与边路支援权。"
+        },
+        {
+          "id": "ladyzhen",
+          "level": 1,
+          "method": "甄姬远距离冰冻清线安全，1/2技能先手探草极克制喜欢蹲草的妲己。"
+        }
+      ]
+    },
+    {
+      "id": "nuwa",
+      "lane": "mid",
+      "nameEn": "Nuwa",
+      "nameCn": "女娲",
+      "tier": "S",
+      "winRate": 53.8,
+      "pickRate": 1.1,
+      "banRate": 1.4,
+      "color": "#eab308",
+      "weakness": "前期伤害偏低、发力周期靠后，极怕前期快节奏推塔或高机动强突进。",
+      "counters": [
+        {
+          "id": "diaochan",
+          "level": 1,
+          "method": "貂蝉2技能高频位移可穿出女娲矩阵方块，贴身粘住输出让女娲很难拉开身位。"
+        },
+        {
+          "id": "milady",
+          "level": 1,
+          "method": "米莱狄趁女娲前期伤害不足快速推掉中一塔，压缩女娲后期发育空间。"
+        },
+        {
+          "id": "angela",
+          "level": 1,
+          "method": "安琪拉前期抢线抓边节奏快，在女娲四件套成型前打崩三路。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊前期抱团推塔与野区小规模团战极强，滚起雪球不给女娲拖大后期。"
+        },
+        {
+          "id": "heino_mid",
+          "level": 1,
+          "method": "海诺远距离清线与转线能力不弱，4级后也不易被女娲消耗致死。"
+        }
+      ]
+    },
+    {
+      "id": "liang_mid",
+      "lane": "mid",
+      "nameEn": "Liang",
+      "nameCn": "张良",
+      "tier": "A",
+      "winRate": 49.8,
+      "pickRate": 1.2,
+      "banRate": 3.9,
+      "color": "#6366f1",
+      "weakness": "大招按住敌方时自身无法移动，极怕超远程炮台打断施法与多段AOE压血。",
+      "counters": [
+        {
+          "id": "nuwa",
+          "level": 2,
+          "method": "女娲在超远安全距离用1技能击退/矩阵直接打断张良大招读条。"
+        },
+        {
+          "id": "mozi_mid",
+          "level": 2,
+          "method": "墨子2技能远距离晕眩随时打断张良大招，中路对线消耗完全压制张良。"
+        },
+        {
+          "id": "ladyzhen",
+          "level": 1,
+          "method": "甄姬远距离2技能弹射与1技能击飞能有效打断张良大招并反手冻住。"
+        },
+        {
+          "id": "wangzhaojun",
+          "level": 1,
+          "method": "王昭君1技能探草+2技能预判张良大招站桩位置直接冰冻打断。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊半肉出装被张良大招按住也不易阵亡，队友集火时扁鹊反手大招还能抬满血。"
+        }
+      ]
+    },
+    {
+      "id": "milady",
+      "lane": "mid",
+      "nameEn": "Milady",
+      "nameCn": "米莱狄",
+      "tier": "A",
+      "winRate": 50.2,
+      "pickRate": 1.4,
+      "banRate": 0.9,
+      "color": "#0284c7",
+      "weakness": "无位移、小机器人送金币且怕超强AOE清线法师瞬间清光召唤物。",
+      "counters": [
+        {
+          "id": "angela",
+          "level": 2,
+          "method": "安琪拉1/2技能瞬间清光机器人且顺带消耗米莱狄，4级后蹲草直接一套带走。"
+        },
+        {
+          "id": "ladyzhen",
+          "level": 2,
+          "method": "甄姬2技能在机器人与米莱狄之间疯狂弹射，清线极快且极易连环冰冻。"
+        },
+        {
+          "id": "nuwa",
+          "level": 1,
+          "method": "女娲AOE技能轻松清理机器人并远程守塔，完全限制米莱狄的推进计划。"
+        },
+        {
+          "id": "wangzhaojun",
+          "level": 1,
+          "method": "王昭君大招超广范围直接覆盖清光所有机器人并守住中塔。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊1技能毒瓶+2技能瞬间清掉机器人，米莱狄毫无推进机会。"
+        }
+      ]
+    },
+    {
+      "id": "ladyzhen",
+      "lane": "mid",
+      "nameEn": "Lady Zhen",
+      "nameCn": "甄姬",
+      "tier": "A",
+      "winRate": 48.5,
+      "pickRate": 1.6,
+      "banRate": 0.4,
+      "color": "#06b6d4",
+      "weakness": "无位移脆皮法师，怕霸体/不可选中强贴脸以及超远程消耗。",
+      "counters": [
+        {
+          "id": "nuwa",
+          "level": 2,
+          "method": "女娲手长远超甄姬技能范围，安全距离持续白嫖消耗并支援边路。"
+        },
+        {
+          "id": "diaochan",
+          "level": 1,
+          "method": "貂蝉2技能无敌帧躲掉甄姬1技能击飞与冰冻，开启大招贴脸轻松拉扯。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊半肉出装能抗住甄姬控制链后的爆发，团战持续回复能力极强。"
+        },
+        {
+          "id": "mozi_mid",
+          "level": 1,
+          "method": "墨子2技能远程消耗频繁打断甄姬走位，护盾抗伤容错高。"
+        },
+        {
+          "id": "angela",
+          "level": 1,
+          "method": "安琪拉草丛先手2技能晕住无位移的甄姬直接秒杀。"
+        }
+      ]
+    },
+    {
+      "id": "diaochan",
+      "lane": "mid",
+      "nameEn": "Diaochan",
+      "nameCn": "貂蝉",
+      "tier": "B",
+      "winRate": 49.1,
+      "pickRate": 1.3,
+      "banRate": 0.8,
+      "color": "#d946ef",
+      "weakness": "前期清线极慢且极度依赖蓝量与大招法阵，怕强压制硬控与手长爆发。",
+      "counters": [
+        {
+          "id": "liang_mid",
+          "level": 2,
+          "method": "张良大招不可解控的硬压制天克貂蝉，2技能无敌帧完全无法躲避，团战按住直接集火。"
+        },
+        {
+          "id": "angela",
+          "level": 1,
+          "method": "安琪拉前期抢线速度碾压貂蝉，且在貂蝉刚交完2技能瞬间直接接2+大招秒杀。"
+        },
+        {
+          "id": "nuwa",
+          "level": 1,
+          "method": "女娲手长清线快，中后期超远距离消耗让貂蝉难以安全进场开大。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊出梦魇之牙+半肉装备，前期直接线权压制貂蝉进野区抢蓝。"
+        },
+        {
+          "id": "mozi_mid",
+          "level": 1,
+          "method": "墨子大招强控配合2技能远程消耗，限制貂蝉在大招法阵内自由起舞。"
+        }
+      ]
+    },
+    {
+      "id": "wangzhaojun",
+      "lane": "mid",
+      "nameEn": "Wang Zhaojun",
+      "nameCn": "王昭君",
+      "tier": "A",
+      "winRate": 47.6,
+      "pickRate": 1.2,
+      "banRate": 0.3,
+      "color": "#38bdf8",
+      "weakness": "技能前摇明显且无位移，怕高机动灵活英雄或超远距离消耗。",
+      "counters": [
+        {
+          "id": "nuwa",
+          "level": 2,
+          "method": "女娲在王昭君视野外远程消耗，矩阵也能阻碍王昭君走到合适位置放2/3技能。"
+        },
+        {
+          "id": "diaochan",
+          "level": 1,
+          "method": "貂蝉2技能可轻松躲避王昭君2技能冰冻，贴身滑步输出。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊半肉坦度不怕王昭君常规消耗，团战能帮队友抵消大招AOE伤害。"
+        },
+        {
+          "id": "angela",
+          "level": 1,
+          "method": "安琪拉爆发高，抓住王昭君放完护盾或2技能空档瞬间一套融化。"
+        },
+        {
+          "id": "milady",
+          "level": 1,
+          "method": "米莱狄转线偷塔，逼迫腿短的王昭君来回奔波。"
+        }
+      ]
+    },
+    {
+      "id": "heino_mid",
+      "lane": "mid",
+      "nameEn": "Heino",
+      "nameCn": "海诺",
+      "tier": "B",
+      "winRate": 47,
+      "pickRate": 1,
+      "banRate": 0.4,
+      "color": "#14b8a6",
+      "weakness": "前期爆发偏低、清线依赖技能命中，怕压制强控与抢线节奏更快的法师。",
+      "counters": [
+        {
+          "id": "liang_mid",
+          "level": 2,
+          "method": "张良大招压制直接让海诺按不出大招回溯保命，配合队友原地击杀。"
+        },
+        {
+          "id": "nuwa",
+          "level": 1,
+          "method": "女娲手更长且后期团战AOE与分割战场能力强于海诺。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊对线持续回复能力让海诺远程标枪难以压低血线，团战贡献更稳。"
+        },
+        {
+          "id": "angela",
+          "level": 1,
+          "method": "安琪拉草丛先手控制接爆发，在海诺来得及开大前瞬间秒杀。"
+        },
+        {
+          "id": "milady",
+          "level": 1,
+          "method": "米莱狄快速推塔抢节奏，不给海诺拉长战线打消耗的机会。"
+        }
+      ]
+    },
+    {
+      "id": "mozi_mid",
+      "lane": "mid",
+      "nameEn": "Mozi",
+      "nameCn": "墨子",
+      "tier": "A",
+      "winRate": 49.5,
+      "pickRate": 1.1,
+      "banRate": 0.6,
+      "color": "#64748b",
+      "weakness": "前期清线略慢且极依赖2技能命中，怕召唤物挡炮与大后期手长法核。",
+      "counters": [
+        {
+          "id": "milady",
+          "level": 2,
+          "method": "米莱狄机械仆从完美挡掉墨子所有2技能炮击，墨子清线极度痛苦且塔守不住。"
+        },
+        {
+          "id": "nuwa",
+          "level": 1,
+          "method": "女娲清线与后期射程、伤害上限全面超越墨子。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊半肉出装根本不怕墨子单炮消耗，随时抬血反打。"
+        },
+        {
+          "id": "angela",
+          "level": 1,
+          "method": "安琪拉清线更快，抢先支援边路打出经济差。"
+        },
+        {
+          "id": "ladyzhen",
+          "level": 1,
+          "method": "甄姬团战控制范围更大，利用兵线弹射消耗躲在后面的墨子。"
+        }
+      ]
+    },
+    {
+      "id": "houyi",
+      "lane": "farm",
+      "nameEn": "Hou Yi",
+      "nameCn": "后羿",
+      "tier": "S",
+      "winRate": 51.4,
+      "pickRate": 2.9,
+      "banRate": 0.19,
+      "color": "#f59e0b",
+      "weakness": "无位移站桩射手，极怕超远射程白嫖、高爆发贴脸或免疫物理普攻的射手。",
+      "counters": [
+        {
+          "id": "garo",
+          "level": 2,
+          "method": "伽罗开启1技能超远射程，后羿在摸不到伽罗的距离就会被暴击减速点残。"
+        },
+        {
+          "id": "consort_yu",
+          "level": 2,
+          "method": "虞姬2技能物理免疫直接废掉后羿全部普攻输出，大招+1技能反打秒杀后羿。"
+        },
+        {
+          "id": "aoyin",
+          "level": 1,
+          "method": "敖隐手长爆发高且大招无法选中，能躲掉后羿大鸟控制并反手瞬秒。"
+        },
+        {
+          "id": "ladysun",
+          "level": 1,
+          "method": "孙尚香1技能翻滚超远一炮+大招的高爆发，中后期两枪即可带走无位移后羿。"
+        },
+        {
+          "id": "arli",
+          "level": 1,
+          "method": "公孙离2技能直接击落后羿大鸟与1技能强化箭矢，高机动压制力极强。"
+        }
+      ]
+    },
+    {
+      "id": "aoyin",
+      "lane": "farm",
+      "nameEn": "Ao'yin / Loong",
+      "nameCn": "敖隐",
+      "tier": "S",
+      "winRate": 49.4,
+      "pickRate": 1.6,
+      "banRate": 1.2,
+      "color": "#0284c7",
+      "weakness": "大招CD期间保命能力下降，怕对线期高频压制或手长持续输出射手。",
+      "counters": [
+        {
+          "id": "arli",
+          "level": 2,
+          "method": "公孙离前期对线压制力极强，2技能可挡敖隐核心弹道，持续追击逼出大招后击杀。"
+        },
+        {
+          "id": "garo",
+          "level": 1,
+          "method": "伽罗中后期手更长且带破盾机制，敖隐落地后极难靠近输出。"
+        },
+        {
+          "id": "consort_yu",
+          "level": 1,
+          "method": "虞姬2技能规避敖隐物理爆发并反手打状态，对线换血不吃亏。"
+        },
+        {
+          "id": "direnjie",
+          "level": 1,
+          "method": "狄仁杰2技能解控且对线抢线快，半肉出装不易被敖隐一套秒杀。"
+        },
+        {
+          "id": "houyi",
+          "level": 1,
+          "method": "后羿大招先手开团与高攻速持续输出在阵地战中具备极高上限。"
+        }
+      ]
+    },
+    {
+      "id": "garo",
+      "lane": "farm",
+      "nameEn": "Garo",
+      "nameCn": "伽罗",
+      "tier": "A",
+      "winRate": 53,
+      "pickRate": 1.3,
+      "banRate": 0.7,
+      "color": "#8b5cf6",
+      "weakness": "无位移且前期清线慢、耗蓝高，极怕高机动贴脸突进与高爆发射手。",
+      "counters": [
+        {
+          "id": "arli",
+          "level": 2,
+          "method": "公孙离多段位移直接拉近身位，2技能挡伽罗普攻并打满印记，对线期即可压爆。"
+        },
+        {
+          "id": "ladysun",
+          "level": 2,
+          "method": "孙尚香1技能翻滚贴脸爆发极高，后期一炮接大招瞬间秒杀脆皮伽罗。"
+        },
+        {
+          "id": "aoyin",
+          "level": 1,
+          "method": "敖隐大招高空强行飞越前排直切伽罗后排输出位。"
+        },
+        {
+          "id": "marcopolo",
+          "level": 1,
+          "method": "马可波罗1技能远程消耗+大招突进转大，伽罗无位移极难躲开。"
+        },
+        {
+          "id": "houyi",
+          "level": 1,
+          "method": "后羿前期抢线速度更快，且大招远程先手开团能直接定住无位移的伽罗。"
+        }
+      ]
+    },
+    {
+      "id": "luban",
+      "lane": "farm",
+      "nameEn": "Luban No.7",
+      "nameCn": "鲁班七号",
+      "tier": "A",
+      "winRate": 48.6,
+      "pickRate": 2.1,
+      "banRate": 0.3,
+      "color": "#ef4444",
+      "weakness": "无位移小短腿，怕超远手长消耗、格挡飞行物或物理免疫。",
+      "counters": [
+        {
+          "id": "garo",
+          "level": 2,
+          "method": "伽罗超远射程让鲁班扫射前就被点残，完全限制鲁班站桩输出空间。"
+        },
+        {
+          "id": "consort_yu",
+          "level": 2,
+          "method": "虞姬2技能免疫物理扫射伤害，1技能远程消耗让鲁班极难受。"
+        },
+        {
+          "id": "arli",
+          "level": 1,
+          "method": "公孙离2技能可挡鲁班2技能炮弹与扫射，高机动反复拉扯压制。"
+        },
+        {
+          "id": "houyi",
+          "level": 1,
+          "method": "后羿同为站桩射手但大招先手能力更强，目前版本整体胜率领先。"
+        },
+        {
+          "id": "erin",
+          "level": 1,
+          "method": "艾琳法术伤害与高机动拉扯，配合1/2技能持续风筝短腿鲁班。"
+        }
+      ]
+    },
+    {
+      "id": "marcopolo",
+      "lane": "farm",
+      "nameEn": "Marco Polo",
+      "nameCn": "马可波罗",
+      "tier": "A",
+      "winRate": 46.6,
+      "pickRate": 2,
+      "banRate": 0.6,
+      "color": "#0ea5e9",
+      "weakness": "前期对线偏弱、清线慢且无控制，大招极其怕硬控打断与手长平A射手压制。",
+      "counters": [
+        {
+          "id": "arli",
+          "level": 2,
+          "method": "公孙离2技能完美挡掉马可1技能子弹，对线期直接压出经验区。"
+        },
+        {
+          "id": "direnjie",
+          "level": 2,
+          "method": "狄仁杰2技能可解掉马可真伤印记/减速，大招黄牌直接打断马可转大。"
+        },
+        {
+          "id": "houyi",
+          "level": 1,
+          "method": "后羿前期站撸与大招定身极其克制马可转大，且当前版本胜率优势明显。"
+        },
+        {
+          "id": "garo",
+          "level": 1,
+          "method": "伽罗手长暴击减速让马可难以靠近用1技能扫射叠被动。"
+        },
+        {
+          "id": "erin",
+          "level": 1,
+          "method": "艾琳法术输出不受马可出肉/护甲影响，对线消耗更稳。"
+        }
+      ]
+    },
+    {
+      "id": "ladysun",
+      "lane": "farm",
+      "nameEn": "Lady Sun",
+      "nameCn": "孙尚香",
+      "tier": "A",
+      "winRate": 47.7,
+      "pickRate": 1.8,
+      "banRate": 0.4,
+      "color": "#10b981",
+      "weakness": "依赖1技能翻滚后的强化一炮输出，怕2技能格挡与物理免疫。",
+      "counters": [
+        {
+          "id": "consort_yu",
+          "level": 2,
+          "method": "虞姬2技能物理免疫精准规避孙尚香翻滚强化炮，反手爆发直接压低其血量。"
+        },
+        {
+          "id": "arli",
+          "level": 2,
+          "method": "公孙离2技能击落孙尚香强化普攻与大招，前期对线换血完胜。"
+        },
+        {
+          "id": "garo",
+          "level": 1,
+          "method": "伽罗中后期手长优势，孙尚香翻滚前就已吃满伤害。"
+        },
+        {
+          "id": "houyi",
+          "level": 1,
+          "method": "后羿前期清线更稳、大招强开先手，同水平阵地战输出极高。"
+        },
+        {
+          "id": "aoyin",
+          "level": 1,
+          "method": "敖隐大招规避孙尚香一套爆发并反手压制。"
+        }
+      ]
+    },
+    {
+      "id": "consort_yu",
+      "lane": "farm",
+      "nameEn": "Consort Yu",
+      "nameCn": "虞姬",
+      "tier": "B",
+      "winRate": 47.3,
+      "pickRate": 1.4,
+      "banRate": 0.2,
+      "color": "#16a34a",
+      "weakness": "2技能仅免疫物理伤害，极怕法术伤害射手与多段魔法混合输出。",
+      "counters": [
+        {
+          "id": "erin",
+          "level": 2,
+          "method": "艾琳全法术伤害输出，完全无视虞姬2技能物理免疫，发育路公认绝对硬克制。"
+        },
+        {
+          "id": "aoyin",
+          "level": 1,
+          "method": "敖隐具备法术与真伤混合伤害，不吃虞姬2技能纯物理免疫限制。"
+        },
+        {
+          "id": "garo",
+          "level": 1,
+          "method": "伽罗超远射程附带法术伤害破盾，站位安全持续点杀虞姬。"
+        },
+        {
+          "id": "houyi",
+          "level": 1,
+          "method": "后羿带法球流或持续高频输出拖过虞姬2技能2秒窗口即可反杀。"
+        },
+        {
+          "id": "direnjie",
+          "level": 1,
+          "method": "狄仁杰令牌含法术伤害且2技能可解虞姬大招减速眩晕。"
+        }
+      ]
+    },
+    {
+      "id": "erin",
+      "lane": "farm",
+      "nameEn": "Erin",
+      "nameCn": "艾琳",
+      "tier": "A",
+      "winRate": 50.2,
+      "pickRate": 1,
+      "banRate": 0.2,
+      "color": "#c084fc",
+      "weakness": "身板较脆且大招输出期需要近身，怕超远距离硬点杀或高爆发瞬间秒杀。",
+      "counters": [
+        {
+          "id": "garo",
+          "level": 2,
+          "method": "伽罗手长大幅领先艾琳，艾琳开大靠近前就会被点残。"
+        },
+        {
+          "id": "houyi",
+          "level": 1,
+          "method": "后羿大招定住进场开大的艾琳并站撸输出，出魔女斗篷后更占优。"
+        },
+        {
+          "id": "arli",
+          "level": 1,
+          "method": "公孙离2技能可挡掉艾琳大招大量飞箭并反手击杀。"
+        },
+        {
+          "id": "aoyin",
+          "level": 1,
+          "method": "敖隐爆发高于艾琳，大招能躲掉艾琳爆发期并反打。"
+        },
+        {
+          "id": "ladysun",
+          "level": 1,
+          "method": "孙尚香后期爆发高，21A大招直接秒杀脆皮艾琳。"
+        }
+      ]
+    },
+    {
+      "id": "direnjie",
+      "lane": "farm",
+      "nameEn": "Di Renjie",
+      "nameCn": "狄仁杰",
+      "tier": "A",
+      "winRate": 47.8,
+      "pickRate": 1.5,
+      "banRate": 0.1,
+      "color": "#dc2626",
+      "weakness": "无位移且射程中等，怕超远距离射手风筝或高机动贴脸。",
+      "counters": [
+        {
+          "id": "garo",
+          "level": 2,
+          "method": "伽罗手长优势让狄仁杰只能用1技能摸奖，无法有效普攻对点。"
+        },
+        {
+          "id": "arli",
+          "level": 1,
+          "method": "公孙离2技能能挡狄仁杰大招黄牌，对线期机动性压制力强。"
+        },
+        {
+          "id": "houyi",
+          "level": 1,
+          "method": "后羿后期阵地战与大招开团价值更高，整体胜率优势显著。"
+        },
+        {
+          "id": "erin",
+          "level": 1,
+          "method": "艾琳法术风筝让半肉狄仁杰护甲收益下降，拉扯输出更舒服。"
+        },
+        {
+          "id": "aoyin",
+          "level": 1,
+          "method": "敖隐手长爆发与大招规避黄牌能力使其在中后期更占上风。"
+        }
+      ]
+    },
+    {
+      "id": "arli",
+      "lane": "farm",
+      "nameEn": "Arli",
+      "nameCn": "公孙离",
+      "tier": "S",
+      "winRate": 47.5,
+      "pickRate": 1.2,
+      "banRate": 1.1,
+      "color": "#f97316",
+      "weakness": "身板极脆、极度依赖伞位与操作，怕锁定型爆发/高法伤或强容错后期大核。",
+      "counters": [
+        {
+          "id": "erin",
+          "level": 2,
+          "method": "艾琳高频法术消耗+大招自动追踪索敌，不怕公孙离花式位移拉扯。"
+        },
+        {
+          "id": "aoyin",
+          "level": 1,
+          "method": "敖隐大招保命+高爆发追击，公孙离交完2技能后极易被秒。"
+        },
+        {
+          "id": "garo",
+          "level": 1,
+          "method": "伽罗中后期一旦站稳阵型，超远射程两箭即可逼退残血公孙离。"
+        },
+        {
+          "id": "houyi",
+          "level": 1,
+          "method": "后羿远程大招先手定身，配合队友在公孙离秀起来前直接集火秒杀。"
+        },
+        {
+          "id": "consort_yu",
+          "level": 1,
+          "method": "虞姬2技能免疫公孙离前期爆发，大招必中减速反打。"
+        }
+      ]
+    },
+    {
+      "id": "caiyan",
+      "lane": "roam",
+      "nameEn": "Cai Yan",
+      "nameCn": "蔡文姬",
+      "tier": "S",
+      "winRate": 51.7,
+      "pickRate": 1.4,
+      "banRate": 0.9,
+      "color": "#10b981",
+      "weakness": "极怕重伤装备与高爆发强开/先手强抓，大招奶量在集火与分割面前失效。",
+      "counters": [
+        {
+          "id": "donghuang",
+          "level": 2,
+          "method": "东皇太一大招强行按住敌方核心或蔡文姬直接秒杀，完全无视蔡文姬持续回血。"
+        },
+        {
+          "id": "guiguzi",
+          "level": 2,
+          "method": "鬼谷子隐身强开瞬间拉回多人配合队友AOE爆发秒杀，不给蔡文姬慢节奏抬血机会。"
+        },
+        {
+          "id": "zhangfei",
+          "level": 1,
+          "method": "张飞大招吼散阵型，直接把蔡文姬与她要保护的射手分割开来。"
+        },
+        {
+          "id": "daqiao",
+          "level": 1,
+          "method": "大乔利用电梯与传人机制打多打少与快速转线推塔，避开蔡文姬抱团阵地战。"
+        },
+        {
+          "id": "dun_roam",
+          "level": 1,
+          "method": "游走夏侯惇身板硬、控制链足，可直接大招突脸逼出蔡文姬大招并承伤。"
+        }
+      ]
+    },
+    {
+      "id": "donghuang",
+      "lane": "roam",
+      "nameEn": "Donghuang",
+      "nameCn": "东皇太一",
+      "tier": "S",
+      "winRate": 47.8,
+      "pickRate": 0.8,
+      "banRate": 3.1,
+      "color": "#7c3aed",
+      "weakness": "怕超强打断压制、风筝拉扯与高回复拖住大招1换1。",
+      "counters": [
+        {
+          "id": "liang_roam",
+          "level": 2,
+          "method": "张良大招压制可直接打断东皇太一大招的施法/持续连接，并反手控制东皇，公认克星。"
+        },
+        {
+          "id": "daqiao",
+          "level": 2,
+          "method": "大乔2技能回城电梯能直接救回被东皇咬住的队友，且转线拉扯让短腿东皇非常难受。"
+        },
+        {
+          "id": "caiyan",
+          "level": 1,
+          "method": "蔡文姬大招+1技能能极大幅度保住被东皇咬住的队友血线，让东皇1换1失败。"
+        },
+        {
+          "id": "zhangfei",
+          "level": 1,
+          "method": "张飞2技能护盾+大招霸体吼开敌方后续输出，使东皇咬人后队友跟不上伤害。"
+        },
+        {
+          "id": "mozi_roam",
+          "level": 1,
+          "method": "墨子2技能远距离消耗并限制东皇近身走位，大招也能阻止敌方集火被咬队友。"
+        }
+      ]
+    },
+    {
+      "id": "dyadia",
+      "lane": "roam",
+      "nameEn": "Dyadia",
+      "nameCn": "少司缘",
+      "tier": "A",
+      "winRate": 49.4,
+      "pickRate": 1.1,
+      "banRate": 0.8,
+      "color": "#ec4899",
+      "weakness": "身板偏脆，进场留人/偷钱时极怕瞬间锁定硬控与高坦度反手开团。",
+      "counters": [
+        {
+          "id": "donghuang",
+          "level": 2,
+          "method": "东皇太一专治一切多位移进场型软辅，少司缘敢2技能贴脸直接大招按死。"
+        },
+        {
+          "id": "zhangfei",
+          "level": 1,
+          "method": "张飞护盾保护+大招反手吼散敌方跟进阵型，大幅压缩少司缘拉人收益。"
+        },
+        {
+          "id": "guiguzi",
+          "level": 1,
+          "method": "鬼谷子先手隐身开团直接秒杀脆皮少司缘，不给她拉扯回复的机会。"
+        },
+        {
+          "id": "dun_roam",
+          "level": 1,
+          "method": "夏侯惇高坦度+击飞留人，对拼与正面开团承伤能力完胜少司缘。"
+        },
+        {
+          "id": "caiyan",
+          "level": 1,
+          "method": "蔡文姬阵地战持续抬血稳住队伍状态，抵消少司缘的消耗与留人。"
+        }
+      ]
+    },
+    {
+      "id": "zhangfei",
+      "lane": "roam",
+      "nameEn": "Zhang Fei",
+      "nameCn": "张飞",
+      "tier": "A",
+      "winRate": 51.8,
+      "pickRate": 1.5,
+      "banRate": 0.6,
+      "color": "#b45309",
+      "weakness": "大招依赖怒气积攒、无大时偏保排工具人，怕真伤/拆盾与强压制打断。",
+      "counters": [
+        {
+          "id": "dun_roam",
+          "level": 1,
+          "method": "夏侯惇自带真伤无视张飞部分护盾，前期野区对拼与小规模控制不虚张飞。"
+        },
+        {
+          "id": "guiguzi",
+          "level": 1,
+          "method": "鬼谷子趁张飞没满怒或大招CD期疯狂抓节奏打先手。"
+        },
+        {
+          "id": "daqiao",
+          "level": 1,
+          "method": "大乔避开张飞开大的正面团战，利用传送机制快速换塔偷资源。"
+        },
+        {
+          "id": "caiyan",
+          "level": 1,
+          "method": "蔡文姬高续航让张飞开大后的一波流打不死人，拖入持久战蔡文姬占优。"
+        },
+        {
+          "id": "mozi_roam",
+          "level": 1,
+          "method": "墨子2技能远距离消耗压低张飞及其后排血线，大招可限制开大张飞贴脸。"
+        }
+      ]
+    },
+    {
+      "id": "daqiao",
+      "lane": "roam",
+      "nameEn": "Da Qiao",
+      "nameCn": "大乔",
+      "tier": "A",
+      "winRate": 51.2,
+      "pickRate": 1.2,
+      "banRate": 1.5,
+      "color": "#0284c7",
+      "weakness": "极度怕强制位移把人打出回城圈、以及大招反手拆散大乔摇人阵型。",
+      "counters": [
+        {
+          "id": "zhangfei",
+          "level": 2,
+          "method": "张飞大招超远距离怒吼击退，直接将敌方推离大乔2技能回城圈，并拆散大乔大招落点阵型，公认头号克星。"
+        },
+        {
+          "id": "guiguzi",
+          "level": 2,
+          "method": "鬼谷子隐身强开直接把大乔圈里残血人拉出来秒杀，根本不给传回家机会。"
+        },
+        {
+          "id": "dun_roam",
+          "level": 1,
+          "method": "夏侯惇1技能二段击飞+大招突进打断大乔节奏，正面强开逼出大乔技能。"
+        },
+        {
+          "id": "donghuang",
+          "level": 1,
+          "method": "东皇太一直接大招按住踩在2技能回城圈里的核心，强行留下击杀。"
+        },
+        {
+          "id": "liang_roam",
+          "level": 1,
+          "method": "张良大招压制防止关键目标进圈回城或趁大乔摇人落地瞬间抓单。"
+        }
+      ]
+    },
+    {
+      "id": "guiguzi",
+      "lane": "roam",
+      "nameEn": "Guiguzi",
+      "nameCn": "鬼谷子",
+      "tier": "A",
+      "winRate": 53.9,
+      "pickRate": 0.7,
+      "banRate": 0.9,
+      "color": "#6366f1",
+      "weakness": "极怕霸体/反手拆火/解控或硬坦顶在前面吃第一波拉人。",
+      "counters": [
+        {
+          "id": "zhangfei",
+          "level": 2,
+          "method": "张飞反手大招直接把鬼谷子拉进场后的后续敌方全员吼飞，完美化解鬼谷子开团。"
+        },
+        {
+          "id": "donghuang",
+          "level": 1,
+          "method": "东皇太一在鬼谷子隐身加速冲脸瞬间直接大招反咬，让鬼谷子有去无回。"
+        },
+        {
+          "id": "dun_roam",
+          "level": 1,
+          "method": "夏侯惇身板硬、1技能有击飞控制，站前排顶视野让鬼谷子拉人收益极低。"
+        },
+        {
+          "id": "zhuangzi",
+          "level": 2,
+          "method": "庄周大招群体解控+免控直接废掉鬼谷子2技能拉人眩晕核心机制。"
+        },
+        {
+          "id": "caiyan",
+          "level": 1,
+          "method": "蔡文姬2技能弹射打断鬼谷子走位，大招加双抗抗住鬼谷子开团第一波爆发。"
+        }
+      ]
+    },
+    {
+      "id": "dun_roam",
+      "lane": "roam",
+      "nameEn": "Dun",
+      "nameCn": "夏侯惇",
+      "tier": "A",
+      "winRate": 51.7,
+      "pickRate": 0.9,
+      "banRate": 0.4,
+      "color": "#0284c7",
+      "weakness": "游走位缺乏群体保排能力，怕群体强开与持续拉扯消耗。",
+      "counters": [
+        {
+          "id": "guiguzi",
+          "level": 1,
+          "method": "鬼谷子带队隐身抓边与拉扯节奏远快于夏侯惇，容易在前期打出人数差。"
+        },
+        {
+          "id": "caiyan",
+          "level": 1,
+          "method": "蔡文姬群体抬血能稳稳抵消夏侯惇前中期小规模团战的输出。"
+        },
+        {
+          "id": "zhangfei",
+          "level": 1,
+          "method": "张飞大招群体护盾与反手拆火能力在后期5v5团战中比游走夏侯惇更稳。"
+        },
+        {
+          "id": "daqiao",
+          "level": 1,
+          "method": "大乔转线运营能力让腿偏短的夏侯惇疲于奔命。"
+        },
+        {
+          "id": "mozi_roam",
+          "level": 1,
+          "method": "墨子远程Poke配合大招控制，能有效限制夏侯惇在阵地战中的进场。"
+        }
+      ]
+    },
+    {
+      "id": "mozi_roam",
+      "lane": "roam",
+      "nameEn": "Mozi",
+      "nameCn": "墨子",
+      "tier": "A",
+      "winRate": 48.9,
+      "pickRate": 1.3,
+      "banRate": 0.6,
+      "color": "#64748b",
+      "weakness": "游走位坦度不足，怕强回复软辅抵消消耗与硬开突进。",
+      "counters": [
+        {
+          "id": "caiyan",
+          "level": 2,
+          "method": "蔡文姬1/3技能持续回血直接让墨子2技能Poke消耗变成无效输出。"
+        },
+        {
+          "id": "zhangfei",
+          "level": 1,
+          "method": "张飞2技能护盾吸收墨子远程炮击，后期开大正面强冲墨子脆皮身板。"
+        },
+        {
+          "id": "guiguzi",
+          "level": 1,
+          "method": "鬼谷子隐身高速绕开墨子正面视野，直接强开墨子保不住的后排。"
+        },
+        {
+          "id": "dun_roam",
+          "level": 1,
+          "method": "夏侯惇前排抗炮能力极强，大招突进直接打断墨子大招。"
+        },
+        {
+          "id": "daqiao",
+          "level": 1,
+          "method": "大乔2技能直接将墨子打残的队友送回泉水满血归来。"
+        }
+      ]
+    },
+    {
+      "id": "yaria",
+      "lane": "roam",
+      "nameEn": "Yaria",
+      "nameCn": "瑶",
+      "tier": "A",
+      "winRate": 48.2,
+      "pickRate": 2.1,
+      "banRate": 0.5,
+      "color": "#14b8a6",
+      "weakness": "附身单核体系，怕真实伤害破盾、强压制直接打死宿主或前排强开。",
+      "counters": [
+        {
+          "id": "donghuang",
+          "level": 2,
+          "method": "东皇太一大招直接无视瑶的真实护盾按死被附身的敌方核心，专克连体婴。"
+        },
+        {
+          "id": "guiguzi",
+          "level": 1,
+          "method": "鬼谷子强开瞬间将瑶与宿主一同拉回集火，双双暴毙。"
+        },
+        {
+          "id": "zhangfei",
+          "level": 1,
+          "method": "张飞大招吼散连体阵型并能提供全队护盾，正面团战保护面更广。"
+        },
+        {
+          "id": "caiyan",
+          "level": 1,
+          "method": "蔡文姬高额群体续航在5v5正面拉扯中比单体附身瑶的团队收益更高。"
+        },
+        {
+          "id": "daqiao",
+          "level": 1,
+          "method": "大乔多线运营与强行4抓1，让瑶附身单核体系顾此失彼。"
+        }
+      ]
+    },
+    {
+      "id": "dolia",
+      "lane": "roam",
+      "nameEn": "Dolia",
+      "nameCn": "朵莉亚",
+      "tier": "B",
+      "winRate": 48.5,
+      "pickRate": 1.6,
+      "banRate": 0.7,
+      "color": "#38bdf8",
+      "weakness": "极度依赖队友大招质量，怕强开快节奏与重伤限制2技能回血。",
+      "counters": [
+        {
+          "id": "guiguzi",
+          "level": 2,
+          "method": "鬼谷子快节奏强开在朵莉亚刷新队友大招前就打完团战，直接撕开阵型。"
+        },
+        {
+          "id": "zhangfei",
+          "level": 1,
+          "method": "张飞大招反手拆火能顶掉朵莉亚给队友刷新的连续两波大招冲击。"
+        },
+        {
+          "id": "caiyan",
+          "level": 1,
+          "method": "蔡文姬整体胜率与团战容错稳定，不怕没有强力大招队友的阵容限制。"
+        },
+        {
+          "id": "donghuang",
+          "level": 1,
+          "method": "东皇太一大招直接按死朵莉亚要刷新的核心大C，让刷新机制无用武之地。"
+        },
+        {
+          "id": "daqiao",
+          "level": 1,
+          "method": "大乔运营节奏更快，不与朵莉亚阵容打正面双大招阵地战。"
+        }
+      ]
+    },
+    {
+      "id": "liang_roam",
+      "lane": "roam",
+      "nameEn": "Liang",
+      "nameCn": "张良",
+      "tier": "B",
+      "winRate": 49,
+      "pickRate": 0.8,
+      "banRate": 3.9,
+      "color": "#6366f1",
+      "weakness": "游走位身板极脆且大招站桩罚站，怕远距离打断与硬开强秒。",
+      "counters": [
+        {
+          "id": "mozi_roam",
+          "level": 2,
+          "method": "墨子2技能远距离炮击随时打断游走张良大招，保护队友并反手消耗。"
+        },
+        {
+          "id": "zhangfei",
+          "level": 1,
+          "method": "张飞大招吼断张良施法并给队友套盾，脆皮游走张良开团即蒸发。"
+        },
+        {
+          "id": "guiguzi",
+          "level": 1,
+          "method": "鬼谷子隐身先手直接秒杀无位移脆皮张良。"
+        },
+        {
+          "id": "dun_roam",
+          "level": 1,
+          "method": "夏侯惇大招远距离飞扑+1技能击飞打断张良大招，身板完胜。"
+        },
+        {
+          "id": "caiyan",
+          "level": 1,
+          "method": "蔡文姬2技能弹射也能在团战中意外打断张良大招，且团队续航更稳。"
+        }
+      ]
+    },
+    {
+      "id": "zhuangzi",
+      "lane": "roam",
+      "nameEn": "Zhuangzi",
+      "nameCn": "庄周",
+      "tier": "B",
+      "winRate": 47.2,
+      "pickRate": 0.7,
+      "banRate": 0.1,
+      "color": "#0ea5e9",
+      "weakness": "缺乏硬控与先手开团能力，对线保护纯靠免控，怕压制或强回复阵地战。",
+      "counters": [
+        {
+          "id": "donghuang",
+          "level": 2,
+          "method": "东皇太一大招为压制效果，庄周大招完全无法解除，直接废掉庄周核心保护。"
+        },
+        {
+          "id": "caiyan",
+          "level": 1,
+          "method": "面对缺乏爆发与硬控的庄周，蔡文姬全队抬血几乎毫无压力。"
+        },
+        {
+          "id": "zhangfei",
+          "level": 1,
+          "method": "张飞高额护盾+击退在正面团战的保排与开团能力远高于庄周。"
+        },
+        {
+          "id": "daqiao",
+          "level": 1,
+          "method": "大乔带队运营推塔，庄周留不住人也阻止不了大乔电梯撤退。"
+        },
+        {
+          "id": "liang_roam",
+          "level": 1,
+          "method": "张良大招同样属于不可解除的压制，庄周无法帮队友解开。"
+        }
+      ]
+    },
+    {
+      "id": "florentino",
+      "lane": "clash",
+      "nameEn": "Florentino",
+      "nameCn": "弗洛伦",
+      "tag": "限定",
+      "tier": "S",
+      "winRate": 50.8,
+      "pickRate": 1.4,
+      "banRate": 1.6,
+      "color": "#e11d48",
+      "weakness": "极度依赖拾花刷新位移与1v1单挑，怕强压制硬控、重伤以及打断拾花节奏。",
+      "counters": [
+        {
+          "id": "ata",
+          "level": 2,
+          "method": "猪八戒高坦度+1技能霸体+反甲红莲，硬吃弗洛伦刮痧不死并反手留人。"
+        },
+        {
+          "id": "miyue",
+          "level": 2,
+          "method": "芈月2技能抽攻+大招躲弗洛伦进场爆发，远程拉扯不让其轻松拾花。"
+        },
+        {
+          "id": "fuzi",
+          "level": 1,
+          "method": "老夫子大招直接拴住弗洛伦限制其拾花滑步，2技能免伤站撸。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连混伤+大招不可选中躲掉关键突刺，后期团战切后更稳。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇多段硬控+护盾，配合队友在团战中直接集火限制弗洛伦。"
+        }
+      ]
+    },
+    {
+      "id": "devara",
+      "lane": "clash",
+      "nameEn": "Devara",
+      "nameCn": "德瓦拉",
+      "tier": "S",
+      "winRate": 51.2,
+      "pickRate": 1.2,
+      "banRate": 1.1,
+      "color": "#4f46e5",
+      "weakness": "依赖近身雷电爆发与持续压制，怕远程拉扯风筝与高坦度反伤。",
+      "counters": [
+        {
+          "id": "miyue",
+          "level": 2,
+          "method": "芈月手长持续抽攻消耗，大招规避德瓦拉核心雷电爆发。"
+        },
+        {
+          "id": "ata",
+          "level": 1,
+          "method": "猪八戒出魔女/不死鸟配合高回复，正面换血不落下风。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连混伤与大招不可选中可躲掉德瓦拉关键爆发并反杀。"
+        },
+        {
+          "id": "lixin",
+          "level": 1,
+          "method": "光信远距离清线消耗，不给德瓦拉贴身打满爆发的机会。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇护盾+控制链拖住德瓦拉节奏，团战先手开团更稳。"
+        }
+      ]
+    },
+    {
+      "id": "chicha",
+      "lane": "clash",
+      "nameEn": "Chicha",
+      "nameCn": "影",
+      "tier": "S",
+      "winRate": 50.5,
+      "pickRate": 1.3,
+      "banRate": 1.2,
+      "color": "#7c3aed",
+      "weakness": "依赖大招不死/狂暴收割与多形态切换，怕强控留人、重伤与风筝拉扯。",
+      "counters": [
+        {
+          "id": "fuzi",
+          "level": 2,
+          "method": "老夫子大招强行捆住开大期间的影，2技能高免伤拖完其狂暴时间。"
+        },
+        {
+          "id": "miyue",
+          "level": 2,
+          "method": "芈月大招无敌规避影爆发期，出梦魇之牙远程风筝消耗。"
+        },
+        {
+          "id": "ata",
+          "level": 1,
+          "method": "猪八戒高坦度配合反甲红莲拖住影，控制链不让其顺利收割。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连大招不可选中拖过影大招时间，落地收割残血。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇硬控留人限制影突进后排，保护己方输出位。"
+        }
+      ]
+    },
+    {
+      "id": "umbrosa",
+      "lane": "clash",
+      "nameEn": "Umbrosa",
+      "nameCn": "乌姆布罗莎",
+      "tier": "S",
+      "winRate": 51.0,
+      "pickRate": 1.1,
+      "banRate": 0.9,
+      "color": "#312e81",
+      "weakness": "重做后侧重进场收割与边路压制，怕硬控打断与高坦度反打。",
+      "counters": [
+        {
+          "id": "ata",
+          "level": 2,
+          "method": "猪八戒1技能霸体反控，高回复吃满爆发后反手留住。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连大招躲避爆发，混伤持续对拼不虚。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇护盾+两段击飞有效打断其连招节奏。"
+        },
+        {
+          "id": "miyue",
+          "level": 1,
+          "method": "芈月2技能降攻+大招保命，长线拉扯占优。"
+        },
+        {
+          "id": "fuzi",
+          "level": 1,
+          "method": "老夫子大招限制走位，2技能免伤硬扛输出。"
+        }
+      ]
+    },
+    {
+      "id": "arthur",
+      "lane": "clash",
+      "nameEn": "Arthur",
+      "nameCn": "亚瑟",
+      "tier": "A",
+      "winRate": 50.3,
+      "pickRate": 1.6,
+      "banRate": 0.1,
+      "color": "#ca8a04",
+      "weakness": "后期手短缺乏真伤与强开团能力，怕真伤战士与远程法系单带。",
+      "counters": [
+        {
+          "id": "lubu",
+          "level": 2,
+          "method": "吕布附魔真伤无视亚瑟护甲，1/2技能持续换血完克。"
+        },
+        {
+          "id": "miyue",
+          "level": 2,
+          "method": "芈月远程拉扯风筝亚瑟，1技能沉默后也能靠2技能吸回来。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连混伤+真伤中后期单挑完全碾压亚瑟。"
+        },
+        {
+          "id": "ata",
+          "level": 1,
+          "method": "猪八戒团战控制与回复远胜亚瑟，对拼越打越赚。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇真伤+护盾前期换血占优，团战控制更强。"
+        }
+      ]
+    },
+    {
+      "id": "flowborn_clash",
+      "lane": "clash",
+      "nameEn": "Flowborn (Fighter)",
+      "nameCn": "元流之子(战)",
+      "tier": "B",
+      "winRate": 48.9,
+      "pickRate": 0.8,
+      "banRate": 0.2,
+      "color": "#0284c7",
+      "weakness": "技能前摇明显且机动性一般，怕高回复重装坦克与灵活真伤战士。",
+      "counters": [
+        {
+          "id": "ata",
+          "level": 2,
+          "method": "猪八戒高回复与霸体对线稳压元流战士。"
+        },
+        {
+          "id": "allain",
+          "level": 1,
+          "method": "亚连多段位移躲技能，混伤持续对拼占优。"
+        },
+        {
+          "id": "miyue",
+          "level": 1,
+          "method": "芈月远程风筝与大招规避爆发，边路压制力强。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇护盾真伤对拼不虚，支援速度更快。"
+        },
+        {
+          "id": "lubu",
+          "level": 1,
+          "method": "吕布中后期真伤劈砍让元流战士正面站不住。"
+        }
+      ]
+    },
+    {
+      "id": "menki",
+      "lane": "clash",
+      "nameEn": "Menki",
+      "nameCn": "梦奇",
+      "tier": "B",
+      "winRate": 49.1,
+      "pickRate": 0.5,
+      "banRate": 0.1,
+      "color": "#06b6d4",
+      "weakness": "依赖1技能护盾与质量，极怕真实伤害直接无视护盾以及长手风筝。",
+      "counters": [
+        {
+          "id": "lubu",
+          "level": 2,
+          "method": "吕布附魔真伤直接穿透梦奇厚重护盾，天克护盾流。"
+        },
+        {
+          "id": "allain",
+          "level": 2,
+          "method": "亚连混合伤害与真伤拆盾极快，不给梦奇站撸机会。"
+        },
+        {
+          "id": "miyue",
+          "level": 1,
+          "method": "芈月远程持续抽攻风筝，梦奇手短很难追上。"
+        },
+        {
+          "id": "fuzi",
+          "level": 1,
+          "method": "老夫子被动真伤+大招留人限制梦奇大招撤退。"
+        },
+        {
+          "id": "dun",
+          "level": 1,
+          "method": "夏侯惇真伤换血与控制配合队友集火拆盾。"
+        }
+      ]
+    },
+    {
+      "id": "zilong",
+      "lane": "jungle",
+      "nameEn": "Zilong",
+      "nameCn": "赵云",
+      "tier": "S",
+      "winRate": 51.8,
+      "pickRate": 1.6,
+      "banRate": 0.6,
+      "color": "#0284c7",
+      "weakness": "大招空大后乏力，前期野区怕强入侵高爆发打野。",
+      "counters": [
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "method": "司马懿2技能沉默打断赵云大招后接2技能连招，法伤绕过其物理免伤。"
+        },
+        {
+          "id": "hanxin",
+          "level": 1,
+          "method": "韩信刷野反野速度更快，多段位移躲赵云大招砸地。"
+        },
+        {
+          "id": "augran_jg",
+          "level": 1,
+          "method": "大司命半肉续航硬吃赵云一套爆发，反手灵链粘杀。"
+        },
+        {
+          "id": "libai",
+          "level": 1,
+          "method": "李白2技能/大招不可选中轻松躲掉赵云大招击飞。"
+        },
+        {
+          "id": "musashi",
+          "level": 1,
+          "method": "宫本武藏1技能挡技能且大招锁头，残血反杀能力强。"
+        }
+      ]
+    },
+    {
+      "id": "kongming_jg",
+      "lane": "jungle",
+      "nameEn": "Kongming",
+      "nameCn": "诸葛亮",
+      "tier": "S",
+      "winRate": 50.9,
+      "pickRate": 1.4,
+      "banRate": 0.8,
+      "color": "#2563eb",
+      "weakness": "前期刷野较慢、怕1级反野入侵，身板脆怕高爆发沉默或霸体硬切。",
+      "counters": [
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "method": "司马懿1级即可反野，大招超远突进+沉默让诸葛亮按不出位移与大招。"
+        },
+        {
+          "id": "hanxin",
+          "level": 2,
+          "method": "韩信前期疯狂入侵野区控蓝，不给诸葛亮刷出被动与经济压制。"
+        },
+        {
+          "id": "libai",
+          "level": 1,
+          "method": "李白2技能/大招不可选中可直接躲掉诸葛亮大招元气弹。"
+        },
+        {
+          "id": "musashi",
+          "level": 1,
+          "method": "宫本武藏1技能可挡诸葛亮1技能与大招元气弹，大招直接锁死。"
+        },
+        {
+          "id": "augran_jg",
+          "level": 1,
+          "method": "大司命前期野区战斗力强，半肉出魔女后诸葛亮根本秒不掉。"
+        }
+      ]
+    },
+    {
+      "id": "feyd",
+      "lane": "jungle",
+      "nameEn": "Feyd",
+      "nameCn": "暃",
+      "tier": "A",
+      "winRate": 50.4,
+      "pickRate": 0.9,
+      "banRate": 0.4,
+      "color": "#0ea5e9",
+      "weakness": "极度依赖墙体机动性，在开阔地带或被硬控打下墙后极其脆弱。",
+      "counters": [
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "method": "司马懿2技能沉默与大招追击让上墙的暃无法顺利二段下墙收割。"
+        },
+        {
+          "id": "musashi",
+          "level": 1,
+          "method": "宫本武藏大招锁定直接在暃下墙瞬间将其摁死。"
+        },
+        {
+          "id": "hanxin",
+          "level": 1,
+          "method": "韩信高机动野区反制，不给暃在河道墙体附近舒服蹲人。"
+        },
+        {
+          "id": "augran_jg",
+          "level": 1,
+          "method": "大司命半肉续航不怕暃的斩杀线，反手灵链留下。"
+        },
+        {
+          "id": "arke",
+          "level": 1,
+          "method": "阿轲隐身抓暃下墙后的技能真空期，爆发瞬秒。"
+        }
+      ]
+    },
+    {
+      "id": "yao",
+      "lane": "jungle",
+      "nameEn": "Yao",
+      "nameCn": "曜",
+      "tier": "A",
+      "winRate": 49.4,
+      "pickRate": 1.1,
+      "banRate": 0.3,
+      "color": "#4f46e5",
+      "weakness": "星削机制怕瞬间真伤/高爆发秒杀与强控断大招回归。",
+      "counters": [
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "method": "司马懿沉默+法术爆发直接打断曜的技能连招与大招回归。"
+        },
+        {
+          "id": "kaizer_jg",
+          "level": 1,
+          "method": "铠开大格挡曜的多段刮痧伤害，反手暴击直接打穿。"
+        },
+        {
+          "id": "augran_jg",
+          "level": 1,
+          "method": "大司命持续续航克制曜的消耗打法，野区正面压制。"
+        },
+        {
+          "id": "hanxin",
+          "level": 1,
+          "method": "韩信刷钱与控龙节奏更快，拉扯曜的技能CD。"
+        },
+        {
+          "id": "musashi",
+          "level": 1,
+          "method": "宫本武藏大招锁头+禁疗限制曜的回血与拉扯。"
+        }
+      ]
+    },
+    {
+      "id": "agudo",
+      "lane": "jungle",
+      "nameEn": "Agudo",
+      "nameCn": "阿古朵",
+      "tier": "A",
+      "winRate": 50.6,
+      "pickRate": 0.7,
+      "banRate": 0.2,
+      "color": "#16a34a",
+      "weakness": "放生野怪期间极怕被打断，本体脆且怕高机动反野刺客。",
+      "counters": [
+        {
+          "id": "hanxin",
+          "level": 2,
+          "method": "韩信高机动全程骚扰阿古朵放生并反光野区，本体暴露直接秒杀。"
+        },
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "method": "司马懿1技能灵体直接切阿古朵本体，沉默让其按不出保命技能。"
+        },
+        {
+          "id": "arke",
+          "level": 1,
+          "method": "阿轲隐身绕过球球直接背刺秒杀脆皮本体。"
+        },
+        {
+          "id": "libai",
+          "level": 1,
+          "method": "李白多段位移突进打断放生并利用大招收割本体。"
+        },
+        {
+          "id": "butterfly",
+          "level": 1,
+          "method": "刀锋宝贝击杀召唤物/本体可触发刷新收割。"
+        }
+      ]
+    },
+    {
+      "id": "luna",
+      "lane": "jungle",
+      "nameEn": "Luna",
+      "nameCn": "露娜",
+      "tier": "A",
+      "winRate": 48.8,
+      "pickRate": 0.9,
+      "banRate": 1.1,
+      "color": "#7c3aed",
+      "weakness": "极度依赖蓝buff与月下无限连标记，怕1级反蓝、沉默与强控断大。",
+      "counters": [
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "method": "司马懿1级反蓝+2技能沉默直接让露娜断大暴毙，公认天克。"
+        },
+        {
+          "id": "hanxin",
+          "level": 2,
+          "method": "韩信1级直接反蓝控野，彻底拖垮露娜前期发育节奏。"
+        },
+        {
+          "id": "musashi",
+          "level": 1,
+          "method": "宫本武藏大招锁头配合队友在露娜进场时强行集火秒杀。"
+        },
+        {
+          "id": "gaochanggong",
+          "level": 1,
+          "method": "兰陵王前期野区强抓4级前露娜，2技能控制断大。"
+        },
+        {
+          "id": "libai",
+          "level": 1,
+          "method": "李白不可选中规避露娜标记，前期配合队友反蓝。"
+        }
+      ]
+    },
+    {
+      "id": "jing",
+      "lane": "jungle",
+      "nameEn": "Jing",
+      "nameCn": "镜",
+      "tier": "S",
+      "winRate": 49.1,
+      "pickRate": 1.0,
+      "banRate": 1.5,
+      "color": "#6366f1",
+      "weakness": "身板较脆，在大招镜像空间内怕范围沉默、强控锁头与高爆发瞬秒。",
+      "counters": [
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "method": "司马懿大招+2技能范围沉默覆盖镜大招空间，让镜无法飞雷神直接暴毙。"
+        },
+        {
+          "id": "musashi",
+          "level": 2,
+          "method": "宫本武藏大招必中锁定飞雷神的镜，强制停下配合队友集火。"
+        },
+        {
+          "id": "augran_jg",
+          "level": 1,
+          "method": "大司命半肉高回复不吃镜一套爆发，反手灵链粘住反打。"
+        },
+        {
+          "id": "hanxin",
+          "level": 1,
+          "method": "韩信避开镜大招空间，用高机动性反野牵制。"
+        },
+        {
+          "id": "kaizer_jg",
+          "level": 1,
+          "method": "铠开大格挡镜大招内高频飞雷神伤害，站撸反杀。"
+        }
+      ]
+    },
+    {
+      "id": "pei",
+      "lane": "jungle",
+      "nameEn": "Pei",
+      "nameCn": "裴擒虎",
+      "tier": "A",
+      "winRate": 49.5,
+      "pickRate": 0.8,
+      "banRate": 0.4,
+      "color": "#d97706",
+      "weakness": "前期英雄，后期团战乏力，怕高爆发刺客抓失误或守住前期野区拖后期。",
+      "counters": [
+        {
+          "id": "gaochanggong",
+          "level": 2,
+          "method": "兰陵王前期隐身反蹲裴擒虎进野区，单挑爆发不虚老虎。"
+        },
+        {
+          "id": "sima_yi",
+          "level": 1,
+          "method": "司马懿4级后反打能力极强，沉默让老虎无法切形态逃生。"
+        },
+        {
+          "id": "hanxin",
+          "level": 1,
+          "method": "韩信换野区避战发育，拖到中期三件套后团战单带全面压制。"
+        },
+        {
+          "id": "augran_jg",
+          "level": 1,
+          "method": "大司命4级后野区碰撞回复极强，老虎后期完全打不动。"
+        },
+        {
+          "id": "arke",
+          "level": 1,
+          "method": "阿轲拖过前期后，中后期隐身绕后收割脆皮人形态老虎。"
+        }
+      ]
+    },
+    {
+      "id": "ukyo",
+      "lane": "jungle",
+      "nameEn": "Ukyo Tachibana",
+      "nameCn": "橘右京",
+      "tier": "A",
+      "winRate": 50.0,
+      "pickRate": 0.8,
+      "banRate": 0.2,
+      "color": "#0369a1",
+      "weakness": "后期输出乏力、大招回血怕重伤且身板偏脆。",
+      "counters": [
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "method": "司马懿沉默打断橘右京大招与1技能二段位移，爆发瞬秒。"
+        },
+        {
+          "id": "hanxin",
+          "level": 1,
+          "method": "韩信高机动拉扯，避开橘右京前中期强势期后经济碾压。"
+        },
+        {
+          "id": "musashi",
+          "level": 1,
+          "method": "宫本武藏1技能挡飞燕斩+大招禁疗废掉橘右京大招回血。"
+        },
+        {
+          "id": "augran_jg",
+          "level": 1,
+          "method": "大司命半肉出装中期正面作战能力全面超越橘右京。"
+        },
+        {
+          "id": "libai",
+          "level": 1,
+          "method": "李白不可选中轻松躲掉橘右京2技能眩晕与大招。"
+        }
+      ]
+    },
+    {
+      "id": "nakoruru",
+      "lane": "jungle",
+      "nameEn": "Nakoruru",
+      "nameCn": "娜可露露",
+      "tier": "B",
+      "winRate": 48.9,
+      "pickRate": 0.7,
+      "banRate": 0.2,
+      "color": "#e11d48",
+      "weakness": "前期刷野怕反野，极度依赖大招进场爆发，身板脆怕沉默或先手秒杀。",
+      "counters": [
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "method": "司马懿前期入侵娜可露露野区，沉默直接让露露按不出大招飞走。"
+        },
+        {
+          "id": "hanxin",
+          "level": 2,
+          "method": "韩信1级反野压制发育，让极吃装备的娜可露露中期秒不掉人。"
+        },
+        {
+          "id": "gaochanggong",
+          "level": 1,
+          "method": "兰陵王前期野区强抓，2技能留人击杀脆皮露露。"
+        },
+        {
+          "id": "musashi",
+          "level": 1,
+          "method": "宫本武藏1技能格挡1技能飞鹰与大招锁头反杀。"
+        },
+        {
+          "id": "arke",
+          "level": 1,
+          "method": "阿轲反手隐身收割交完大招后的娜可露露。"
+        }
+      ]
+    },
+    {
+      "id": "cirrus",
+      "lane": "jungle",
+      "nameEn": "Cirrus",
+      "nameCn": "云中君",
+      "tier": "A",
+      "winRate": 51.9,
+      "pickRate": 0.6,
+      "banRate": 0.2,
+      "color": "#0284c7",
+      "weakness": "持续撕裂伤害怕强爆发秒杀与硬控留人，大招CD期脆。",
+      "counters": [
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "method": "司马懿爆发瞬秒+沉默打断云中君开大不可选中。"
+        },
+        {
+          "id": "hanxin",
+          "level": 1,
+          "method": "韩信多段位移拉扯断开云中君撕裂被动并反野控图。"
+        },
+        {
+          "id": "musashi",
+          "level": 1,
+          "method": "宫本武藏大招锁定云中君落地位置并施加禁疗。"
+        },
+        {
+          "id": "augran_jg",
+          "level": 1,
+          "method": "大司命半肉出装站撸不虚云中君持续流血。"
+        },
+        {
+          "id": "kaizer_jg",
+          "level": 1,
+          "method": "铠开大格挡大幅降低云中君普攻撕裂伤害。"
+        }
+      ]
+    },
+    {
+      "id": "liubei",
+      "lane": "jungle",
+      "nameEn": "Liu Bei",
+      "nameCn": "刘备",
+      "tier": "B",
+      "winRate": 48.0,
+      "pickRate": 0.5,
+      "banRate": 0.1,
+      "color": "#b45309",
+      "weakness": "手短无位移翻墙能力，后期破盾后极度脆弱，怕高机动风筝。",
+      "counters": [
+        {
+          "id": "hanxin",
+          "level": 2,
+          "method": "韩信高机动跨墙拉扯，等刘备大招护盾结束后轻松击杀。"
+        },
+        {
+          "id": "libai",
+          "level": 1,
+          "method": "李白多段位移风筝短腿刘备，不可选中躲大招爆发。"
+        },
+        {
+          "id": "sima_yi",
+          "level": 1,
+          "method": "司马懿法术爆发绕过部分物理拼刀并拉扯刘备大招时间。"
+        },
+        {
+          "id": "arke",
+          "level": 1,
+          "method": "阿轲避开刘备大招期，等破盾后隐身一套收割。"
+        },
+        {
+          "id": "augran_jg",
+          "level": 1,
+          "method": "大司命持续拉扯等刘备护盾结束完成斩杀。"
+        }
+      ]
+    },
+    {
+      "id": "athena",
+      "lane": "jungle",
+      "nameEn": "Athena",
+      "nameCn": "雅典娜",
+      "tier": "B",
+      "winRate": 47.8,
+      "pickRate": 0.4,
+      "banRate": 0.1,
+      "color": "#eab308",
+      "weakness": "极其耗蓝且依赖1/2技能护盾存枪，怕反蓝与破盾/沉默控制。",
+      "counters": [
+        {
+          "id": "hanxin",
+          "level": 2,
+          "method": "韩信1级反蓝让雅典娜彻底断蓝，无法无限存枪。"
+        },
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "method": "司马懿沉默断连招且高法伤迅速打碎雅典娜护盾。"
+        },
+        {
+          "id": "augran_jg",
+          "level": 1,
+          "method": "大司命半肉续航稳吃雅典娜突刺并反吸。"
+        },
+        {
+          "id": "musashi",
+          "level": 1,
+          "method": "宫本武藏大招锁头配合队友直接集火秒杀。"
+        },
+        {
+          "id": "butterfly",
+          "level": 1,
+          "method": "刀锋宝贝整体版本强度与容错率高于雅典娜。"
+        }
+      ]
+    },
+    {
+      "id": "xuance",
+      "lane": "jungle",
+      "nameEn": "Xuance",
+      "nameCn": "百里玄策",
+      "tier": "A",
+      "winRate": 50.2,
+      "pickRate": 0.7,
+      "banRate": 0.2,
+      "color": "#dc2626",
+      "weakness": "极度依赖2技能钩镰命中，身板脆怕霸体免控或反手沉默爆发。",
+      "counters": [
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "method": "司马懿沉默让玄策钩中后也按不出过肩摔与大招，直接反杀。"
+        },
+        {
+          "id": "libai",
+          "level": 1,
+          "method": "李白2技能/大招不可选中轻松躲掉玄策2技能钩镰。"
+        },
+        {
+          "id": "augran_jg",
+          "level": 1,
+          "method": "大司命半肉身板就算被钩中也能反手灵链站撸玄策。"
+        },
+        {
+          "id": "hanxin",
+          "level": 1,
+          "method": "韩信高机动性让玄策钩镰极难命中，反野压制。"
+        },
+        {
+          "id": "musashi",
+          "level": 1,
+          "method": "宫本武藏1技能可挡技能，大招锁头直接击杀脆皮玄策。"
+        }
+      ]
+    },
+    {
+      "id": "flowborn_jg",
+      "lane": "jungle",
+      "nameEn": "Flowborn (Assassin)",
+      "nameCn": "元流之子(刺)",
+      "tier": "B",
+      "winRate": 48.3,
+      "pickRate": 1.3,
+      "banRate": 0.9,
+      "color": "#0ea5e9",
+      "weakness": "S16新上线打野，身板偏脆且依赖技能节奏，怕老牌高爆发沉默或反野。",
+      "counters": [
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "method": "司马懿2技能沉默打断其连招突进，法伤爆发瞬秒。"
+        },
+        {
+          "id": "hanxin",
+          "level": 1,
+          "method": "韩信前期反野控图节奏更成熟，拉开经济差。"
+        },
+        {
+          "id": "augran_jg",
+          "level": 1,
+          "method": "大司命半肉续航在中期野区碰撞中容错率明显更高。"
+        },
+        {
+          "id": "zilong",
+          "level": 1,
+          "method": "赵云当前版本抓边爆发与开团稳定性优于元流刺客。"
+        },
+        {
+          "id": "musashi",
+          "level": 1,
+          "method": "宫本武藏大招锁定限制其多段位移切后。"
+        }
+      ]
+    },
+    {
+      "id": "aoi",
+      "lane": "jungle",
+      "nameEn": "Aoi",
+      "nameCn": "葵",
+      "tag": "限定",
+      "tier": "A",
+      "winRate": 49.6,
+      "pickRate": 0.8,
+      "banRate": 0.5,
+      "color": "#be185d",
+      "weakness": "依赖飞索挂墙切入，怕硬控打断飞行与范围沉默。",
+      "counters": [
+        {
+          "id": "sima_yi",
+          "level": 2,
+          "method": "司马懿沉默覆盖落点直接打断葵的飞索爆发连招。"
+        },
+        {
+          "id": "musashi",
+          "level": 2,
+          "method": "宫本武藏大招必中锁定高机动的葵，落地即集火。"
+        },
+        {
+          "id": "hanxin",
+          "level": 1,
+          "method": "韩信高机动野区反制与发育速度不落下风。"
+        },
+        {
+          "id": "augran_jg",
+          "level": 1,
+          "method": "大司命半肉身板吃得下葵一套爆发并反杀。"
+        },
+        {
+          "id": "zilong",
+          "level": 1,
+          "method": "赵云反手大招砸地留住进场的葵配合队友击杀。"
+        }
+      ]
+    },
+    {
+      "id": "lorion",
+      "lane": "mid",
+      "nameEn": "Lorion",
+      "nameCn": "洛里昂",
+      "tag": "限定",
+      "tier": "A",
+      "winRate": 50.1,
+      "pickRate": 1.0,
+      "banRate": 0.7,
+      "color": "#6366f1",
+      "weakness": "依赖黑球位置与大招滞空击飞，怕超远程手长消耗或大招压制。",
+      "counters": [
+        {
+          "id": "nuwa",
+          "level": 2,
+          "method": "女娲超远射程在洛里昂黑球范围外持续白嫖，矩阵限制洛里昂走位。"
+        },
+        {
+          "id": "liang_mid",
+          "level": 2,
+          "method": "张良大招压制直接按住进场开大的洛里昂，使其无法收回黑球。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊半肉出装不怕洛里昂消耗，持续抬血化解团战AOE。"
+        },
+        {
+          "id": "angela",
+          "level": 1,
+          "method": "安琪拉草丛先手控制爆发秒杀无位移保命期间的洛里昂。"
+        },
+        {
+          "id": "ladyzhen",
+          "level": 1,
+          "method": "甄姬大招封路限制洛里昂进场接大招范围。"
+        }
+      ]
+    },
+    {
+      "id": "liliana",
+      "lane": "mid",
+      "nameEn": "Liliana",
+      "nameCn": "莉莉安",
+      "tag": "限定",
+      "tier": "A",
+      "winRate": 49.7,
+      "pickRate": 0.9,
+      "banRate": 0.5,
+      "color": "#d946ef",
+      "weakness": "双形态切换期间怕强压制硬控与手长爆发直接压低血线。",
+      "counters": [
+        {
+          "id": "liang_mid",
+          "level": 2,
+          "method": "张良大招压制天克高机动双形态法师，切狐狸进场直接按死。"
+        },
+        {
+          "id": "nuwa",
+          "level": 1,
+          "method": "女娲后期手长与全图支援压制力强于莉莉安。"
+        },
+        {
+          "id": "angela",
+          "level": 1,
+          "method": "安琪拉清线快，草丛蹲伏一套爆发直接秒杀脆皮人形态。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊半肉持续回复不怕莉莉安Poke，团战阵地战更稳。"
+        },
+        {
+          "id": "mozi_mid",
+          "level": 1,
+          "method": "墨子2技能远程消耗+大招控住切入的狐狸形态。"
+        }
+      ]
+    },
+    {
+      "id": "wangwei",
+      "lane": "mid",
+      "nameEn": "Wang Wei",
+      "nameCn": "王维",
+      "tier": "A",
+      "winRate": 50.4,
+      "pickRate": 1.3,
+      "banRate": 0.6,
+      "color": "#0d9488",
+      "weakness": "S16新中路POKE法师，怕高机动强突进与强压制硬控。",
+      "counters": [
+        {
+          "id": "nuwa",
+          "level": 2,
+          "method": "女娲射程更远且矩阵隔绝视野，压制王维Poke空间。"
+        },
+        {
+          "id": "liang_mid",
+          "level": 1,
+          "method": "张良大招先手配合队友直接抓死脆皮王维。"
+        },
+        {
+          "id": "diaochan",
+          "level": 1,
+          "method": "貂蝉2技能无敌帧躲避王维消耗技能并贴身粘打。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊群体抬血抵消王维远程消耗伤害。"
+        },
+        {
+          "id": "angela",
+          "level": 1,
+          "method": "安琪拉草丛爆发瞬间融化无位移王维。"
+        }
+      ]
+    },
+    {
+      "id": "kongming_mid",
+      "lane": "mid",
+      "nameEn": "Kongming",
+      "nameCn": "诸葛亮",
+      "tier": "A",
+      "winRate": 49.9,
+      "pickRate": 1.1,
+      "banRate": 0.8,
+      "color": "#2563eb",
+      "weakness": "中路清线手偏短，极怕手长法师推线压塔与强压制控制。",
+      "counters": [
+        {
+          "id": "nuwa",
+          "level": 2,
+          "method": "女娲手长清线快，诸葛亮根本无法安全靠前用1技能贴脸清兵。"
+        },
+        {
+          "id": "liang_mid",
+          "level": 2,
+          "method": "张良大招压制诸葛亮贴脸刷被动，按住直接集火秒杀。"
+        },
+        {
+          "id": "angela",
+          "level": 1,
+          "method": "安琪拉抢线速度完胜诸葛亮，先手支援边路建立优势。"
+        },
+        {
+          "id": "milady",
+          "level": 1,
+          "method": "米莱狄小机器人不仅推塔快，还能直接帮队友挡掉诸葛亮元气弹。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊半肉出魔女斗篷后诸葛亮大招完全斩杀不了。"
+        }
+      ]
+    },
+    {
+      "id": "yixing",
+      "lane": "mid",
+      "nameEn": "Yixing",
+      "nameCn": "弈星",
+      "tier": "A",
+      "winRate": 50.8,
+      "pickRate": 1.0,
+      "banRate": 0.5,
+      "color": "#334155",
+      "weakness": "前期伤害偏低、依赖大招棋盘框人，怕不可选中/多位移出棋盘或手长消耗。",
+      "counters": [
+        {
+          "id": "nuwa",
+          "level": 2,
+          "method": "女娲3技能传送直接飞出弈星棋盘，且超远距离消耗弈星。"
+        },
+        {
+          "id": "diaochan",
+          "level": 1,
+          "method": "貂蝉2技能在棋盘内高频滑步躲棋子爆炸，出辉月/净化反打。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊半肉站在棋盘里也不容易被秒，大招抬血保住被框队友。"
+        },
+        {
+          "id": "angela",
+          "level": 1,
+          "method": "安琪拉前期抢线更快，抓边爆发高于弈星。"
+        },
+        {
+          "id": "milady",
+          "level": 1,
+          "method": "米莱狄趁弈星前期伤害低快速推掉中路一塔。"
+        }
+      ]
+    },
+    {
+      "id": "haya",
+      "lane": "mid",
+      "nameEn": "Haya",
+      "nameCn": "海月",
+      "tier": "A",
+      "winRate": 48.2,
+      "pickRate": 0.9,
+      "banRate": 0.6,
+      "color": "#8b5cf6",
+      "weakness": "大招拉入幻境1v1时若自身伤害不够秒人极易被反杀，且前期怕清线更快法师。",
+      "counters": [
+        {
+          "id": "drbian",
+          "level": 2,
+          "method": "扁鹊半肉高续航被拉进幻境完全不怕海月，反手叠毒大招直接反杀海月。"
+        },
+        {
+          "id": "diaochan",
+          "level": 2,
+          "method": "貂蝉在1v1幻境单挑中几乎无敌，海月拉貂蝉等于送人头。"
+        },
+        {
+          "id": "nuwa",
+          "level": 1,
+          "method": "女娲远距离消耗根本不给海月大招链住的距离。"
+        },
+        {
+          "id": "angela",
+          "level": 1,
+          "method": "安琪拉进幻境后一套爆发反秒海月，且抢线更快。"
+        },
+        {
+          "id": "milady",
+          "level": 1,
+          "method": "米莱狄小机器人挡海月1/2技能，推进节奏更快。"
+        }
+      ]
+    },
+    {
+      "id": "xiaoqiao",
+      "lane": "mid",
+      "nameEn": "Xiao Qiao",
+      "nameCn": "小乔",
+      "tier": "A",
+      "winRate": 49.5,
+      "pickRate": 1.6,
+      "banRate": 0.2,
+      "color": "#f472b6",
+      "weakness": "无位移脆皮，极怕超远程炮台与先手硬控。",
+      "counters": [
+        {
+          "id": "nuwa",
+          "level": 2,
+          "method": "女娲手长远超小乔1技能扇子，矩阵阻断小乔2技能起手。"
+        },
+        {
+          "id": "angela",
+          "level": 1,
+          "method": "安琪拉草丛先手2技能晕住无位移小乔直接秒杀。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊半肉吃下小乔大招后反手回血，持续压制。"
+        },
+        {
+          "id": "mozi_mid",
+          "level": 1,
+          "method": "墨子2技能超远距离炮击消耗小乔并护盾抗伤。"
+        },
+        {
+          "id": "liang_mid",
+          "level": 1,
+          "method": "张良大招压制冲脸开大的小乔配合队友秒杀。"
+        }
+      ]
+    },
+    {
+      "id": "shi",
+      "lane": "mid",
+      "nameEn": "Shi",
+      "nameCn": "西施",
+      "tier": "A",
+      "winRate": 49.6,
+      "pickRate": 0.9,
+      "banRate": 0.4,
+      "color": "#38bdf8",
+      "weakness": "身板极脆、依赖1技能拉人命中，怕不可选中躲拉与超远手长消耗。",
+      "counters": [
+        {
+          "id": "nuwa",
+          "level": 2,
+          "method": "女娲在西施1技能射程外安全清线消耗，西施摸不到人。"
+        },
+        {
+          "id": "diaochan",
+          "level": 1,
+          "method": "貂蝉2技能无敌帧躲西施1技能拉人，近身贴脸输出。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊半肉出装就算被拉回也不易被秒，反手抬血。"
+        },
+        {
+          "id": "angela",
+          "level": 1,
+          "method": "安琪拉草丛先手爆发秒杀脆皮西施。"
+        },
+        {
+          "id": "milady",
+          "level": 1,
+          "method": "米莱狄机器人干扰西施1技能释放视野并快速拆塔。"
+        }
+      ]
+    },
+    {
+      "id": "zhouyu",
+      "lane": "mid",
+      "nameEn": "Zhou Yu",
+      "nameCn": "周瑜",
+      "tier": "A",
+      "winRate": 50.1,
+      "pickRate": 1.0,
+      "banRate": 0.3,
+      "color": "#ea580c",
+      "weakness": "手偏短且无位移，怕超远炮台法师站远距离消耗与强控。",
+      "counters": [
+        {
+          "id": "nuwa",
+          "level": 2,
+          "method": "女娲手长远超周瑜火区范围，轻松守塔并压低周瑜血线。"
+        },
+        {
+          "id": "mozi_mid",
+          "level": 1,
+          "method": "墨子2技能远距离消耗无位移的周瑜，大招打断推进。"
+        },
+        {
+          "id": "ladyzhen",
+          "level": 1,
+          "method": "甄姬清线不弱且团战冰冻范围大，限制周瑜走位压塔。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊团战持续回复抵消周瑜火区灼烧伤害。"
+        },
+        {
+          "id": "angela",
+          "level": 1,
+          "method": "安琪拉清线快且草丛爆发可秒杀无位移周瑜。"
+        }
+      ]
+    },
+    {
+      "id": "ziya",
+      "lane": "mid",
+      "nameEn": "Ziya",
+      "nameCn": "姜子牙",
+      "tier": "A",
+      "winRate": 49.7,
+      "pickRate": 0.8,
+      "banRate": 0.2,
+      "color": "#eab308",
+      "weakness": "身板极脆无位移，大招蓄力期间活靶子，怕灵活突进与强打断。",
+      "counters": [
+        {
+          "id": "nuwa",
+          "level": 2,
+          "method": "女娲1技能与3技能远距离打断姜子牙大招蓄力并反杀。"
+        },
+        {
+          "id": "diaochan",
+          "level": 1,
+          "method": "貂蝉2技能轻松躲掉姜子牙大招并贴脸追杀。"
+        },
+        {
+          "id": "angela",
+          "level": 1,
+          "method": "安琪拉草丛蹲伏瞬秒脆皮无位移姜子牙。"
+        },
+        {
+          "id": "mozi_mid",
+          "level": 1,
+          "method": "墨子2技能超远距离随时打断姜子牙大招。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊整体团战续航与坦度容错率高于姜子牙。"
+        }
+      ]
+    },
+    {
+      "id": "mai",
+      "lane": "mid",
+      "nameEn": "Mai Shiranui",
+      "nameCn": "不知火舞",
+      "tier": "A",
+      "winRate": 48.8,
+      "pickRate": 1.1,
+      "banRate": 0.9,
+      "color": "#e11d48",
+      "weakness": "前期清线极慢且极怕强压制硬控，进场失误即蒸发。",
+      "counters": [
+        {
+          "id": "liang_mid",
+          "level": 2,
+          "method": "张良大招不可解控的压制天克不知火舞进场切后，按住直接秒。"
+        },
+        {
+          "id": "angela",
+          "level": 1,
+          "method": "安琪拉1级抢线速度完爆火舞，先手支援边路压制节奏。"
+        },
+        {
+          "id": "milady",
+          "level": 1,
+          "method": "米莱狄小机器人挡火舞2技能扇子，且火舞根本清不动机械军团。"
+        },
+        {
+          "id": "nuwa",
+          "level": 1,
+          "method": "女娲前期快速清线压制，后期矩阵阻碍火舞进场路线。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊清线快+半肉出装，火舞一套爆发秒不掉扁鹊。"
+        }
+      ]
+    },
+    {
+      "id": "shangguan",
+      "lane": "mid",
+      "nameEn": "Shangguan",
+      "nameCn": "上官婉儿",
+      "tier": "A",
+      "winRate": 49.0,
+      "pickRate": 0.9,
+      "banRate": 0.7,
+      "color": "#4338ca",
+      "weakness": "大招起飞前极其怕强压制硬控与瞬间控制打断连笔。",
+      "counters": [
+        {
+          "id": "liang_mid",
+          "level": 2,
+          "method": "张良大招压制直接打断婉儿起飞踩笔，公认绝对头号天敌。"
+        },
+        {
+          "id": "daji",
+          "level": 1,
+          "method": "妲己2技能必中眩晕在婉儿起飞前直接定住秒杀。"
+        },
+        {
+          "id": "mozi_mid",
+          "level": 1,
+          "method": "墨子2技能晕眩与大招控制经常意外打断婉儿滑行起飞。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊出魔女/辉月+大招抬血，婉儿飞完也杀不死扁鹊。"
+        },
+        {
+          "id": "nuwa",
+          "level": 1,
+          "method": "女娲矩阵推人阻挡婉儿踩笔路径，自身站位极远。"
+        }
+      ]
+    },
+    {
+      "id": "flowborn_mid",
+      "lane": "mid",
+      "nameEn": "Flowborn (Mage)",
+      "nameCn": "元流之子(法)",
+      "tier": "B",
+      "winRate": 49.2,
+      "pickRate": 0.9,
+      "banRate": 0.2,
+      "color": "#0284c7",
+      "weakness": "无位移站桩输出特征明显，怕超远手长消耗与灵活刺客法师。",
+      "counters": [
+        {
+          "id": "nuwa",
+          "level": 2,
+          "method": "女娲超远射程全面压制，元流法师难以摸到女娲。"
+        },
+        {
+          "id": "angela",
+          "level": 1,
+          "method": "安琪拉爆发与抓边效率更高，草丛先手秒杀。"
+        },
+        {
+          "id": "diaochan",
+          "level": 1,
+          "method": "貂蝉2技能躲掉关键技能后近身轻松击杀。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊持续续航与半肉坦度在中路阵地战占优。"
+        },
+        {
+          "id": "liang_mid",
+          "level": 1,
+          "method": "张良大招稳定抓单配合队友秒杀无位移元流法师。"
+        }
+      ]
+    },
+    {
+      "id": "garuda",
+      "lane": "mid",
+      "nameEn": "Garuda",
+      "nameCn": "迦楼罗",
+      "tier": "A",
+      "winRate": 51.2,
+      "pickRate": 0.6,
+      "banRate": 0.2,
+      "color": "#f59e0b",
+      "weakness": "依赖团队配合与站位输出，怕手长炮台与强开压制。",
+      "counters": [
+        {
+          "id": "nuwa",
+          "level": 2,
+          "method": "女娲超远射程与矩阵分割限制迦楼罗输出位置。"
+        },
+        {
+          "id": "liang_mid",
+          "level": 1,
+          "method": "张良大招稳定抓单配合队友秒杀。"
+        },
+        {
+          "id": "angela",
+          "level": 1,
+          "method": "安琪拉草丛先手爆发秒杀脆皮法师。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊当前版本整体胜率与团战容错极稳。"
+        },
+        {
+          "id": "milady",
+          "level": 1,
+          "method": "米莱狄快速推塔抢节奏不给其发育空间。"
+        }
+      ]
+    },
+    {
+      "id": "gao",
+      "lane": "mid",
+      "nameEn": "Gao",
+      "nameCn": "高渐离",
+      "tier": "A",
+      "winRate": 49.9,
+      "pickRate": 0.7,
+      "banRate": 0.2,
+      "color": "#9333ea",
+      "weakness": "极度依赖大招冲脸进场，怕强压制按住与大招推开。",
+      "counters": [
+        {
+          "id": "liang_mid",
+          "level": 2,
+          "method": "张良大招压制直接把开大冲进来的高渐离定在原地集火。"
+        },
+        {
+          "id": "nuwa",
+          "level": 2,
+          "method": "女娲1技能与矩阵推开冲脸的高渐离，风筝输出。"
+        },
+        {
+          "id": "diaochan",
+          "level": 1,
+          "method": "貂蝉2技能拉扯避开高渐离大招最强期，大招结束后反杀。"
+        },
+        {
+          "id": "drbian",
+          "level": 1,
+          "method": "扁鹊大招群体抬血硬抗高渐离AOE冲脸爆发。"
+        },
+        {
+          "id": "mozi_mid",
+          "level": 1,
+          "method": "墨子大招直接控住开大冲脸的高渐离阻止其靠近后排。"
+        }
+      ]
+    },
+    {
+      "id": "shenmengxi",
+      "lane": "mid",
+      "nameEn": "Shen Mengxi",
+      "nameCn": "沈梦溪",
+      "tier": "A",
+      "winRate": 49.6,
+      "pickRate": 0.9,
+      "banRate": 0.3,
+      "color": "#ef4444",
+      "weakness": "后期打肉乏力且怕高续航群体回血阵容抵消大招消耗。",
+      "counters": [
+        {
+          "id": "drbian",
+          "level": 2,
+          "method": "扁鹊群体持续回血直接让沈梦溪的Poke消耗变成无效伤害。"
+        },
+        {
+          "id": "nuwa",
+          "level": 1,
+          "method": "女娲后期手长与伤害上限高于沈梦溪，支援同样快。"
+        },
+        {
+          "id": "diaochan",
+          "level": 1,
+          "method": "貂蝉2技能无敌帧轻松躲掉沈梦溪大招炸弹落地。"
+        },
+        {
+          "id": "angela",
+          "level": 1,
+          "method": "安琪拉草丛反蹲加速滚过来的沈梦溪一套秒杀。"
+        },
+        {
+          "id": "milady",
+          "level": 1,
+          "method": "米莱狄快速拆塔抢中一塔压缩沈梦溪转线空间。"
+        }
+      ]
+    },
+    {
+      "id": "chano",
+      "lane": "farm",
+      "nameEn": "Chano",
+      "nameCn": "苍",
+      "tier": "A",
+      "winRate": 50.8,
+      "pickRate": 1.3,
+      "banRate": 0.5,
+      "color": "#15803d",
+      "weakness": "无穿墙位移、依赖草丛被动加速，怕超远射程压制与飞行物格挡。",
+      "counters": [
+        {
+          "id": "garo",
+          "level": 2,
+          "method": "伽罗超远射程在苍进草前就能点残他，暴击减速克制苍走位。"
+        },
+        {
+          "id": "arli",
+          "level": 1,
+          "method": "公孙离2技能可挡苍的箭矢与狼魂，高机动追击。"
+        },
+        {
+          "id": "consort_yu",
+          "level": 1,
+          "method": "虞姬2技能免疫苍的物理双射爆发并反手打状态。"
+        },
+        {
+          "id": "houyi",
+          "level": 1,
+          "method": "后羿大招远程先手开团与高攻速阵地战输出极稳。"
+        },
+        {
+          "id": "aoyin",
+          "level": 1,
+          "method": "敖隐大招不可选中躲掉苍的爆发收割。"
+        }
+      ]
+    },
+    {
+      "id": "alessio",
+      "lane": "farm",
+      "nameEn": "Alessio",
+      "nameCn": "莱西奥",
+      "tier": "A",
+      "winRate": 50.5,
+      "pickRate": 1.1,
+      "banRate": 0.4,
+      "color": "#ca8a04",
+      "weakness": "前期对线一般，2技能烟雾与大招升空期间怕自动索敌或超远射程。",
+      "counters": [
+        {
+          "id": "garo",
+          "level": 2,
+          "method": "伽罗手长远超莱西奥，前期即可压制其发育。"
+        },
+        {
+          "id": "erin",
+          "level": 1,
+          "method": "艾琳大招自动追踪哪怕莱西奥在烟雾里也能打满伤害。"
+        },
+        {
+          "id": "arli",
+          "level": 1,
+          "method": "公孙离2技能挡莱西奥大招导弹，前期对线压制力极强。"
+        },
+        {
+          "id": "houyi",
+          "level": 1,
+          "method": "后羿前期清线快，大招定身限制莱西奥起飞。"
+        },
+        {
+          "id": "aoyin",
+          "level": 1,
+          "method": "敖隐大招同样升空规避莱西奥大招轰炸并反杀。"
+        }
+      ]
+    },
+    {
+      "id": "shouyue",
+      "lane": "farm",
+      "nameEn": "Shouyue",
+      "nameCn": "百里守约",
+      "tier": "A",
+      "winRate": 50.1,
+      "pickRate": 1.4,
+      "banRate": 0.6,
+      "color": "#0f766e",
+      "weakness": "依赖2技能狙击命中率或后期平A，怕2技能格挡与物理免疫。",
+      "counters": [
+        {
+          "id": "arli",
+          "level": 2,
+          "method": "公孙离2技能可精准挡掉守约2技能狙击与平A，前期贴脸单杀。"
+        },
+        {
+          "id": "consort_yu",
+          "level": 2,
+          "method": "虞姬2技能物理免疫完全废掉守约狙击与高额平A。"
+        },
+        {
+          "id": "houyi",
+          "level": 1,
+          "method": "后羿大招远程先手定住蹲伏瞄准的守约，阵地战平A碾压。"
+        },
+        {
+          "id": "garo",
+          "level": 1,
+          "method": "伽罗后期超远射程与暴击减速正面点杀守约。"
+        },
+        {
+          "id": "erin",
+          "level": 1,
+          "method": "艾琳高机动滑步走位极难被守约2技能狙中。"
+        }
+      ]
+    },
+    {
+      "id": "mengya",
+      "lane": "farm",
+      "nameEn": "Meng Ya",
+      "nameCn": "蒙犽",
+      "tier": "A",
+      "winRate": 50.7,
+      "pickRate": 0.9,
+      "banRate": 0.2,
+      "color": "#ea580c",
+      "weakness": "无位移、手偏短，极怕超远射程风筝与物理免疫/格挡扫射。",
+      "counters": [
+        {
+          "id": "garo",
+          "level": 2,
+          "method": "伽罗手长远超蒙犽1技能扫射范围，全程安全白嫖点杀。"
+        },
+        {
+          "id": "arli",
+          "level": 2,
+          "method": "公孙离2技能直接挡掉蒙犽1技能扫射与大招导弹。"
+        },
+        {
+          "id": "consort_yu",
+          "level": 2,
+          "method": "虞姬2技能免疫蒙犽扫射物理伤害，反打轻松压低血线。"
+        },
+        {
+          "id": "houyi",
+          "level": 1,
+          "method": "后羿大招定身无位移蒙犽并站撸输出胜率更高。"
+        },
+        {
+          "id": "erin",
+          "level": 1,
+          "method": "艾琳灵活走位风筝短腿蒙犽。"
+        }
+      ]
+    },
+    {
+      "id": "huangzhong",
+      "lane": "farm",
+      "nameEn": "Huang Zhong",
+      "nameCn": "黄忠",
+      "tier": "A",
+      "winRate": 50.2,
+      "pickRate": 0.8,
+      "banRate": 0.2,
+      "color": "#b45309",
+      "weakness": "开大架炮原地不动活靶子，怕远距离狙击/手长对点或高爆发突脸。",
+      "counters": [
+        {
+          "id": "shouyue",
+          "level": 2,
+          "method": "百里守约2技能超远距离狙击架炮原地不动的黄忠，两枪劝退。"
+        },
+        {
+          "id": "garo",
+          "level": 2,
+          "method": "伽罗开1技能甚至能在黄忠炮台边缘外点杀架炮黄忠。"
+        },
+        {
+          "id": "marcopolo",
+          "level": 1,
+          "method": "马可波罗1技能远距离扫射打真伤，逼迫黄忠提前收炮。"
+        },
+        {
+          "id": "houyi",
+          "level": 1,
+          "method": "后羿远程大招必中架炮不动的黄忠，配合队友集火。"
+        },
+        {
+          "id": "aoyin",
+          "level": 1,
+          "method": "敖隐大招高空强切架炮黄忠完成收割。"
+        }
+      ]
+    },
+    {
+      "id": "fang",
+      "lane": "farm",
+      "nameEn": "Fang",
+      "nameCn": "李元芳",
+      "tier": "A",
+      "winRate": 49.3,
+      "pickRate": 1.0,
+      "banRate": 0.2,
+      "color": "#dc2626",
+      "weakness": "手短且1技能印记怕被解控或格挡，后期射程明显吃亏。",
+      "counters": [
+        {
+          "id": "direnjie",
+          "level": 2,
+          "method": "狄仁杰2技能直接解掉李元芳1技能暗印炸弹，公认绝对克制。"
+        },
+        {
+          "id": "arli",
+          "level": 2,
+          "method": "公孙离2技能可挡李元芳1技能飞镖与大招转盘。"
+        },
+        {
+          "id": "garo",
+          "level": 1,
+          "method": "伽罗超远射程让手短的李元芳极难靠近挂印记。"
+        },
+        {
+          "id": "houyi",
+          "level": 1,
+          "method": "后羿后期阵地战输出与射程全面压制李元芳。"
+        },
+        {
+          "id": "erin",
+          "level": 1,
+          "method": "艾琳手长法术风筝让李元芳2技能滚不起来。"
+        }
+      ]
+    },
+    {
+      "id": "luara",
+      "lane": "farm",
+      "nameEn": "Luara",
+      "nameCn": "卢雅那",
+      "tier": "A",
+      "winRate": 49.5,
+      "pickRate": 1.1,
+      "banRate": 0.3,
+      "color": "#10b981",
+      "weakness": "大招致盲与飞轮依赖近中距离拉扯，怕超远射程与格挡。",
+      "counters": [
+        {
+          "id": "garo",
+          "level": 2,
+          "method": "伽罗手长远超卢雅那输出距离，致盲大招摸不到伽罗。"
+        },
+        {
+          "id": "erin",
+          "level": 1,
+          "method": "艾琳法术技能与大招不依赖普通平A暴击，受致盲影响更小。"
+        },
+        {
+          "id": "arli",
+          "level": 1,
+          "method": "公孙离2技能可挡卢雅那飞轮与大招，机动拉扯占优。"
+        },
+        {
+          "id": "houyi",
+          "level": 1,
+          "method": "后羿远程大招先手定身配合队友秒杀脆皮卢雅那。"
+        },
+        {
+          "id": "aoyin",
+          "level": 1,
+          "method": "敖隐大招躲掉致盲期间并反手打爆发。"
+        }
+      ]
+    },
+    {
+      "id": "flowborn_farm",
+      "lane": "farm",
+      "nameEn": "Flowborn (Marksman)",
+      "nameCn": "元流之子(射)",
+      "tier": "B",
+      "winRate": 48.8,
+      "pickRate": 0.8,
+      "banRate": 0.2,
+      "color": "#0284c7",
+      "weakness": "自保机动有限，怕手长炮台射手与高机动刺客型射手。",
+      "counters": [
+        {
+          "id": "garo",
+          "level": 2,
+          "method": "伽罗超远射程压制元流射手发育与团战站位。"
+        },
+        {
+          "id": "arli",
+          "level": 1,
+          "method": "公孙离2技能挡弹道且对线压制力极强。"
+        },
+        {
+          "id": "houyi",
+          "level": 1,
+          "method": "后羿阵地战高攻速与大招开团表现更稳定。"
+        },
+        {
+          "id": "erin",
+          "level": 1,
+          "method": "艾琳法术拉扯对线换血不吃亏。"
+        },
+        {
+          "id": "aoyin",
+          "level": 1,
+          "method": "敖隐爆发与保命大招全面占优。"
+        }
+      ]
+    },
+    {
+      "id": "capheny",
+      "lane": "farm",
+      "nameEn": "Capheny",
+      "nameCn": "卡芬妮",
+      "tag": "限定",
+      "tier": "A",
+      "winRate": 50.0,
+      "pickRate": 0.8,
+      "banRate": 0.2,
+      "color": "#ec4899",
+      "weakness": "移动射击依赖切换形态，无穿墙位移，怕超远手长或物理免疫。",
+      "counters": [
+        {
+          "id": "garo",
+          "level": 2,
+          "method": "伽罗超远射程暴击减速直接限制卡芬妮走A拉扯。"
+        },
+        {
+          "id": "consort_yu",
+          "level": 2,
+          "method": "虞姬2技能免疫卡芬妮机枪/炮击物理伤害并反手秒杀。"
+        },
+        {
+          "id": "arli",
+          "level": 1,
+          "method": "公孙离2技能挡卡芬妮重炮一击，高机动贴脸压制。"
+        },
+        {
+          "id": "houyi",
+          "level": 1,
+          "method": "后羿大招先手定身无穿墙位移的卡芬妮。"
+        },
+        {
+          "id": "aoyin",
+          "level": 1,
+          "method": "敖隐大招躲掉重炮爆发并反手斩杀。"
+        }
+      ]
+    },
+    {
+      "id": "thorne",
+      "lane": "farm",
+      "nameEn": "Thorne",
+      "nameCn": "索恩",
+      "tag": "限定",
+      "tier": "B",
+      "winRate": 48.7,
+      "pickRate": 0.6,
+      "banRate": 0.1,
+      "color": "#4f46e5",
+      "weakness": "依赖装弹节奏，前期清线与对拼偏慢，怕前期强压射手。",
+      "counters": [
+        {
+          "id": "arli",
+          "level": 2,
+          "method": "公孙离前期对线高强度压制，2技能挡索恩强化魔弹。"
+        },
+        {
+          "id": "garo",
+          "level": 1,
+          "method": "伽罗手长稳定点杀，不给索恩舒服装弹打爆发。"
+        },
+        {
+          "id": "houyi",
+          "level": 1,
+          "method": "后羿前期抢线与大招先手能力更强。"
+        },
+        {
+          "id": "erin",
+          "level": 1,
+          "method": "艾琳持续法术消耗让索恩装弹窗口极难受。"
+        },
+        {
+          "id": "aoyin",
+          "level": 1,
+          "method": "敖隐大招保命与后期爆发比索恩更稳定。"
+        }
+      ]
+    },
+    {
+      "id": "annette",
+      "lane": "roam",
+      "nameEn": "Annette",
+      "nameCn": "安奈特",
+      "tag": "限定",
+      "tier": "B",
+      "winRate": 48.6,
+      "pickRate": 0.7,
+      "banRate": 0.2,
+      "color": "#14b8a6",
+      "weakness": "软辅身板偏脆，大招保护圈怕超强压制或强回复阵地战。",
+      "counters": [
+        {
+          "id": "donghuang",
+          "level": 2,
+          "method": "东皇太一大招压制直接无视安奈特大招风墙护盾按死核心。"
+        },
+        {
+          "id": "caiyan",
+          "level": 1,
+          "method": "蔡文姬群体抬血在正面阵地战中续航能力强于安奈特。"
+        },
+        {
+          "id": "zhangfei",
+          "level": 1,
+          "method": "张飞高额群体护盾与反手开团容错更高。"
+        },
+        {
+          "id": "guiguzi",
+          "level": 1,
+          "method": "鬼谷子隐身快节奏强开在安奈特交大前先手秒杀脆皮。"
+        },
+        {
+          "id": "daqiao",
+          "level": 1,
+          "method": "大乔运营转线避开安奈特大招阵地保护圈。"
+        }
+      ]
+    },
+    {
+      "id": "lapulapu",
+      "lane": "roam",
+      "nameEn": "Lapulapu",
+      "nameCn": "拉普拉普",
+      "tier": "A",
+      "winRate": 50.8,
+      "pickRate": 0.9,
+      "banRate": 0.3,
+      "color": "#d97706",
+      "weakness": "重装硬辅偏笨重，怕强压制反制与群体真伤/拉扯。",
+      "counters": [
+        {
+          "id": "guiguzi",
+          "level": 1,
+          "method": "鬼谷子高速转线拉扯节奏远快于拉普拉普。"
+        },
+        {
+          "id": "daqiao",
+          "level": 1,
+          "method": "大乔传送运营避开拉普拉普正面硬开团。"
+        },
+        {
+          "id": "caiyan",
+          "level": 1,
+          "method": "蔡文姬持续抬血抵消拉普拉普第一波进场伤害。"
+        },
+        {
+          "id": "zhangfei",
+          "level": 1,
+          "method": "张飞大招反手吼飞进场的拉普拉普保护后排。"
+        },
+        {
+          "id": "donghuang",
+          "level": 1,
+          "method": "东皇太一直接按住冲脸进场的拉普拉普配合队友集火。"
+        }
+      ]
+    },
+    {
+      "id": "sakeer",
+      "lane": "roam",
+      "nameEn": "Sakeer",
+      "nameCn": "桑启",
+      "tier": "A",
+      "winRate": 51.6,
+      "pickRate": 0.9,
+      "banRate": 0.3,
+      "color": "#10b981",
+      "weakness": "身板较脆、依赖草丛飞行拉扯，怕硬控强锁与重伤。",
+      "counters": [
+        {
+          "id": "donghuang",
+          "level": 2,
+          "method": "东皇太一大招直接按住飞来飞去的桑启，瞬间集火秒杀。"
+        },
+        {
+          "id": "guiguzi",
+          "level": 1,
+          "method": "鬼谷子隐身拉人强开，配合爆发在桑启抬血前秒掉脆皮。"
+        },
+        {
+          "id": "zhangfei",
+          "level": 1,
+          "method": "张飞大招吼散桑启大招光之草丛阵型并打断治疗节奏。"
+        },
+        {
+          "id": "daqiao",
+          "level": 1,
+          "method": "大乔电梯快速转线不给桑启打慢节奏消耗回血战。"
+        },
+        {
+          "id": "mozi_roam",
+          "level": 1,
+          "method": "墨子2技能远程精准晕住蓄力或刚落地的桑启。"
+        }
+      ]
+    },
+    {
+      "id": "kui",
+      "lane": "roam",
+      "nameEn": "Kui",
+      "nameCn": "钟馗",
+      "tier": "B",
+      "winRate": 48.9,
+      "pickRate": 1.1,
+      "banRate": 1.0,
+      "color": "#7c3aed",
+      "weakness": "极度依赖2技能出钩命中，空钩期间无作用且大招怕打断与霸体。",
+      "counters": [
+        {
+          "id": "zhuangzi",
+          "level": 2,
+          "method": "庄周免控+大招解控，站最前面帮队友挡钩并瞬间解开钟馗大招吸人。"
+        },
+        {
+          "id": "zhangfei",
+          "level": 1,
+          "method": "张飞大招霸体挡钩并反手吼断钟馗大招，帮后排顶视野。"
+        },
+        {
+          "id": "dun_roam",
+          "level": 1,
+          "method": "夏侯惇高坦度+大招霸体不怕被钩，反手打断钟馗大招。"
+        },
+        {
+          "id": "mozi_roam",
+          "level": 1,
+          "method": "墨子2技能远距离炮击随时打断正在开大吸人的钟馗。"
+        },
+        {
+          "id": "donghuang",
+          "level": 1,
+          "method": "东皇太一最喜欢被钟馗钩过去，直接反手大招咬住敌方后排。"
+        }
+      ]
+    },
+    {
+      "id": "sunbin",
+      "lane": "roam",
+      "nameEn": "Sun Bin",
+      "nameCn": "孙膑",
+      "tier": "A",
+      "winRate": 50.9,
+      "pickRate": 1.1,
+      "banRate": 0.2,
+      "color": "#eab308",
+      "weakness": "缺乏前排坦度与硬控保护，怕前期强开抓单与硬控爆发。",
+      "counters": [
+        {
+          "id": "guiguzi",
+          "level": 2,
+          "method": "鬼谷子前期强开节奏直接打穿缺乏硬控保排的孙膑体系。"
+        },
+        {
+          "id": "donghuang",
+          "level": 1,
+          "method": "东皇太一强抓孙膑保护的核，不给2技能抬血与拉扯机会。"
+        },
+        {
+          "id": "zhangfei",
+          "level": 1,
+          "method": "张飞正面强开与反手保护能力让孙膑阵容在前期野区极难防守。"
+        },
+        {
+          "id": "daqiao",
+          "level": 1,
+          "method": "大乔转线速度与多打少运营同样克制偏中后期的孙膑。"
+        },
+        {
+          "id": "caiyan",
+          "level": 1,
+          "method": "蔡文姬阵地战直接抬血同样稳健且自带2技能弹射控制。"
+        }
+      ]
+    },
+    {
+      "id": "liushan",
+      "lane": "roam",
+      "nameEn": "Liu Shan",
+      "nameCn": "刘禅",
+      "tier": "B",
+      "winRate": 48.1,
+      "pickRate": 0.8,
+      "banRate": 0.1,
+      "color": "#f59e0b",
+      "weakness": "手短无远程消耗，推进拆塔体系极怕高解控或强力反手拆火。",
+      "counters": [
+        {
+          "id": "zhuangzi",
+          "level": 2,
+          "method": "庄周大招群体解控让刘禅1/2技能连控留人彻底失效。"
+        },
+        {
+          "id": "zhangfei",
+          "level": 1,
+          "method": "张飞大招直接把推塔的刘禅连同敌方一起吼飞拆火。"
+        },
+        {
+          "id": "caiyan",
+          "level": 1,
+          "method": "蔡文姬整体胜率与团战续航稳压手短的刘禅。"
+        },
+        {
+          "id": "mozi_roam",
+          "level": 1,
+          "method": "墨子2技能远程消耗与大招控住冲脸刘禅。"
+        },
+        {
+          "id": "daqiao",
+          "level": 1,
+          "method": "大乔快速转线支援守塔并反推边路，化解刘禅抱团推塔。"
+        }
+      ]
+    },
+    {
+      "id": "ming",
+      "lane": "roam",
+      "nameEn": "Ming",
+      "nameCn": "明世隐",
+      "tier": "B",
+      "winRate": 48.4,
+      "pickRate": 1.0,
+      "banRate": 0.3,
+      "color": "#c084fc",
+      "weakness": "双人连体身板极脆且无控制开团，怕强开一起拉或压制直接秒宿主。",
+      "counters": [
+        {
+          "id": "guiguzi",
+          "level": 2,
+          "method": "鬼谷子隐身2技能直接把小明和射手一起拉回集火，双双融化。"
+        },
+        {
+          "id": "donghuang",
+          "level": 2,
+          "method": "东皇太一大招直接按死小明牵着的射手大核，小明大招也救不回。"
+        },
+        {
+          "id": "zhangfei",
+          "level": 1,
+          "method": "张飞大招吼散连体阵型并保护己方反打。"
+        },
+        {
+          "id": "caiyan",
+          "level": 1,
+          "method": "蔡文姬5v5正面团战多核抬血收益高于单体牵线。"
+        },
+        {
+          "id": "daqiao",
+          "level": 1,
+          "method": "大乔多线运营抓单，让缺乏视野与硬控的小明非常被动。"
+        }
+      ]
+    },
+    {
+      "id": "flowborn_roam",
+      "lane": "roam",
+      "nameEn": "Flowborn (Roamer)",
+      "nameCn": "元流之子(辅)",
+      "tier": "B",
+      "winRate": 48.8,
+      "pickRate": 0.9,
+      "banRate": 0.5,
+      "color": "#0284c7",
+      "weakness": "S16新辅助，功能全面但单点保护与强开上限略逊于专精辅助。",
+      "counters": [
+        {
+          "id": "caiyan",
+          "level": 1,
+          "method": "蔡文姬高额群体续航与当前版本胜率显著领先。"
+        },
+        {
+          "id": "zhangfei",
+          "level": 1,
+          "method": "张飞大招群体护盾与反手击退在5v5团战更扎实。"
+        },
+        {
+          "id": "guiguzi",
+          "level": 1,
+          "method": "鬼谷子前期隐身抓边开团节奏更快。"
+        },
+        {
+          "id": "daqiao",
+          "level": 1,
+          "method": "大乔转线运营能力与战术上限更高。"
+        },
+        {
+          "id": "donghuang",
+          "level": 1,
+          "method": "东皇太一强压制专门针对敌方单核体系。"
+        }
+      ]
+    }
+  ]
+}
