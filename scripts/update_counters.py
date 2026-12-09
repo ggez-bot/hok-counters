@@ -236,20 +236,20 @@ def main():
     for h in dataset.get("heroes", []):
         lane = h["lane"]
         counters = h.get("counters", [])
-        counters.sort(
-            key=lambda c: (
-                c.get("level", 0),
-                hero_lookup.get((lane, c["id"]), {}).get("winRate", 50.0),
-                TIER_WEIGHT.get(hero_lookup.get((lane, c["id"]), {}).get("tier", "B"), 1),
-                hero_lookup.get((lane, c["id"]), {}).get("pickRate", 1.0),
-            ),
-            reverse=True,
-        )
+        def priority_score(c):
+            ch = hero_lookup.get((lane, c["id"]), {})
+            base = c.get("matchupScore", 86 if c.get("level") == 2 else (76 if c.get("level") == 1 else 68))
+            return (
+                base
+                + (ch.get("winRate", 50.0) - 50.0) * 0.65
+                + TIER_WEIGHT.get(ch.get("tier", "B"), 1) * 0.5
+            )
+        counters.sort(key=priority_score, reverse=True)
         h["counters"] = counters
 
     dataset["updatedAt"] = datetime.date.today().isoformat()
     dataset["matchedLiveCount"] = len(global_stats)
-    dataset["source"] = "HoK Camp (5分路实时榜单) & 机制克制库"
+    dataset["source"] = "HoK Global 高分段 (Diamond+) 实时榜单 & 机制克制库"
 
     with open(DATA_PATH, "w", encoding="utf-8") as f:
         json.dump(dataset, f, ensure_ascii=False, indent=2)
