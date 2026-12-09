@@ -8271,6 +8271,65 @@
           "sameLane": false
         }
       ]
+    },
+    {
+      "id": "agudo_farm",
+      "lane": "farm",
+      "nameEn": "Agudo",
+      "nameCn": "阿古朵",
+      "tier": "A",
+      "winRate": 50.6,
+      "pickRate": 0.6,
+      "banRate": 0.2,
+      "color": "#16a34a",
+      "weakness": "发育路对线怕超远射程点杀球球或AOE清召唤物，丢掉球球后本体极脆且缺乏位移。",
+      "counters": [
+        {
+          "id": "garo",
+          "level": 2,
+          "method": "超远射程无伤点掉球球并触发减速，本体暴露后几箭即可收割。"
+        },
+        {
+          "id": "houyi",
+          "level": 2,
+          "method": "分裂箭同时清理召唤物与球球并叠满攻速，大招开团直接秒杀脆皮本体。"
+        },
+        {
+          "id": "mengya",
+          "level": 2,
+          "method": "1技能持续穿透火力极快融化球球与野怪召唤物，对线压制力极强。"
+        },
+        {
+          "id": "luban",
+          "level": 1,
+          "method": "被动扫射百分比伤害极克制高血量球球，顺带清光前排召唤物。"
+        },
+        {
+          "id": "marcopolo",
+          "level": 1,
+          "method": "真伤无视球球护甲且多段位移轻松风筝，1技能远程消耗效率极高。"
+        }
+      ],
+      "avatar": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/533/533.jpg",
+      "difficulty": "普",
+      "counterItems": [
+        {
+          "name": "制裁之刃",
+          "sameLane": true
+        },
+        {
+          "name": "破晓",
+          "sameLane": true
+        },
+        {
+          "name": "影忍之足",
+          "sameLane": true
+        },
+        {
+          "name": "反伤刺甲",
+          "sameLane": false
+        }
+      ]
     }
   ],
   "updateStatus": "success",
