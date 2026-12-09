@@ -1,6 +1,6 @@
 {
-  "name": "HoK 克制速查",
-  "short_name": "克制速查",
+  "name": "HoK查克制",
+  "short_name": "HoK查克制",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#090d16",
@@ -22,5 +22,6 @@
       "type": "image/png",
       "purpose": "any maskable"
     }
-  ]
+  ],
+  "description": "HoK查克制"
 }

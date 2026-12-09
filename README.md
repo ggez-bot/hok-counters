@@ -1,6 +1,6 @@
-# HoK Global 同位置克制速查站
+# HoK查克制
 
-轻量级、手机端/网页端单屏秒查、支持 GitHub Actions 自动定时更新的王者荣耀国际服（Honor of Kings Global）同位置克制速查站。
+HoK查克制
 
 ## 部署到 GitHub Pages（`ggez-bot/hok-counters`）
 
