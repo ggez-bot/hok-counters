@@ -247,6 +247,15 @@ def main():
         counters.sort(key=priority_score, reverse=True)
         h["counters"] = counters
 
+        strong = h.get("strongAgainst", [])
+        if strong:
+            def strong_score(s):
+                th = hero_lookup.get((lane, s["id"]), {})
+                base = s.get("matchupScore", 86 if s.get("level") == 2 else (76 if s.get("level") == 1 else 70))
+                return base + (th.get("winRate", 50.0) - 50.0) * 0.4 + th.get("pickRate", 1.0) * 0.5
+            strong.sort(key=strong_score, reverse=True)
+            h["strongAgainst"] = strong
+
     dataset["updatedAt"] = datetime.date.today().isoformat()
     dataset["matchedLiveCount"] = len(global_stats)
     dataset["source"] = "HoK Global 高分段 (Diamond+) 实时榜单 & 机制克制库"
