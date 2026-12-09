@@ -47,12 +47,13 @@
         <div class="min-w-0">
           <div class="flex items-center gap-1.5">
             <h1 class="truncate text-sm font-bold tracking-tight text-slate-100 sm:text-base">HoK 克制速查</h1>
-            <span id="data-mode-badge" class="shrink-0 rounded bg-slate-800 px-1.5 py-0.5 text-[10px] font-medium text-emerald-400">内置快照</span>
+            <span id="meta-status-icon" title="数据更新状态" class="shrink-0 text-xs">✅</span>
+            <span id="data-mode-badge" class="hidden sm:inline shrink-0 rounded bg-slate-800 px-1.5 py-0.5 text-[10px] font-medium text-emerald-400">内置快照</span>
           </div>
-          <div class="hidden sm:flex items-center gap-x-2 text-[11px] text-slate-400">
-            <span id="meta-updated">数据更新: 2026-12-03</span>
-            <span class="text-slate-600">•</span>
-            <span id="meta-source">口径: HoK Camp (Diamond+) &amp; 机制克制库</span>
+          <div class="flex items-center gap-x-2 text-[10px] sm:text-[11px] text-slate-400">
+            <span id="meta-updated">更新: 2026-12-09</span>
+            <span class="hidden sm:inline text-slate-600">•</span>
+            <span id="meta-source" class="hidden sm:inline">口径: HoK Camp (Diamond+) &amp; 机制克制库</span>
           </div>
         </div>
       </div>
@@ -161,7 +162,7 @@
     //    说明：每个 (id, lane) 独立建档，多位置英雄各分路完全分开计算 Top 5
     // =========================================================================
     const DEFAULT_DATASET = {
-          "updatedAt": "2026-12-03",
+          "updatedAt": "2026-12-09",
           "source": "HoK Camp (Diamond+) & Hub 机制克制库",
           "lanes": [
                 {
@@ -707,7 +708,7 @@
                       "id": "fatih",
                       "lane": "clash",
                       "nameEn": "Fatih",
-                      "nameCn": "法提赫",
+                      "nameCn": "法提赫(曹操)",
                       "tier": "A",
                       "winRate": 50.2,
                       "pickRate": 1.1,
@@ -739,45 +740,6 @@
                                   "id": "allain",
                                   "level": 1,
                                   "method": "亚连混伤+大招规避关键爆发，持续站撸能力更强。"
-                            }
-                      ]
-                },
-                {
-                      "id": "caocao",
-                      "lane": "clash",
-                      "nameEn": "Cao Cao",
-                      "nameCn": "曹操",
-                      "tier": "B",
-                      "winRate": 48.2,
-                      "pickRate": 0.8,
-                      "banRate": 0.1,
-                      "color": "#7f1d1d",
-                      "weakness": "极度依赖大招期间普攻回血，极怕重伤装备、风筝拉扯与强控断大招输出。",
-                      "counters": [
-                            {
-                                  "id": "miyue",
-                                  "level": 2,
-                                  "method": "芈月出梦魇之牙+远程风筝，曹操开大期间摸不到人就吸不到血。"
-                            },
-                            {
-                                  "id": "fuzi",
-                                  "level": 1,
-                                  "method": "老夫子2技能免伤+大招强留，出末世与重伤在曹操大招真空期单吃。"
-                            },
-                            {
-                                  "id": "ata",
-                                  "level": 1,
-                                  "method": "猪八戒补红莲/反甲拖住曹操回复，控制链配合队友集火秒杀。"
-                            },
-                            {
-                                  "id": "allain",
-                                  "level": 1,
-                                  "method": "亚连大招不可选中拖掉曹操大招吸血期，落地混伤收割。"
-                            },
-                            {
-                                  "id": "dun",
-                                  "level": 1,
-                                  "method": "夏侯惇前期压制力强，控制链打断曹操三段1技能切入节奏。"
                             }
                       ]
                 },
@@ -5156,7 +5118,8 @@
                             }
                       ]
                 }
-          ]
+          ],
+          "updateStatus": "success"
     };
 
     // =========================================================================
@@ -5168,7 +5131,7 @@
       selectedHeroId: null,
       overlayOpen: false,
       searchQuery: "",
-      sortMode: "priority", // "priority" | "winRate"
+      sortMode: "winRate", // "winRate" | "priority"
       // 内存 O(1) 索引
       laneMap: new Map(),       // laneId -> Hero[]
       heroMap: new Map(),       // `${laneId}:${heroId}` -> Hero
@@ -5181,6 +5144,43 @@
       1: { label: "软克制", badgeClass: "bg-sky-500/15 text-sky-300 border-sky-500/40" },
       0: { label: "强度补位", badgeClass: "bg-slate-700/60 text-slate-300 border-slate-600/60" }
     };
+
+    // 常用汉字拼音首字母与排序映射（保证跨平台按汉语拼音稳定排序与取首字母）
+    const CN_CHAR_PINYIN = {
+      "阿":"a","安":"a","敖":"a","艾":"a","白":"b","百":"b","扁":"b","不":"b","蔡":"c","苍":"c","曹":"c",
+      "达":"d","大":"d","妲":"d","刀":"d","德":"d","狄":"d","貂":"d","东":"d","朵":"d","法":"f","斐":"f",
+      "弗":"f","伽":"g","高":"g","公":"g","关":"g","鬼":"g","海":"h","韩":"h","后":"h","花":"h","皇":"h",
+      "姬":"j","姜":"j","迦":"j","镜":"j","橘":"j","卡":"k","铠":"k","狂":"k","葵":"k","拉":"l","莱":"l",
+      "澜":"l","兰":"l","老":"l","李":"l","廉":"l","刘":"l","露":"l","卢":"l","鲁":"l","吕":"l","洛":"l",
+      "莉":"l","马":"m","蒙":"m","梦":"m","米":"m","芈":"m","明":"m","墨":"m","木":"m","娜":"n","哪":"n",
+      "女":"n","裴":"p","桑":"s","上":"s","少":"s","沈":"s","司":"s","孙":"s","索":"s","太":"t","提":"t",
+      "王":"w","乌":"w","夏":"x","项":"x","小":"x","西":"x","亚":"y","杨":"y","瑶":"y","曜":"y","弈":"y",
+      "影":"y","元":"y","虞":"y","云":"y","张":"z","赵":"z","甄":"z","钟":"z","周":"z","诸":"z","猪":"z",
+      "庄":"z","八":"b","禅":"c","城":"c","夫":"f","谷":"g","侯":"h","戒":"j","可":"k","珂":"k","柯":"k",
+      "轲":"k","克":"k","良":"l","流":"l","陵":"l","龙":"l","罗":"l","伦":"l","玛":"m","密":"m","摩":"m",
+      "奈":"n","诺":"n","颇":"p","琪":"q","乔":"q","秦":"q","仁":"r","施":"s","守":"s","帅":"s","文":"w",
+      "武":"w","舞":"w","信":"x","雄":"x","休":"x","瑜":"y","羽":"y","月":"y","昭":"z","子":"z","宗":"z",
+      "恩":"e","妮":"n","里":"l","昂":"a","隐":"y","策":"c","维":"w","连":"l","铁":"t","命":"m","权":"q",
+      "香":"x","七":"q","号":"h","波":"b","奥":"a","斯":"s","雅":"y","典":"d","备":"b","邦":"b","戬":"j",
+      "艳":"y","起":"q","炎":"y","飞":"f","膑":"b","馗":"k","世":"s","娃":"w","鹊":"q","君":"j","离":"l",
+      "亮":"l","葛":"g","星":"x","悦":"y","牙":"y","火":"h","官":"g","婉":"w","楼":"l","渐":"j","溪":"x",
+      "迪":"d","杰":"j","忠":"z","芳":"f","芬":"f","特":"t","普":"p","启":"q","墩":"d","惇":"d","蝉":"c",
+      "知":"z","荣":"r","玄":"x","锋":"f","宝":"b","贝":"b","懿":"y","擒":"q","虎":"h","右":"y","京":"j",
+      "中":"z","之":"z","姆":"m","布":"b","莎":"s","瓦":"w","赫":"h",
+      "古":"g","吒":"z","奇":"q","娲":"w","宫":"g","尚":"s","己":"j","悟":"w","无":"w","暃":"f","本":"b","犽":"y","班":"b","琳":"l","瑟":"s","羿":"y","黄":"h"
+    };
+    const ZH_COLLATOR = typeof Intl !== "undefined" ? new Intl.Collator("zh-Hans-CN", { sensitivity: "accent" }) : null;
+
+    function getCnPinyinInitials(nameCn) {
+      const chars = (nameCn || "").replace(/[^\u4e00-\u9fff]/g, "");
+      if (!chars) return "HK";
+      const res = [];
+      for (let i = 0; i < Math.min(2, chars.length); i++) {
+        const ch = chars[i];
+        res.push((CN_CHAR_PINYIN[ch] || ch).toUpperCase().slice(0, 1));
+      }
+      return res.join("");
+    }
 
     function buildIndex(dataset) {
       state.dataset = dataset;
@@ -5208,11 +5208,15 @@
 
       // 预排序各分路英雄列表（Tier > WinRate）
       for (const [laneId, list] of state.laneMap.entries()) {
-        list.sort((a, b) => (TIER_WEIGHT[b.tier] - TIER_WEIGHT[a.tier]) || (b.winRate - a.winRate));
+        list.sort((a, b) => ZH_COLLATOR ? ZH_COLLATOR.compare(a.nameCn, b.nameCn) : a.nameCn.localeCompare(b.nameCn));
       }
 
-      // 更新顶部元信息
-      document.getElementById("meta-updated").textContent = `数据更新: ${dataset.updatedAt || "未知"}`;
+      // 更新顶部元信息与成功/失败图标
+      const isOk = dataset.updateStatus !== "failed";
+      const iconEl = document.getElementById("meta-status-icon");
+      iconEl.textContent = isOk ? "✅" : "❌";
+      iconEl.title = isOk ? "最近一次自动更新成功" : "最近一次自动更新失败，当前为上次成功快照";
+      document.getElementById("meta-updated").textContent = `更新: ${dataset.updatedAt || "未知"}`;
       document.getElementById("meta-source").textContent = `口径: ${dataset.source || "自定义数据"}`;
     }
 
@@ -5347,7 +5351,7 @@
               }
               ${
                 isMulti
-                  ? `<span title="多位置英雄，当前仅显示本分路数据" class="absolute right-1 top-1 rounded bg-slate-800/95 px-1 text-[8px] sm:text-[9px] font-medium text-amber-300 border border-amber-500/30">多</span>`
+                  ? `<span title="摇摆位置英雄，当前仅显示本分路数据" class="absolute right-1 top-1 rounded bg-slate-800/95 px-1 text-[8px] sm:text-[9px] font-medium text-amber-300 border border-amber-500/30">摇摆</span>`
                   : ""
               }
               <div
@@ -5356,7 +5360,7 @@
                 }"
                 style="background: radial-gradient(circle at 30% 30%, ${h.color}dd, ${h.color}55);"
               >
-                ${getInitials(h.nameEn)}
+                ${getCnPinyinInitials(h.nameCn)}
               </div>
               <div class="w-full truncate text-[11px] sm:text-xs font-semibold text-slate-100 leading-tight">${h.nameCn}</div>
               <div class="hidden sm:block w-full truncate text-[10px] text-slate-400">${h.nameEn}</div>
@@ -5417,7 +5421,7 @@
                 class="flex h-10 w-10 sm:h-12 sm:w-12 shrink-0 items-center justify-center rounded-xl border-2 border-amber-400/70 text-sm sm:text-base font-extrabold text-white shadow"
                 style="background: radial-gradient(circle at 30% 30%, ${hero.color}ee, ${hero.color}66);"
               >
-                ${getInitials(hero.nameEn)}
+                ${getCnPinyinInitials(hero.nameCn)}
               </div>
               <div class="min-w-0">
                 <div class="flex flex-wrap items-center gap-1.5">
@@ -5445,11 +5449,11 @@
               <span class="font-semibold text-rose-300">弱点：</span>${hero.weakness}
             </p>
             <div class="inline-flex shrink-0 self-start rounded-lg border border-slate-700/80 bg-slate-900 p-0.5 text-[10px]">
-              <button type="button" data-sort="priority" class="sort-btn rounded px-2 py-0.5 font-medium transition ${state.sortMode === "priority" ? "bg-amber-500 text-slate-950 font-semibold" : "text-slate-400 hover:text-slate-200"}">
-                优先级
-              </button>
               <button type="button" data-sort="winRate" class="sort-btn rounded px-2 py-0.5 font-medium transition ${state.sortMode === "winRate" ? "bg-amber-500 text-slate-950 font-semibold" : "text-slate-400 hover:text-slate-200"}">
                 胜率优先
+              </button>
+              <button type="button" data-sort="priority" class="sort-btn rounded px-2 py-0.5 font-medium transition ${state.sortMode === "priority" ? "bg-amber-500 text-slate-950 font-semibold" : "text-slate-400 hover:text-slate-200"}">
+                优先级
               </button>
             </div>
           </div>
@@ -5473,7 +5477,7 @@
                         class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-slate-700 text-[10px] font-bold text-white"
                         style="background: radial-gradient(circle at 30% 30%, ${ch.color}dd, ${ch.color}55);"
                       >
-                        ${getInitials(ch.nameEn)}
+                        ${getCnPinyinInitials(ch.nameCn)}
                       </div>
                       <div class="flex flex-wrap items-center gap-1 min-w-0">
                         ${
