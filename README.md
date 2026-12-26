@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./icon-512.png" alt="HoK Global 查克制" width="88" height="88" />
   <h1>HoK Global 查克制</h1>
-  <p>面向王者荣耀国际服（Honor of Kings Global）高分段 BP 场景的轻量级同位置克制速查工具，支持手机端单屏秒查、PWA 安装与 GitHub Actions 每日自动同步胜率。</p>
+  <p>面向王者荣耀国际服（Honor of Kings Global · S17 Unbound）高分段 BP 场景的轻量级同位置克制速查工具，支持手机端单屏秒查、PWA 安装与 GitHub Actions 每日自动同步胜率。</p>
   <p>
     <a href="https://ggez-bot.github.io/hok-counters/"><strong>在线访问 → ggez-bot.github.io/hok-counters</strong></a>
   </p>
@@ -20,7 +20,7 @@
       </td>
       <td align="center">
         <img src="./docs/preview-mobile-detail.png" alt="手机端详情页：单屏展示优缺点、反制装备与Top 7克制" width="290" /><br />
-        <sub><strong>详情页</strong>：摇摆分路切换 + 三视图 Top 7 + 反制装备脚标</sub>
+        <sub><strong>详情页</strong>：S17 新英雄沈梦溪 + 三视图 Top 7 + 反制装备脚标</sub>
       </td>
     </tr>
   </table>
@@ -36,8 +36,9 @@
 
 | 指标 | 当前覆盖 |
 | :--- | :--- |
-| 收录英雄 / 分路条目 | **120** 名英雄 / **165** 个（英雄, 分路）条目（含 **42** 名摇摆英雄） |
-| 五分路分布 | 对抗路 40 · 打野 44 · 中路 29 · 发育路 21 · 游走 31 |
+| 当前版本 | **S17 Unbound**（含新英雄沈梦溪 / Meowsen 与夏侯惇、暃机制升级） |
+| 收录英雄 / 分路条目 | **121** 名英雄 / **166** 个（英雄, 分路）条目（含 **42** 名摇摆英雄） |
+| 五分路分布 | 对抗路 40 · 打野 44 · 中路 30 · 发育路 21 · 游走 31 |
 | 数据口径 | HoK Global 高分段（Diamond+）五分路实时强度与胜率 |
 | 装备库 | **20** 件核心反制装备（官方图标 + 二字简称 + 对位脚标） |
 
@@ -57,7 +58,7 @@
 ```text
 .
 ├── index.html                        # 单文件响应式前端（含内嵌兜底数据与 PWA 配置）
-├── data/counters.json                # 165 条分路克制、优缺点、胜率与反制装备数据
+├── data/counters.json                # 166 条分路克制、优缺点、胜率与反制装备数据
 ├── scripts/update_counters.py        # 抓取 HoK Global 五分路高分段胜率并重排克制优先级
 ├── .github/workflows/update-data.yml # GitHub Actions 每日定时更新与数据完整性校验
 ├── docs/preview-*.png                # 最新手机端与桌面端 UI 渲染预览图
